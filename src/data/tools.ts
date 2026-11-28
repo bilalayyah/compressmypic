@@ -8089,9 +8089,9 @@ export const TOOLS_REGISTRY: ToolDefinition[] = [
       },
     ],
     supportedFormats:
-      'Input: JPG and JPEG only, up to 25 MB per file. Output: PNG, lossless. This page converts one file at a time — for whole folders, use the Bulk Image Converter.\n\nThe output PNG has the same pixel dimensions as the source JPG. It does not gain transparency: JPG has no alpha channel, so there is nothing to preserve.',
+      'Input: JPG and JPEG only, up to 25 MB per file. Output: PNG, lossless. Convert one file or a whole batch — drop in several JPGs at once and download them together as a ZIP. For whole folders, use the Bulk Image Converter.\n\nThe output PNG has the same pixel dimensions as the source JPG. It does not gain transparency: JPG has no alpha channel, so there is nothing to preserve.',
     limitations:
-      'A PNG output is usually larger than the source JPG, because lossless storage keeps every pixel while JPG discards some. Converting does not improve quality — it only stops further loss, and any blur or artefacts already in the JPG carry over. There is no batch mode on this page, and the input must be a JPG; other formats use their own converter pages.',
+      'A PNG output is usually larger than the source JPG, because lossless storage keeps every pixel while JPG discards some. Converting does not improve quality — it only stops further loss, and any blur or artefacts already in the JPG carry over. Batch mode works here — drop in several JPGs at once and download them together as a ZIP. The input must be a JPG; other formats use their own converter pages.',
   },
   {
     slug: '/png-to-jpg',
