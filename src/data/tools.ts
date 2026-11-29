@@ -7884,7 +7884,7 @@ export const TOOLS_REGISTRY: ToolDefinition[] = [
       },
     ],
     supportedFormats:
-      'Input: HEIC and HEIF only, up to 25 MB per file. Output: JPG, with a quality slider. This page converts one file at a time — for whole folders, use the Bulk Image Converter.\n\nDecoding uses client-side WebAssembly (heic2any). The output JPG has the same pixel dimensions as the source HEIC.',
+      'Input: HEIC and HEIF only, up to 25 MB per file. Output: JPG, with a quality slider. Convert one file or a whole batch — drop in several HEICs at once and download them together as a ZIP. For whole folders, use the Bulk Image Converter.\n\nDecoding uses client-side WebAssembly (heic2any). The output JPG has the same pixel dimensions as the source HEIC.',
     limitations:
       'JPG is lossy, so converting throws away a little detail, and the quality slider decides how much. Transparency is not preserved — HEIC alpha becomes a matte fill in JPG. Live Photos carry a short video alongside the still image; only the still photo is converted, the video part is not. Very large HEIC files can take noticeably longer to decode on a phone.',
   },
@@ -8294,9 +8294,9 @@ export const TOOLS_REGISTRY: ToolDefinition[] = [
       },
     ],
     supportedFormats:
-      'Input: PNG only, up to 25 MB per file. Output: JPG, with a quality slider. This page converts one file at a time — for whole folders, use the Bulk Image Converter.\n\nThe output JPG has the same pixel dimensions as the source PNG. Transparent areas are filled with the matte colour you choose.',
+      'Input: PNG only, up to 25 MB per file. Output: JPG, with a quality slider. Convert one file or a whole batch — drop in several PNGs at once and download them together as a ZIP. For whole folders, use the Bulk Image Converter.\n\nThe output JPG has the same pixel dimensions as the source PNG. Transparent areas are filled with the matte colour you choose.',
     limitations:
-      'JPG is lossy: every conversion throws away a little detail, so converting the same file repeatedly degrades it, and sharp text or line art can show artefacts at low quality. Transparency is lost — a transparent PNG becomes a solid-background JPG. There is no batch mode on this page, and the input must be a PNG.',
+      'JPG is lossy: every conversion throws away a little detail, so converting the same file repeatedly degrades it, and sharp text or line art can show artefacts at low quality. Transparency is lost — a transparent PNG becomes a solid-background JPG. Batch mode works here — drop in several PNGs at once and download them together as a ZIP. The input must be a PNG.',
   },
   {
     slug: '/jpg-to-webp',
@@ -8499,9 +8499,9 @@ export const TOOLS_REGISTRY: ToolDefinition[] = [
       },
     ],
     supportedFormats:
-      'Input: JPG and JPEG only, up to 25 MB per file. Output: WebP, with a quality slider. This page converts one file at a time — for whole folders, use the Bulk Image Converter.\n\nThe output WebP has the same pixel dimensions as the source JPG. Very old software that predates WebP support may not open the file.',
+      'Input: JPG and JPEG only, up to 25 MB per file. Output: WebP, with a quality slider. Convert one file or a whole batch — drop in several JPGs at once and download them together as a ZIP. For whole folders, use the Bulk Image Converter.\n\nThe output WebP has the same pixel dimensions as the source JPG. Very old software that predates WebP support may not open the file.',
     limitations:
-      'WebP is lossy here, so converting does not restore detail the JPG already lost, and repeated JPG-to-WebP cycles degrade the image further. Some very old tools and systems still do not read WebP — check before sending the file somewhere that cannot be updated. There is no batch mode on this page, and the input must be a JPG.',
+      'WebP is lossy here, so converting does not restore detail the JPG already lost, and repeated JPG-to-WebP cycles degrade the image further. Some very old tools and systems still do not read WebP — check before sending the file somewhere that cannot be updated. Batch mode works here — drop in several JPGs at once and download them together as a ZIP. The input must be a JPG.',
   },
   {
     slug: '/webp-to-jpg',
