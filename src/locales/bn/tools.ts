@@ -37,7 +37,7 @@ export const TOOLS_REGISTRY_BN: ToolDefinition[] = [
     name: 'ইমেজ রিসাইজার',
     shortDescription: 'পিক্সেল, শতাংশ বা সোশ্যাল মিডিয়া প্রিসেট দিয়ে ছবির সাইজ পরিবর্তন করুন।',
     category: 'resize',
-    seoTitle: 'ফ্রি অনলাইন ইমেজ রিসাইজার – পিক্সেল বা % দিয়ে ছবি ছোট-বড় করুন',
+    seoTitle: 'ফ্রি অনলাইন ইমেজ রিসাইজার – পিক্সেল বা % দিয়ে সাইজ বদলান',
     seoDescription:
       'ফ্রি ইমেজ রিসাইজার দিয়ে ছবি পিক্সেল, শতাংশ বা সোশ্যাল মিডিয়া প্রিসেট অনুযায়ী রিসাইজ করুন। ব্রাউজারেই একসাথে অনেক ছবি রিসাইজ করুন, ZIP ডাউনলোড করুন — সম্পূর্ণ প্রাইভেট।',
     h1: 'ফ্রি অনলাইন ইমেজ রিসাইজার',
@@ -2900,7 +2900,7 @@ export const TOOLS_REGISTRY_BN: ToolDefinition[] = [
     name: 'Image Filters',
     shortDescription: 'তীব্রতা ঠিক করা যায় এমন গ্রেস্কেল, সেপিয়া, ভিনটেজ, উষ্ণ, শীতল ও নোয়ার প্রিসেট প্রয়োগ করুন।',
     category: 'crop-edit',
-    seoTitle: 'ফ্রি অনলাইন ইমেজ ফিল্টার – ভিনটেজ, সেপিয়া ও ব্ল্যাক-হোয়াইট নোয়ার',
+    seoTitle: 'ফ্রি অনলাইন ইমেজ ফিল্টার – ভিনটেজ, সেপিয়া ও নোয়ার',
     seoDescription:
       'ফ্রি অনলাইন ইমেজ ফিল্টার দিয়ে দ্রুত ছবি স্টাইল করুন — Vintage, Sepia, B&W Noir, Warm, Cool ও Matte Fade সহ। ফিল্টারের তীব্রতা সরাসরি ব্রাউজারে ঠিক করুন।',
     h1: 'ফ্রি অনলাইন ইমেজ ফিল্টার',
@@ -3053,7 +3053,7 @@ export const TOOLS_REGISTRY_BN: ToolDefinition[] = [
     name: 'Add Background to Image',
     shortDescription: 'ট্রান্সপারেন্ট বা ফ্রেম করা ছবি শক্ত, গ্রেডিয়েন্ট বা ব্লার ব্যাকড্রপে বসান।',
     category: 'create',
-    seoTitle: 'ফ্রি ছবিতে ব্যাকগ্রাউন্ড যোগ করুন – শক্ত, গ্রেডিয়েন্ট ও ব্লার',
+    seoTitle: 'ফ্রি ছবিতে ব্যাকগ্রাউন্ড যোগ করুন – গ্রেডিয়েন্ট ও ব্লার',
     seoDescription:
       'শক্ত রং, দুই রঙের গ্রেডিয়েন্ট বা ব্লার করা ব্যাকড্রপ দিয়ে অনলাইনে সহজে ছবির ফাইল বা ট্রান্সপারেন্ট PNG-এ ব্যাকগ্রাউন্ড যোগ করুন। ১:১, ১৬:৯ বা ৪:৫ ফ্রেমে এক্সপোর্ট করুন।',
     h1: 'অনলাইনে ছবিতে ব্যাকগ্রাউন্ড যোগ করুন',
@@ -3650,7 +3650,7 @@ export const TOOLS_REGISTRY_BN: ToolDefinition[] = [
     name: 'Base64 থেকে ছবি',
     shortDescription: 'Base64 Data URL বা শুধু Base64 কোড ডিকোড করে আবার ছবিতে ফিরিয়ে নিন।',
     category: 'developer',
-    seoTitle: 'Base64 থেকে ছবি ফ্রি অনলাইন – Base64 Decoder | Base64 to Image',
+    seoTitle: 'Base64 থেকে ছবি ফ্রি অনলাইন – Base64 Decoder',
     seoDescription:
       'Base64 কোডকে ছবিতে বদলান ফ্রি অনলাইনে: Data URL বা শুধু Base64 কোড পেস্ট করুন আর ছবি সঙ্গে সঙ্গে দেখুন। PNG, JPG, WebP, GIF ও SVG শনাক্ত হয় আপনার ব্রাউজারেই।',
     h1: 'Base64 থেকে ছবি – ফ্রি অনলাইন ডিকোডার',
@@ -3810,7 +3810,7 @@ export const TOOLS_REGISTRY_BN: ToolDefinition[] = [
     name: 'ছবির কালার প্যালেট এক্সট্রাক্টর',
     shortDescription: 'যেকোনো ছবি থেকে প্রধান রং বের করুন — HEX, RGB, HSL কোড ও এক্সপোর্ট সহ।',
     category: 'developer',
-    seoTitle: 'ছবির কালার প্যালেট এক্সট্রাক্টর ফ্রি অনলাইন – ফটো থেকে রং বের করুন',
+    seoTitle: 'ছবির কালার প্যালেট এক্সট্রাক্টর ফ্রি – ফটো থেকে রং নিন',
     seoDescription:
       'ফটো থেকে কালার প্যালেট বের করুন ফ্রি অনলাইনে: 3 থেকে 12টি রং, HEX, RGB ও HSL কোড, CSS ভেরিয়েবল, JSON আর PNG প্যালেট কার্ড — সব আপনার ব্রাউজারেই।',
     h1: 'ছবির কালার প্যালেট এক্সট্রাক্টর – ফ্রি অনলাইন',
@@ -3975,7 +3975,7 @@ export const TOOLS_REGISTRY_BN: ToolDefinition[] = [
     name: 'GIF মেকার',
     shortDescription: 'JPG, PNG ও WebP ছবি থেকে অ্যানিমেটেড GIF বানান — ফ্রেম ডিলে ও লুপ কন্ট্রোল সহ।',
     category: 'create',
-    seoTitle: 'GIF মেকার ফ্রি অনলাইন – ছবি থেকে অ্যানিমেটেড GIF বানান | GIF Maker',
+    seoTitle: 'GIF মেকার ফ্রি অনলাইন – ছবি থেকে অ্যানিমেটেড GIF বানান',
     seoDescription:
       'ফ্রি অ্যানিমেটেড GIF মেকার অনলাইন: JPG, PNG, WebP ও HEIC ফ্রেম থেকে GIF বানান। ফ্রেম ডিলে, লুপ আর সাইজ সেট করুন — সব আপনার ব্রাউজারেই, ওয়াটারমার্ক ছাড়া।',
     h1: 'ফ্রি অ্যানিমেটেড GIF মেকার – ছবি থেকে GIF বানান',
@@ -4313,7 +4313,7 @@ export const TOOLS_REGISTRY_BN: ToolDefinition[] = [
     name: 'ছবি 50KB-তে কম্প্রেস করুন',
     shortDescription: 'ফরমের জন্য JPG, PNG ও WebP ছবি কঠোরভাবে 50KB-এর নিচে ছোট করুন।',
     category: 'compress',
-    seoTitle: 'ছবি 50KB করুন ফ্রি অনলাইন – পাসপোর্ট ও ফরমের ছবি | Compress Image to 50KB',
+    seoTitle: 'ছবি 50KB করুন ফ্রি অনলাইন – পাসপোর্ট ও ফরমের ছবি',
     seoDescription:
       'ছবি 50KB-তে কম্প্রেস করুন ফ্রি অনলাইনে — পাসপোর্ট পোর্টাল, ভিসা ফরম ও প্রোফাইল ছবির জন্য। ব্রাউজারেই বাইনারি কোয়ালিটি সার্চ ও স্মার্ট ডাইমেনশন স্কেলিং, সম্পূর্ণ গোপনীয়ভাবে।',
     h1: 'ছবি 50KB-তে কম্প্রেস করুন – ফ্রি অনলাইন',
@@ -4476,7 +4476,7 @@ export const TOOLS_REGISTRY_BN: ToolDefinition[] = [
     name: 'ছবি 100KB-তে কম্প্রেস করুন',
     shortDescription: 'চোখে পড়ার মতো ঝাপসা না করে ছবির সাইজ 100KB-এর নিচে নামান।',
     category: 'compress',
-    seoTitle: 'ছবি 100KB করুন ফ্রি অনলাইন – একদম সঠিক সাইজের টুল | Compress Image to 100KB',
+    seoTitle: 'ছবি 100KB করুন ফ্রি অনলাইন – একদম সঠিক সাইজের টুল',
     seoDescription:
       'যেকোনো ছবি 100KB-তে কম্প্রেস করুন ফ্রি অনলাইনে, আপনার ব্রাউজারেই — চাকরির পোর্টাল, রিজিউমে আর ওয়েবপেজের জন্য। তৎক্ষণাৎ ব্যাচ ZIP এক্সপোর্ট, সাইনআপ নেই, আপলোড নেই।',
     h1: 'ছবি 100KB-তে কম্প্রেস করুন – ফ্রি অনলাইন',
@@ -5127,7 +5127,7 @@ export const TOOLS_REGISTRY_BN: ToolDefinition[] = [
     name: 'টার্গেট ফাইল সাইজ কম্প্রেসর',
     shortDescription: 'যেকোনো ছবিকে আপনার ঠিক করা KB বা MB সীমায় কম্প্রেস করুন।',
     category: 'compress',
-    seoTitle: 'টার্গেট ফাইল সাইজ কম্প্রেসর – যেকোনো KB বা MB সীমায় ছবি ছোট করুন',
+    seoTitle: 'টার্গেট ফাইল সাইজ কম্প্রেসর – যেকোনো KB বা MB সীমায়',
     seoDescription:
       'আপলোডের সঠিক সীমা মেনে ছবি ছোট করুন আমাদের টার্গেট ফাইল সাইজ কম্প্রেসর দিয়ে, আপনার ব্রাউজারেই। যেকোনো KB বা MB সীমা লিখুন আর বাইনারি কোয়ালিটি সার্চ ও পিক্সেল স্কেলিং ব্যবহার করুন লোকালি।',
     h1: 'টার্গেট ফাইল সাইজ ইমেজ কম্প্রেসর',
@@ -5957,7 +5957,7 @@ export const TOOLS_REGISTRY_BN: ToolDefinition[] = [
     name: 'HEIC থেকে JPG',
     shortDescription: 'Apple iPhone-এর HEIC/HEIF ছবি ব্রাউজারেই ইউনিভার্সাল JPG-তে বদলান।',
     category: 'convert',
-    seoTitle: 'HEIC থেকে JPG ফ্রি অনলাইন – iPhone ছবি JPG করুন | HEIC to JPG',
+    seoTitle: 'HEIC থেকে JPG ফ্রি অনলাইন – iPhone ছবি JPG করুন',
     seoDescription:
       'iPhone-এর HEIC ছবি JPG-তে বদলান ফ্রি অনলাইনে — Windows ব্যবহারকারী, চাকরির আবেদনকারী ও ফটো ল্যাবের জন্য। লোকাল WebAssembly ডিকোডিং, ব্রাউজারেই গোপনীয়, ব্যাচ ZIP এক্সপোর্ট সহ।',
     h1: 'ফ্রি অনলাইন HEIC থেকে JPG কনভার্টার',
@@ -6282,7 +6282,7 @@ export const TOOLS_REGISTRY_BN: ToolDefinition[] = [
     name: 'PNG থেকে JPG',
     shortDescription: 'ভারী PNG ছবি কাস্টম ব্যাকগ্রাউন্ড ম্যাটসহ হালকা JPG-তে বদলান।',
     category: 'convert',
-    seoTitle: 'PNG থেকে JPG ফ্রি অনলাইন – PNG ছোট করুন ও ম্যাট ব্যাকগ্রাউন্ড বেছে নিন',
+    seoTitle: 'PNG থেকে JPG ফ্রি অনলাইন – ম্যাট ব্যাকগ্রাউন্ড বেছে নিন',
     seoDescription:
       'ভারী PNG ফাইল হালকা ছবিতে বদলান আমাদের ফ্রি PNG থেকে JPG কনভার্টার দিয়ে। ট্রান্সপারেন্ট অংশের জন্য কাস্টম ম্যাট রং বেছে নিন, কোয়ালিটি ঠিক করুন, আর ZIP সংরক্ষণ করুন।',
     h1: 'ফ্রি অনলাইন PNG থেকে JPG কনভার্টার',

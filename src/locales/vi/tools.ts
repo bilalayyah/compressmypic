@@ -1366,7 +1366,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     name: 'Kiểm Tra Kích Thước Ảnh',
     shortDescription: 'Kiểm tra chiều rộng, chiều cao, tỉ lệ khung hình, megapixel và kích thước in.',
     category: 'developer',
-    seoTitle: 'Kiểm Tra Kích Thước Ảnh – Kích Thước Pixel & Tỉ Lệ Khung Hình',
+    seoTitle: 'Kiểm Tra Kích Thước Ảnh – Pixel & Tỉ Lệ Khung Hình',
     seoDescription: 'Dùng công cụ kiểm tra kích thước ảnh miễn phí để xem chiều rộng, chiều cao pixel, tỉ lệ khung hình, megapixel, kênh alpha và kích thước in 300 DPI theo lô ngay trong trình duyệt.',
     h1: 'Công Cụ Kiểm Tra Kích Thước Ảnh & Tỉ Lệ',
     subtitle:
@@ -1697,7 +1697,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     name: 'Chèn Watermark Vào Ảnh',
     shortDescription: 'Thêm watermark chữ hoặc logo tùy chỉnh, kéo thả hoặc lặp chéo khắp ảnh.',
     category: 'crop-edit',
-    seoTitle: 'Chèn Watermark Vào Ảnh Miễn Phí – Công Cụ Chữ & Logo Tùy Chỉnh',
+    seoTitle: 'Chèn Watermark Vào Ảnh Miễn Phí – Chữ & Logo Tùy Chỉnh',
     seoDescription: 'Bảo vệ ảnh bằng watermark ngay trong trình duyệt. Thêm chữ tùy chỉnh hoặc logo PNG/SVG trong suốt, kéo thả để đặt vị trí hoặc lặp chéo, và xuất an toàn.',
     h1: 'Công Cụ Chèn Watermark Vào Ảnh Online Miễn Phí',
     subtitle:
@@ -2201,7 +2201,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     name: 'Tạo Khung Viền Ảnh',
     shortDescription: 'Thêm viền đặc hoặc chuyển màu, khung ảnh, bo góc và bóng đổ.',
     category: 'crop-edit',
-    seoTitle: 'Tạo Khung Viền Ảnh Miễn Phí – Viền Đặc, Chuyển Màu & Polaroid',
+    seoTitle: 'Tạo Khung Viền Ảnh Miễn Phí – Đặc, Chuyển Màu & Polaroid',
     seoDescription: 'Đóng khung ảnh nhanh với công cụ tạo khung viền ảnh miễn phí. Áp dụng khung đặc, chuyển màu tuyến tính hoặc Polaroid, bo góc và bóng đổ ngay trong trình duyệt.',
     h1: 'Tạo Khung Viền Ảnh Miễn Phí',
     subtitle:
@@ -4659,7 +4659,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     name: 'Nén Ảnh Xuống 100KB',
     shortDescription: 'Giảm dung lượng ảnh xuống dưới 100KB gọn gàng mà không mờ.',
     category: 'compress',
-    seoTitle: 'Nén Ảnh Xuống 100KB Online Miễn Phí – Công Cụ Chuẩn Kích Thước',
+    seoTitle: 'Nén Ảnh Xuống 100KB Online Miễn Phí',
     seoDescription:
       'Nén mọi ảnh xuống đúng 100KB online, miễn phí, ngay trên trình duyệt — cho cổng việc làm, CV và trang web. Xuất ZIP hàng loạt tức thì, không cần đăng ký, không tải lên.',
     h1: 'Nén Ảnh Xuống 100KB Online',
@@ -6505,7 +6505,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     name: 'Chuyển PNG Sang JPG',
     shortDescription: 'Chuyển PNG nặng thành JPG nhẹ với màu nền lót tuỳ chỉnh.',
     category: 'convert',
-    seoTitle: 'Chuyển PNG Sang JPG Miễn Phí – Giảm Dung Lượng PNG & Chọn Màu Nền',
+    seoTitle: 'Chuyển PNG Sang JPG Miễn Phí – Chọn Màu Nền',
     seoDescription:
       'Biến tệp PNG nặng thành ảnh nhẹ với công cụ chuyển PNG sang JPG miễn phí. Chọn màu lót tuỳ chỉnh cho vùng trong suốt, chỉnh chất lượng và lưu ZIP.',
     h1: 'Chuyển PNG Sang JPG Online Miễn Phí',
@@ -6665,7 +6665,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     name: 'Chuyển JPG Sang WebP',
     shortDescription: 'Chuyển ảnh JPG sang WebP thế hệ mới cho website nhanh hơn & SEO.',
     category: 'convert',
-    seoTitle: 'Chuyển JPG Sang WebP Miễn Phí – Giảm Dung Lượng JPG Cho Web Nhanh Hơn',
+    seoTitle: 'Chuyển JPG Sang WebP Miễn Phí – Web Nhanh Hơn',
     seoDescription:
       'Chuyển ảnh JPG sang WebP hiện đại online miễn phí ngay trên trình duyệt. Thu nhỏ ảnh hero, ảnh sản phẩm và ảnh nổi bật blog cho trang nhanh hơn và Core Web Vitals tốt hơn, kèm thanh trượt chất lượng và ZIP hàng loạt.',
     h1: 'Chuyển JPG Sang WebP Online Miễn Phí',
@@ -7145,7 +7145,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     name: 'Chuyển WebP Sang PNG',
     shortDescription: 'Chuyển ảnh WebP sang PNG không mất dữ liệu với độ trong suốt nguyên vẹn.',
     category: 'convert',
-    seoTitle: 'Chuyển WebP Sang PNG Miễn Phí – Không Mất Chất Lượng, Giữ Trong Suốt',
+    seoTitle: 'Chuyển WebP Sang PNG Miễn Phí – Giữ Trong Suốt',
     seoDescription:
       'Chuyển WebP sang PNG không mất dữ liệu online miễn phí ngay trên trình duyệt. Độ trong suốt đầy đủ giữ nguyên, kích thước pixel không bao giờ đổi, và loạt ảnh xuất thành một ZIP.',
     h1: 'Chuyển WebP Sang PNG Online Miễn Phí',

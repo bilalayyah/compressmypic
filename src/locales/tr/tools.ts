@@ -36,7 +36,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     name: 'Resim Boyutlandırıcı',
     shortDescription: 'Resimlerinizi tam piksel, yüzde veya sosyal medya şablonlarıyla boyutlandırın.',
     category: 'resize',
-    seoTitle: 'Resim Boyutlandırma Ücretsiz – Piksel veya Yüzde ile Ölçeklendirin',
+    seoTitle: 'Resim Boyutlandırma Ücretsiz – Piksel veya Yüzde ile',
     seoDescription:
       'Resim boyutlandırma ücretsiz ve çevrimiçi: tam piksel, yüzde veya sosyal medya şablonlarıyla boyut değiştirin. Toplu işlemi tarayıcınızda yapın, hepsini ZIP olarak indirin.',
     h1: 'Resim Boyutlandırma Ücretsiz',
@@ -4155,7 +4155,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     name: 'GIF Yapıcı',
     shortDescription: 'Kare başına süre ve tekrar kontrolüyle JPG, PNG ve WebP dosyalarından animasyonlu GIF oluşturun.',
     category: 'create',
-    seoTitle: 'GIF Yapma Ücretsiz – Fotoğraflardan Animasyonlu GIF Oluşturma',
+    seoTitle: 'GIF Yapma Ücretsiz – Animasyonlu GIF Oluşturun',
     seoDescription:
       'GIF yapma ücretsiz ve çevrimiçi: JPG, PNG, WebP ve HEIC karelerini birleştirin, kare başına süreyi ayarlayın ve tekrar sayısını seçin. Filigran yok.',
     h1: 'Animasyonlu GIF Yapıcı Ücretsiz',
@@ -5657,7 +5657,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     name: 'Toplu Resim Dönüştürücü',
     shortDescription: 'Birden fazla JPG, PNG, HEIC, SVG ve BMP dosyasını aynı anda, ZIP ile dönüştürün.',
     category: 'convert',
-    seoTitle: 'Toplu Resim Dönüştürme Ücretsiz – Format Değiştir ve ZIP İndir',
+    seoTitle: 'Toplu Resim Dönüştürme Ücretsiz – ZIP İndir',
     seoDescription:
       'Toplu resim dönüştürücü ile karışık klasörleri ücretsiz ve çevrimiçi olarak tarayıcınızda değiştirin. HEIC, PNG, SVG, AVIF ve BMP toplu işlerini WebP, JPG veya PNG formatına ZIP ile dönüştürün.',
     h1: 'Toplu Resim Dönüştürücü Ücretsiz',
