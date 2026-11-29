@@ -206,7 +206,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     shortDescription: 'Chuyển đổi JPG, PNG, WebP, HEIC, BMP, GIF và SVG ngay trong trình duyệt.',
     category: 'convert',
     seoTitle: 'Chuyển Đổi Ảnh Online Miễn Phí – JPG, PNG, WebP, HEIC',
-    seoDescription: 'Chuyển đổi từng ảnh một cách chính xác: JPG, PNG, WebP, HEIC, SVG, BMP, GIF và AVIF ngay trong trình duyệt. Kiểm tra kết quả trước khi lưu, riêng tư trên thiết bị của bạn.',
+    seoDescription: 'Chuyển đổi từng ảnh một cách chính xác: JPG, PNG, WebP, HEIC, SVG, BMP, GIF và AVIF ngay trong trình duyệt. Kiểm tra kết quả trước khi lưu.',
     h1: 'Chuyển Đổi Ảnh Online Miễn Phí',
     subtitle:
       'Được tạo ra cho từng lần chuyển đổi lẻ — một ảnh cho email, một logo cho bài thuyết trình, một ảnh chụp màn hình cho ticket hỗ trợ — công cụ chuyển đổi ảnh chính xác này chuyển từng file một giữa JPG, PNG, WebP, HEIC, SVG, BMP, GIF và AVIF. Chỉnh chất lượng xuất, chọn màu lót cho vùng trong suốt, và chuyển đổi ngay trên máy mà không cần tải file lên. Với cả thư mục ảnh và thư viện tài nguyên, hãy dùng công cụ Chuyển Đổi Ảnh Hàng Loạt.',
@@ -542,7 +542,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     shortDescription: 'Gộp ảnh JPG, PNG, WebP và HEIC thành file PDF nhiều trang.',
     category: 'convert',
     seoTitle: 'Chuyển Ảnh Sang PDF Miễn Phí – Gộp Nhiều Ảnh Thành PDF',
-    seoDescription: 'Biến nhiều ảnh thành một tài liệu với công cụ chuyển ảnh sang PDF chạy trong trình duyệt. Sắp xếp lại trang, chọn khổ A4 hoặc Letter, đặt lề và lưu trực tiếp ngoại tuyến.',
+    seoDescription: 'Biến nhiều ảnh thành một tài liệu với công cụ chuyển ảnh sang PDF chạy trong trình duyệt. Sắp xếp lại trang, chọn khổ A4 hoặc Letter, đặt lề và lưu ngoại tuyến.',
     h1: 'Chuyển Ảnh Sang PDF Online Miễn Phí',
     subtitle:
       'Lý tưởng cho học sinh, freelancer, kế toán và bất kỳ ai cần nộp CMND hoặc hóa đơn, công cụ chuyển ảnh sang PDF riêng tư này gộp nhiều ảnh thành một file PDF nhiều trang sắc nét. Sắp xếp trang tự do, chọn khổ A4, Letter Mỹ hoặc Vừa Khít Ảnh, chỉnh lề và chất lượng, rồi tạo tài liệu ngay trên máy mà không tải lên máy chủ nào.',
@@ -710,7 +710,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     shortDescription: 'Kiểm tra cài đặt máy ảnh EXIF, tọa độ GPS và dữ liệu PNG/WebP.',
     category: 'privacy',
     seoTitle: 'Xem Metadata Ảnh – Kiểm Tra Dữ Liệu EXIF & GPS Miễn Phí',
-    seoDescription: 'Kiểm tra thẻ EXIF máy ảnh, tọa độ GPS, dấu thời gian và các chunk PNG hoặc WebP bằng công cụ xem metadata ảnh riêng tư của chúng tôi. Sao chép hoặc xuất toàn bộ metadata JSON ngay trên máy.',
+    seoDescription: 'Kiểm tra thẻ EXIF máy ảnh, tọa độ GPS và dấu thời gian bằng công cụ xem metadata riêng tư. Sao chép hoặc xuất metadata JSON ngay trên máy.',
     h1: 'Trình Xem Metadata Ảnh & EXIF',
     subtitle:
       'Được tạo cho nhiếp ảnh gia kiểm tra cài đặt ống kính, lập trình viên gỡ lỗi header, và bất kỳ ai kiểm tra quyền riêng tư trước khi đăng ảnh, công cụ xem metadata ảnh chạy trong trình duyệt của chúng tôi kiểm tra byte thô của file ngay trên máy. Khám phá các thẻ EXIF ẩn, tọa độ GPS, dấu thời gian và chunk PNG hoặc WebP mà không tải lên một pixel nào.',
@@ -873,7 +873,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     shortDescription: 'Xóa EXIF, vị trí GPS, thông tin máy ảnh và bình luận một cách riêng tư.',
     category: 'privacy',
     seoTitle: 'Xóa Metadata Ảnh Miễn Phí – Xóa Thẻ EXIF & GPS',
-    seoDescription: 'Xóa metadata ảnh một cách an toàn, bao gồm chi tiết máy ảnh EXIF và vị trí GPS, ngay trong trình duyệt. Xóa nhị phân không mất dữ liệu cho JPG và PNG với xuất ZIP.',
+    seoDescription: 'Xóa metadata ảnh một cách an toàn, bao gồm chi tiết máy ảnh EXIF và vị trí GPS, ngay trong trình duyệt. Xóa nhị phân không mất dữ liệu cho JPG và PNG.',
     h1: 'Xóa Metadata Ảnh Online',
     subtitle:
       'Được thiết kế cho người bán hàng trên sàn, nhà báo, phụ huynh và người dùng quan tâm đến quyền riêng tư, công cụ này giúp bạn xóa metadata ảnh vĩnh viễn trước khi chia sẻ ảnh lên mạng. Xóa mẫu máy ảnh EXIF, tọa độ GPS, dấu thời gian chụp và chunk văn bản ẩn ngay trong trình duyệt bằng cách xóa nhị phân không mất dữ liệu hoặc mã hóa lại Canvas sạch.',
@@ -1204,7 +1204,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     shortDescription: 'Lấy màu pixel chính xác từ bất kỳ ảnh nào theo HEX, RGB, HSL và CMYK.',
     category: 'developer',
     seoTitle: 'Lấy Mã Màu Từ Ảnh – Kính Lúp 11×11, HEX & RGB Chính Xác',
-    seoDescription: 'Lấy mẫu từng pixel chính xác với kính lúp phóng đại 11×11. Đọc tọa độ pixel trực tiếp với giá trị HEX, RGB, HSL và CMYK theo từng pixel, và xuất biến CSS ngay trên máy.',
+    seoDescription: 'Lấy mẫu từng pixel chính xác với kính lúp phóng đại 11×11. Đọc tọa độ pixel trực tiếp với giá trị HEX, RGB, HSL và CMYK theo từng pixel, và xuất biến CSS.',
     h1: 'Công Cụ Lấy Mã Màu Từ Ảnh Online Miễn Phí',
     subtitle:
       'Chỉ vào đúng một pixel — không phải giá trị trung bình, không phải một vùng — và đọc màu thật của nó bằng công cụ lấy mã màu từ ảnh chạy trong trình duyệt của chúng tôi. Di chuột để xem kính lúp phóng đại 11×11 với tọa độ pixel (x, y) trực tiếp và giá trị HEX, bấm vào pixel để lưu mẫu màu, và xuất thuộc tính tùy chỉnh CSS mà không cần tải file lên. Được tạo cho nhà thiết kế web, lập trình viên frontend, stylist thương hiệu và họa sĩ minh họa làm việc với ảnh, logo và ảnh chụp màn hình.',
@@ -1367,7 +1367,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     shortDescription: 'Kiểm tra chiều rộng, chiều cao, tỉ lệ khung hình, megapixel và kích thước in.',
     category: 'developer',
     seoTitle: 'Kiểm Tra Kích Thước Ảnh – Pixel & Tỉ Lệ Khung Hình',
-    seoDescription: 'Dùng công cụ kiểm tra kích thước ảnh miễn phí để xem chiều rộng, chiều cao pixel, tỉ lệ khung hình, megapixel, kênh alpha và kích thước in 300 DPI theo lô ngay trong trình duyệt.',
+    seoDescription: 'Dùng công cụ kiểm tra kích thước ảnh miễn phí để xem chiều rộng, chiều cao pixel, tỉ lệ khung hình và megapixel theo lô ngay trong trình duyệt.',
     h1: 'Công Cụ Kiểm Tra Kích Thước Ảnh & Tỉ Lệ',
     subtitle:
       'Lý tưởng cho quản lý thương mại điện tử, người mua quảng cáo, lập trình viên giao diện và nhà thiết kế in ấn, công cụ kiểm tra kích thước ảnh của chúng tôi đọc chiều rộng, chiều cao pixel, tỉ lệ khung hình, megapixel và kích thước in 300 DPI chỉ trong vài giây. Thả cả loạt tài nguyên, xác thực yêu cầu pixel tối thiểu, và xuất báo cáo CSV hoặc JSON sạch một cách riêng tư trên thiết bị của bạn.',
@@ -1530,7 +1530,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     shortDescription: 'Cắt ảnh tương tác với tay cầm kéo, tỉ lệ khung hình và zoom.',
     category: 'crop-edit',
     seoTitle: 'Cắt Ảnh Online Miễn Phí – Cắt Ảnh & Đặt Tỉ Lệ',
-    seoDescription: 'Công cụ cắt ảnh tương tác trong trình duyệt với tay cầm kéo, mẫu tỉ lệ 1:1 đến 16:9 và zoom lên tới 300%. Cắt JPG, PNG, WebP và HEIC ngay trên máy, không tải lên.',
+    seoDescription: 'Công cụ cắt ảnh tương tác trong trình duyệt với tay cầm kéo, mẫu tỉ lệ 1:1 đến 16:9 và zoom lên tới 300%. Cắt JPG, PNG, WebP và HEIC ngay trên máy.',
     h1: 'Cắt Ảnh Online Miễn Phí',
     subtitle:
       'Được tạo cho nhà sáng tạo mạng xã hội, nhà thiết kế, học sinh và người bán hàng thương mại điện tử, công cụ cắt ảnh tương tác của chúng tôi giúp bạn đóng khung và cắt ảnh chính xác ngay trong trình duyệt. Khóa các tỉ lệ phổ biến từ 1:1 đến 16:9, phóng to tới 300% để chỉnh cạnh sát, và xuất ảnh cắt sạch ngay trên máy mà không tải lên.',
@@ -3027,7 +3027,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     shortDescription: 'Áp dụng bộ lọc xám, sepia, vintage, ấm, lạnh và noir với cường độ tùy chỉnh.',
     category: 'crop-edit',
     seoTitle: 'Bộ Lọc Ảnh Online Miễn Phí – Vintage, Sepia & Đen Trắng Noir',
-    seoDescription: 'Tạo phong cách cho ảnh nhanh với bộ lọc ảnh online miễn phí gồm Vintage, Sepia, Đen Trắng Noir, Ấm, Lạnh và Phai Mờ. Chỉnh cường độ bộ lọc ngay trong trình duyệt.',
+    seoDescription: 'Tạo phong cách cho ảnh nhanh với bộ lọc ảnh online miễn phí gồm Vintage, Sepia, Đen Trắng Noir, Ấm, Lạnh và Phai Mờ. Chỉnh cường độ bộ lọc trong trình duyệt.',
     h1: 'Bộ Lọc Ảnh Online Miễn Phí',
     subtitle:
       'Lý tưởng cho nhà sáng tạo, blogger và bất kỳ ai muốn khoác lên ảnh chụp hằng ngày một phong cách thống nhất, bộ lọc ảnh online miễn phí này cung cấp 11 tông màu được chọn lọc hiển thị qua ảnh thu nhỏ trực tiếp. Pha bất kỳ bộ lọc nào mượt mà bằng thanh trượt Cường Độ Bộ Lọc và lưu bản sao độ phân giải đầy đủ ngay trong trình duyệt.',
@@ -3526,7 +3526,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     shortDescription: 'Đổi metadata DPI JPEG/PNG (72/150/300/tùy chỉnh) không mất dữ liệu.',
     category: 'developer',
     seoTitle: 'Đổi DPI Ảnh Miễn Phí – Chuyển Sang 300 DPI Không Mất Dữ Liệu',
-    seoDescription: 'Cập nhật thẻ mật độ in JFIF/EXIF của JPEG và pHYs của PNG với công cụ đổi DPI ảnh miễn phí. Đặt DPI 72, 150, 300, 600 hoặc tùy chỉnh không mất dữ liệu ngay trong trình duyệt.',
+    seoDescription: 'Cập nhật thẻ mật độ in JFIF/EXIF của JPEG và pHYs của PNG với công cụ đổi DPI ảnh miễn phí. Đặt DPI 72, 150, 300, 600 hoặc tùy chỉnh không mất dữ liệu.',
     h1: 'Đổi DPI Ảnh Miễn Phí',
     subtitle:
       'Được tạo cho nhà thiết kế, cửa hàng in, tác giả và học sinh chuẩn bị file cho cổng in ấn, công cụ đổi DPI ảnh không mất dữ liệu này cập nhật header độ phân giải JPEG và PNG mà không chạm tới dữ liệu pixel. Chuyển sang DPI 72, 96, 150, 300, 600 hoặc tùy chỉnh theo lô với đọc lại đã xác minh.',
@@ -3854,7 +3854,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     category: 'developer',
     seoTitle: 'Base64 Sang Ảnh Miễn Phí – Giải Mã & Tải Ảnh Online',
     seoDescription:
-      'Chuyển chuỗi đã mã hoá trở lại thành ảnh với công cụ giải mã Base64 sang ảnh miễn phí. Tự động nhận dạng PNG, JPG, WebP, GIF, SVG và lưu ngay trên trình duyệt của bạn.',
+      'Chuyển chuỗi đã mã hoá trở lại thành ảnh với công cụ giải mã Base64 sang ảnh miễn phí. Tự động nhận dạng PNG, JPG, WebP, GIF, SVG và lưu ngay trên trình duyệt.',
     h1: 'Giải Mã Base64 Sang Ảnh',
     subtitle:
       'Dành cho lập trình viên web đang gỡ lỗi dữ liệu API, người làm email marketing kiểm tra icon nhúng và tester QA — công cụ giải mã Base64 sang ảnh chạy ngay trên trình duyệt này tái tạo Data URL và chuỗi Base64 thô thành tệp tải về được. Xem định dạng MIME đã nhận dạng, kích thước pixel và dung lượng byte một cách riêng tư ngay trên thiết bị của bạn.',
@@ -4493,7 +4493,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     category: 'compress',
     seoTitle: 'Nén Ảnh Xuống 50KB Online Miễn Phí – Hộ Chiếu & Biểu Mẫu',
     seoDescription:
-      'Nén ảnh xuống 50KB online miễn phí cho cổng hộ chiếu, biểu mẫu visa và ảnh đại diện. Tìm kiếm chất lượng nhị phân và thu nhỏ kích thước thông minh ngay trên trình duyệt.',
+      'Nén ảnh xuống 50KB online miễn phí cho cổng hộ chiếu, biểu mẫu visa và ảnh đại diện. Tìm kiếm chất lượng nhị phân và thu nhỏ thông minh ngay trên trình duyệt.',
     h1: 'Nén Ảnh Xuống 50KB Online',
     subtitle:
       'Chuẩn bị ảnh hộ chiếu, bản scan visa, chữ ký tay và ảnh đại diện nhỏ gọn cho giới hạn khắt khe của cổng nộp hồ sơ khi bạn cần nén ảnh xuống 50KB một cách đáng tin cậy. Chạy 100% ngay trên trình duyệt với tệp tối đa 25 MB, công cụ kết hợp tìm kiếm chất lượng nhị phân với thu nhỏ pixel tuỳ chọn để tài liệu nhạy cảm không bao giờ chạm tới máy chủ ngoài.',
@@ -4661,7 +4661,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     category: 'compress',
     seoTitle: 'Nén Ảnh Xuống 100KB Online Miễn Phí',
     seoDescription:
-      'Nén mọi ảnh xuống đúng 100KB online, miễn phí, ngay trên trình duyệt — cho cổng việc làm, CV và trang web. Xuất ZIP hàng loạt tức thì, không cần đăng ký, không tải lên.',
+      'Nén mọi ảnh xuống đúng 100KB online, miễn phí, ngay trên trình duyệt — cho cổng việc làm, CV và trang web. Xuất ZIP hàng loạt tức thì, không cần đăng ký.',
     h1: 'Nén Ảnh Xuống 100KB Online',
     subtitle:
       'Chạm đúng điểm ngọt của web và cổng nộp hồ sơ khi bạn nén ảnh xuống 100KB mà không hy sinh độ sắc nét. Dành cho ứng viên đính kèm ảnh chân dung hồ sơ, blogger chuẩn bị ảnh bìa bài viết nhanh và cổng nhân sự có giới hạn đính kèm chặt, công cụ thử cài đặt chất lượng và thu nhỏ tuỳ chọn ngay trong trình duyệt với đầu vào tối đa 25 MB.',
@@ -5161,7 +5161,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     category: 'compress',
     seoTitle: 'Nén Ảnh Hàng Loạt Online Miễn Phí – Thu Nhỏ & ZIP',
     seoDescription:
-      'Thu nhỏ hàng chục tệp với công cụ nén ảnh hàng loạt ngay trên trình duyệt. Áp dụng hồ sơ Web Nhanh, Email hoặc Độ Trung Thực Cao, theo dõi MB tiết kiệm được và tải một ZIP.',
+      'Thu nhỏ hàng chục tệp với công cụ nén ảnh hàng loạt ngay trên trình duyệt. Áp dụng hồ sơ Web Nhanh, Email hoặc Độ Trung Thực Cao và tải một ZIP.',
     h1: 'Nén Ảnh Hàng Loạt Miễn Phí',
     subtitle:
       'Thu nhỏ cả thư mục ảnh sản phẩm, bản sao lưu camera roll và tài nguyên website cùng lúc bằng công cụ nén ảnh hàng loạt miễn phí ngay trong trình duyệt. Dành cho đội thương mại điện tử, nhiếp ảnh gia và lập trình viên xử lý loạt lớn, công cụ kết hợp Hồ Sơ Lô Nhanh một cú nhấp và thanh trượt chất lượng tuỳ chỉnh với theo dõi tiến độ trực tiếp, so sánh trực quan từng tệp và tải một ZIP duy nhất tức thì.',
@@ -5332,7 +5332,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     category: 'compress',
     seoTitle: 'Nén Ảnh Theo Dung Lượng Mục Tiêu – Đúng KB Hoặc MB',
     seoDescription:
-      'Chạm đúng giới hạn tải lên với công cụ nén ảnh theo dung lượng mục tiêu ngay trên trình duyệt. Nhập bất kỳ giới hạn KB hay MB nào và dùng tìm kiếm chất lượng nhị phân cùng thu nhỏ pixel ngay trên máy.',
+      'Chạm đúng giới hạn tải lên với công cụ nén ảnh theo dung lượng mục tiêu. Nhập giới hạn KB hay MB bất kỳ và dùng tìm kiếm chất lượng nhị phân.',
     h1: 'Nén Ảnh Theo Dung Lượng Mục Tiêu',
     subtitle:
       'Nhập bất kỳ giới hạn tải lên KB hay MB chính xác nào — ví dụ 35 KB cho thẻ ID, 150 KB cho ảnh hero web hay 2 MB cho tệp đính kèm — với công cụ nén ảnh theo dung lượng mục tiêu chạy ngay trên trình duyệt. Dành cho nhà thiết kế, lập trình viên và ứng viên phải đối mặt quy tắc cổng không chuẩn, công cụ kết hợp tìm kiếm chất lượng nhị phân với thu nhỏ pixel tuỳ chọn trên tệp tối đa 25 MB, gọn gàng ngay trên thiết bị của bạn.',
@@ -5499,7 +5499,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     category: 'resize',
     seoTitle: 'Đổi Kích Thước Ảnh Hàng Loạt Online Miễn Phí – ZIP',
     seoDescription:
-      'Thu phóng hàng chục ảnh với công cụ đổi kích thước ảnh hàng loạt miễn phí ngay trên trình duyệt. Chọn Vừa Khung Tối Đa RxC, Chiều Rộng Đồng Đều, Pixel Chính Xác hoặc %, rồi tải một ZIP.',
+      'Thu phóng hàng chục ảnh với công cụ đổi kích thước ảnh miễn phí. Chọn Vừa Khung Tối Đa, Chiều Rộng Đồng Đều, Pixel Chính Xác hoặc %, rồi tải một ZIP.',
     h1: 'Đổi Kích Thước Ảnh Hàng Loạt Online Miễn Phí',
     subtitle:
       'Chuẩn hoá kích thước pixel trên toàn bộ buổi chụp sản phẩm, thư mục blog và album ảnh bằng công cụ đổi kích thước ảnh hàng loạt miễn phí chạy ngay trên trình duyệt. Dành cho người bán thương mại điện tử, đội nội dung và nhiếp ảnh gia, công cụ xử lý loạt ảnh dọc và ngang lẫn lộn qua Vừa Khung Tối Đa RxC, Chiều Rộng Đồng Đều, RxC Chính Xác hoặc thu phóng Theo Phần Trăm với tệp tối đa 25 MB và xuất ZIP tức thì.',
@@ -5671,7 +5671,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     category: 'convert',
     seoTitle: 'Chuyển Đổi Ảnh Hàng Loạt Miễn Phí – Đổi Định Dạng & ZIP',
     seoDescription:
-      'Đổi thư mục hỗn hợp với công cụ chuyển đổi ảnh hàng loạt miễn phí ngay trên trình duyệt. Biến loạt HEIC, PNG, SVG, AVIF và BMP thành WebP, JPG hoặc PNG kèm xuất ZIP.',
+      'Đổi thư mục hỗn hợp với công cụ chuyển đổi ảnh hàng loạt miễn phí ngay trên trình duyệt. Biến loạt HEIC, PNG, SVG, AVIF và BMP thành WebP, JPG hoặc PNG kèm ZIP.',
     h1: 'Chuyển Đổi Ảnh Hàng Loạt Miễn Phí',
     subtitle:
       'Thống nhất thư mục hỗn hợp gồm ảnh HEIC của Apple, ảnh tải AVIF, icon SVG, PNG trong suốt và bitmap BMP đời cũ trong một lần với công cụ chuyển đổi ảnh hàng loạt miễn phí. Dành cho lập trình viên, quản lý nội dung và người dùng phổ thông đang chuẩn hoá toàn bộ thư viện tài nguyên, công cụ chuyển đổi loạt ảnh tối đa 25 MB mỗi tệp gọn gàng thành WebP, JPG hoặc PNG ngay trên máy, kèm hậu tố tên tệp tuỳ chọn và tải một ZIP duy nhất.',
@@ -5841,7 +5841,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     category: 'compress',
     seoTitle: 'Tối Ưu Ảnh Cho Website Miễn Phí – Tăng Tốc Core Web Vitals',
     seoDescription:
-      'Thu nhỏ tài nguyên trang nặng với công cụ tối ưu ảnh cho website miễn phí ngay trên trình duyệt. Chọn mẫu WebP, xoá thẻ EXIF, sao chép thẻ HTML img responsive và lưu ZIP.',
+      'Thu nhỏ tài nguyên trang nặng với công cụ tối ưu ảnh cho website miễn phí ngay trên trình duyệt. Chọn mẫu WebP, xoá thẻ EXIF.',
     h1: 'Tối Ưu Ảnh Cho Website (Chuẩn Core Web Vitals)',
     subtitle:
       'Chuẩn bị đồ hoạ website tải nhanh được thiết kế cho Core Web Vitals (LCP và CLS) bằng công cụ tối ưu ảnh cho website miễn phí trực tiếp trong trình duyệt. Dành cho lập trình viên front-end, chủ shop Shopify và SEO kỹ thuật, công cụ kết hợp mẫu WebP và JPG đã thử nghiệm kỹ tối đa 25 MB mỗi tệp với xoá EXIF tự động, thẻ HTML <img> sao chép được và tải một ZIP duy nhất.',
@@ -6182,7 +6182,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     category: 'convert',
     seoTitle: 'Chuyển HEIC Sang JPG Miễn Phí – Đổi Ảnh iPhone',
     seoDescription:
-      'Chuyển ảnh HEIC của iPhone sang JPG cho người dùng Windows, ứng viên và phòng ảnh. Công cụ chuyển HEIC sang JPG miễn phí với giải mã WebAssembly ngay trên máy, riêng tư trong trình duyệt, xuất ZIP hàng loạt.',
+      'Chuyển ảnh HEIC của iPhone sang JPG cho người dùng Windows, ứng viên và phòng ảnh. Công cụ miễn phí với giải mã WebAssembly ngay trên máy.',
     h1: 'Chuyển HEIC Sang JPG Online Miễn Phí',
     subtitle:
       'Windows không mở được ảnh HEIC của iPhone ngay khi xuất xưởng — hãy chuyển chúng thành tệp .jpg đọc được ở mọi nơi với công cụ chuyển HEIC sang JPG miễn phí, chạy ngay trên trình duyệt. Lý tưởng cho người dùng Windows, ứng viên và phòng ảnh từ chối định dạng Hiệu Suất Cao của Apple, công cụ giải mã tối đa 25 MB mỗi tệp qua WebAssembly phía máy khách với chất lượng chỉnh được và tải một ZIP hàng loạt.',
@@ -6347,7 +6347,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     category: 'convert',
     seoTitle: 'Chuyển JPG Sang PNG Miễn Phí – Không Mất Chất Lượng',
     seoDescription:
-      'Đổi ảnh JPEG thành tệp không mất dữ liệu với công cụ chuyển JPG sang PNG miễn phí. Chuyển đổi ảnh đơn lẻ hoặc hàng loạt ngay trên trình duyệt với độ trung thực pixel và xuất ZIP.',
+      'Đổi ảnh JPEG thành tệp không mất dữ liệu với công cụ chuyển JPG sang PNG miễn phí. Chuyển đổi ảnh đơn lẻ hoặc hàng loạt ngay trên trình duyệt với xuất ZIP.',
     h1: 'Chuyển JPG Sang PNG Online Miễn Phí',
     subtitle:
       'Chuyển ảnh .jpg và .jpeg chuẩn gọn gàng thành tệp .png không mất dữ liệu bằng công cụ chuyển JPG sang PNG miễn phí chạy trực tiếp trong trình duyệt. Dành cho cửa hàng in, biên tập đồ hoạ và biểu mẫu web yêu cầu nghiêm ngặt tải lên PNG, công cụ khoá pixel hiện có mà không gây thêm hư hại nén lossy trên loạt ảnh tối đa 25 MB mỗi ảnh kèm xuất ZIP tức thì.',
@@ -6667,7 +6667,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     category: 'convert',
     seoTitle: 'Chuyển JPG Sang WebP Miễn Phí – Web Nhanh Hơn',
     seoDescription:
-      'Chuyển ảnh JPG sang WebP hiện đại online miễn phí ngay trên trình duyệt. Thu nhỏ ảnh hero, ảnh sản phẩm và ảnh nổi bật blog cho trang nhanh hơn và Core Web Vitals tốt hơn, kèm thanh trượt chất lượng và ZIP hàng loạt.',
+      'Chuyển ảnh JPG sang WebP miễn phí ngay trên trình duyệt. Thu nhỏ ảnh hero và ảnh sản phẩm cho trang nhanh hơn, kèm thanh trượt chất lượng và ZIP hàng loạt.',
     h1: 'Chuyển JPG Sang WebP Online Miễn Phí',
     subtitle:
       'Biến ảnh JPG từ máy ảnh — ảnh hero, ảnh sản phẩm và ảnh nổi bật blog — thành tệp WebP hiện đại nhẹ với công cụ chuyển JPG sang WebP miễn phí, chạy hoàn toàn ngay trên trình duyệt. Dành cho nhiếp ảnh gia, blogger và chủ cửa hàng cần trang nhanh hơn và Core Web Vitals tốt hơn, công cụ chuyển tệp JPG tối đa 25 MB mỗi ảnh ở chất lượng mặc định 82%, mức chỉnh cho ảnh máy ảnh đã nén sẵn thay vì đồ hoạ không mất dữ liệu, kèm xử lý hàng loạt và tải ZIP một cú nhấp, và không gì được tải lên.',
@@ -6987,7 +6987,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     category: 'convert',
     seoTitle: 'Chuyển PNG Sang WebP Miễn Phí – Logo Vẫn Trong Suốt',
     seoDescription:
-      'Chuyển PNG sang WebP online miễn phí trong khi giữ nguyên độ trong suốt. Thu nhỏ logo, icon và ảnh chụp màn hình ngay trên trình duyệt với thanh trượt chất lượng và xuất ZIP.',
+      'Chuyển PNG sang WebP online miễn phí trong khi giữ nguyên độ trong suốt. Thu nhỏ logo, icon và ảnh chụp màn hình với thanh trượt chất lượng.',
     h1: 'Chuyển PNG Sang WebP Online Miễn Phí',
     subtitle:
       'Thu nhỏ logo PNG trong suốt nặng, icon và ảnh chụp màn hình thành tệp WebP gọn nhẹ với công cụ chuyển PNG sang WebP miễn phí, ngay trên trình duyệt. Dành cho lập trình viên web và nhà thiết kế cần đồ hoạ trong suốt tải nhanh, công cụ chuyển tệp PNG tối đa 25 MB mỗi ảnh ở chất lượng mặc định 85% trong khi giữ nguyên toàn bộ kênh alpha, kèm xử lý hàng loạt và tải ZIP.',
@@ -7147,7 +7147,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     category: 'convert',
     seoTitle: 'Chuyển WebP Sang PNG Miễn Phí – Giữ Trong Suốt',
     seoDescription:
-      'Chuyển WebP sang PNG không mất dữ liệu online miễn phí ngay trên trình duyệt. Độ trong suốt đầy đủ giữ nguyên, kích thước pixel không bao giờ đổi, và loạt ảnh xuất thành một ZIP.',
+      'Chuyển WebP sang PNG không mất dữ liệu online miễn phí ngay trên trình duyệt. Độ trong suốt đầy đủ giữ nguyên, kích thước pixel không bao giờ đổi.',
     h1: 'Chuyển WebP Sang PNG Online Miễn Phí',
     subtitle:
       'Biến bản tải WebP thành tệp PNG không mất dữ liệu phổ biến với công cụ chuyển WebP sang PNG miễn phí, hoàn toàn ngay trên trình duyệt. Dành cho nhà thiết kế, biên tập viên và bất kỳ ai mà ứng dụng hay cửa hàng in của họ từ chối WebP, công cụ chuyển tệp WebP tối đa 25 MB mỗi ảnh mà không mất chất lượng và giữ nguyên độ trong suốt alpha đầy đủ, kèm xử lý hàng loạt và tải ZIP.',
@@ -7307,7 +7307,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     category: 'convert',
     seoTitle: 'Chuyển SVG Sang PNG Miễn Phí – Xuất Sắc Nét 1x Đến 4x',
     seoDescription:
-      'Chuyển vector SVG sang PNG trong suốt online miễn phí ngay trên trình duyệt. Xuất PNG độ phân giải cao 1x, 2x, 3x hoặc 4x sắc nét ngay trên máy, với giới hạn trung thực về tài nguyên ngoài.',
+      'Chuyển vector SVG sang PNG trong suốt online miễn phí ngay trên trình duyệt. Xuất PNG độ phân giải cao 1x, 2x, 3x hoặc 4x sắc nét ngay trên máy.',
     h1: 'Chuyển SVG Sang PNG Online Miễn Phí',
     subtitle:
       'Raster hoá logo, icon và minh hoạ SVG thành PNG trong suốt sắc nét với công cụ chuyển SVG sang PNG miễn phí, hoàn toàn ngay trên trình duyệt. Dành cho nhà thiết kế và lập trình viên cần xuất độ phân giải cao cho slide, tài liệu và cửa hàng ứng dụng, công cụ hiển thị SVG tự chứa ở tỉ lệ 1×, 2×, 3× hoặc 4× (tối đa 8000px) kèm xử lý hàng loạt và tải ZIP.',
@@ -7472,7 +7472,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     category: 'convert',
     seoTitle: 'Chuyển AVIF Sang JPG Miễn Phí – Mở AVIF Ở Mọi Nơi',
     seoDescription:
-      'Chuyển ảnh AVIF sang JPG phổ biến online miễn phí ngay trên trình duyệt. Giải mã AVIF gốc, bộ chọn lót cho độ trong suốt, điều khiển chất lượng và xuất ZIP hàng loạt.',
+      'Chuyển ảnh AVIF sang JPG phổ biến online miễn phí ngay trên trình duyệt. Giải mã AVIF gốc, bộ chọn lót cho độ trong suốt và điều khiển chất lượng.',
     h1: 'Chuyển AVIF Sang JPG Online Miễn Phí',
     subtitle:
       'Biến ảnh .avif hiện đại thành tệp .jpg được hỗ trợ phổ biến với công cụ chuyển AVIF sang JPG miễn phí, dùng bộ giải mã AVIF có sẵn của trình duyệt. Dành cho bất kỳ ai tải tệp AVIF mà trình chỉnh sửa, ứng dụng office hay biểu mẫu tải lên không mở được, công cụ chuyển tệp AVIF tối đa 25 MB mỗi ảnh ở chất lượng mặc định 88%, kèm bộ chọn màu lót và xuất ZIP hàng loạt — không gì được tải lên.',
@@ -7632,7 +7632,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     category: 'convert',
     seoTitle: 'Chuyển BMP Sang JPG Miễn Phí – Giảm Dung Lượng Bitmap Nhanh',
     seoDescription:
-      'Chuyển bitmap BMP chưa nén sang JPG gọn nhẹ online miễn phí ngay trên trình duyệt. Cắt dung lượng tệp 85–95% một cách riêng tư, kèm thanh trượt chất lượng và tải ZIP hàng loạt.',
+      'Chuyển bitmap BMP chưa nén sang JPG gọn nhẹ online miễn phí ngay trên trình duyệt. Cắt dung lượng tệp 85–95% một cách riêng tư, kèm thanh trượt chất lượng.',
     h1: 'Chuyển BMP Sang JPG Online Miễn Phí',
     subtitle:
       'Biến bitmap BMP Windows chưa nén khổng lồ thành tệp JPG nhẹ có thể chia sẻ với công cụ chuyển BMP sang JPG miễn phí, ngay trên trình duyệt. Dành cho bất kỳ ai dọn thư mục ảnh chụp màn hình .bmp đời cũ, bản scan hay ảnh xuất Paint, công cụ chuyển tệp BMP tối đa 25 MB mỗi ảnh ở chất lượng mặc định 88% — thường thu nhỏ 85–95% — kèm xử lý hàng loạt và tải ZIP.',

@@ -293,7 +293,7 @@ export const TOOLS_REGISTRY: ToolDefinition[] = [
     category: 'convert',
     seoTitle: 'Free Online Image Converter – JPG, PNG, WebP & HEIC',
     seoDescription:
-      'Convert one image at a time with precision: JPG, PNG, WebP, HEIC, SVG, BMP, GIF, and AVIF in your browser. Inspect each result before saving, privately on your device.',
+      'Convert one image at a time with precision: JPG, PNG, WebP, HEIC, SVG, BMP, GIF, and AVIF in your browser. Inspect each result before saving.',
     h1: 'Free Online Image Converter',
     subtitle:
       'Built for the one-off conversion — a single photo for an email, one logo for a deck, one screenshot for a ticket — this precision image converter switches one file at a time between JPG, PNG, WebP, HEIC, SVG, BMP, GIF, and AVIF. Adjust output quality, pick a matte fill for transparent cutouts, and convert locally without uploading files. For whole folders and asset libraries, use the Bulk Image Converter instead.',
@@ -1567,7 +1567,7 @@ export const TOOLS_REGISTRY: ToolDefinition[] = [
     category: 'developer',
     seoTitle: 'Image Color Picker – 11×11 Pixel Loupe, Exact HEX & RGB',
     seoDescription:
-      'Sample one exact pixel at a time with an 11×11 magnified loupe. Read live pixel coordinates with per-pixel HEX, RGB, HSL, and CMYK values, and export CSS variables locally.',
+      'Sample one exact pixel at a time with an 11×11 magnified loupe. Read per-pixel HEX, RGB, HSL, and CMYK values and export CSS variables locally.',
     h1: 'Free Online Image Color Picker',
     subtitle:
       'Point at one exact pixel — not an average, not a region — and read its true color with our browser image color picker. Hover to inspect an 11×11 magnified loupe with live (x, y) pixel coordinates and HEX readout, click pixels to save swatches, and export CSS custom properties without uploading your files. Built for web designers, frontend developers, brand stylists, and illustrators working with photos, logos, and screenshots.',
@@ -7685,7 +7685,7 @@ export const TOOLS_REGISTRY: ToolDefinition[] = [
     category: 'convert',
     seoTitle: 'HEIC to JPG Converter Free – Convert iPhone Photos',
     seoDescription:
-      'Convert iPhone HEIC photos to JPG for Windows users, job applicants, and photo labs. Free HEIC to JPG converter with local WebAssembly decoding, private in your browser, batch ZIP export.',
+      'Convert iPhone HEIC photos to JPG for Windows users, job applicants, and photo labs — free, with local WebAssembly decoding and batch ZIP export.',
     h1: 'Free Online HEIC to JPG Converter',
     subtitle:
       'Windows cannot open iPhone HEIC photos out of the box — convert them into universally readable .jpg files with our free HEIC to JPG converter, running locally in your browser. Ideal for Windows users, job applicants, and photo labs that reject Apple’s High Efficiency format, it decodes up to 25 MB per file via client-side WebAssembly with adjustable quality and single-ZIP batch downloads.',
@@ -8305,7 +8305,7 @@ export const TOOLS_REGISTRY: ToolDefinition[] = [
     category: 'convert',
     seoTitle: 'JPG to WebP Converter Free – Shrink JPGs for Faster Sites',
     seoDescription:
-      'Convert JPG photos to modern WebP online free in your browser. Shrink hero images, product photos, and blog featured images for faster pages and better Core Web Vitals, with a quality slider and batch ZIP.',
+      'Convert JPG photos to modern WebP free in your browser. Shrink hero, product, and blog images for faster pages, with a quality slider and batch ZIP.',
     h1: 'Free Online JPG to WebP Converter',
     subtitle:
       'Turn camera JPG photos — hero images, product photos, and blog featured images — into lightweight modern WebP files with our free JPG to WebP converter, running entirely in your browser. Built for photographers, bloggers, and store owners who need faster pages and better Core Web Vitals, it converts JPG files up to 25 MB each at 82% quality by default, a setting tuned for already-compressed camera photos rather than lossless graphics, with batch processing and one-click ZIP downloads, and nothing is ever uploaded.',

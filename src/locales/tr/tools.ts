@@ -38,7 +38,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'resize',
     seoTitle: 'Resim Boyutlandırma Ücretsiz – Piksel veya Yüzde ile',
     seoDescription:
-      'Resim boyutlandırma ücretsiz ve çevrimiçi: tam piksel, yüzde veya sosyal medya şablonlarıyla boyut değiştirin. Toplu işlemi tarayıcınızda yapın, hepsini ZIP olarak indirin.',
+      'Resim boyutlandırma ücretsiz ve çevrimiçi: tam piksel, yüzde veya sosyal medya şablonlarıyla boyut değiştirin. Toplu işlemi yapın, hepsini ZIP olarak indirin.',
     h1: 'Resim Boyutlandırma Ücretsiz',
     subtitle:
       'Tarayıcıda çalışan resim boyutlandırıcımız, web tasarımcılarının, çevrimiçi satıcıların, blog yazarlarının ve günlük kullanıcıların fotoğraflarını tam piksel boyutlarına veya yüzde oranlarına saniyeler içinde ayarlamasını sağlar. Bozulmayı önlemek için oranı kilitleyin, tek tıkla sosyal medya şablonları uygulayın veya bütün bir klasörü yerel olarak, hiçbir şeyi sunucuya yüklemeden işleyin.',
@@ -207,7 +207,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'convert',
     seoTitle: 'Resim Dönüştürme Ücretsiz – JPG, PNG, WebP ve HEIC Çevirme',
     seoDescription:
-      'Resim dönüştürme ücretsiz ve çevrimiçi: JPG, PNG, WebP, HEIC, SVG, BMP, GIF ve AVIF arasında dönüştürün. Cihazınızda toplu dönüştürme, ayarlanabilir kalite ve ZIP indirme.',
+      'Resim dönüştürme ücretsiz ve çevrimiçi: JPG, PNG, WebP, HEIC, SVG, BMP, GIF ve AVIF arasında dönüştürün. Cihazınızda toplu dönüştürme ve ZIP indirme.',
     h1: 'Resim Dönüştürme Ücretsiz',
     subtitle:
       'iPhone fotoğrafçıları, web geliştiricileri, pazarlama uzmanları ve ofis ekipleri için tasarlanan bu tarayıcı içi resim dönüştürücü; JPG, PNG, WebP, HEIC, SVG, BMP, GIF ve AVIF arasında zahmetsizce geçiş yapar. Çıktı kalitesini ayarlayın, şeffaf kırpıntılar için mat dolgu rengi seçin ve bütün klasörleri yerel olarak, dosya yüklemeden dönüştürün.',
@@ -376,7 +376,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'crop-edit',
     seoTitle: 'Resim Kırpma Ücretsiz – Fotoğrafları Çevrimiçi Kırpın',
     seoDescription:
-      'Resim kırpma ücretsiz ve çevrimiçi: tutamaçlar, 1:1 ile 16:9 arası oranlar ve yüzde 300 yakınlaştırma ile kırpın. JPG, PNG, WebP ve HEIC dosyalarını tarayıcınızda kırpın, hiçbir şey yüklemeyin.',
+      'Resim kırpma ücretsiz ve çevrimiçi: tutamaçlar, 1:1 ile 16:9 arası oranlar ve yüzde 300 yakınlaştırma ile kırpın. JPG, PNG, WebP ve HEIC kırpın.',
     h1: 'Resim Kırpma Ücretsiz',
     subtitle:
       'Sosyal medya içerik üreticileri, tasarımcılar, öğrenciler ve e-ticaret satıcıları için tasarlanan etkileşimli resim kırpıcımız, fotoğrafları doğrudan tarayıcınızda hassas bir şekilde çerçeveleyip kırpmanızı sağlar. 1:1 ile 16:9 arası popüler oranları sabitleyin, ince kenarlar için yüzde 300 boyutuna kadar yakınlaştırın ve kırpıntıları yerel olarak, yükleme yapmadan kaydedin.',
@@ -529,7 +529,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'crop-edit',
     seoTitle: 'Filigran Ekleme Ücretsiz – Metin ve Logo ile Çevrimiçi',
     seoDescription:
-      'Fotoğraflarınızı ücretsiz filigran ile tarayıcınızda koruyun. Özel metin veya şeffaf PNG/SVG logo ekleyin, sürükleyerek yerleştirin veya çapraz desende tekrarlayın.',
+      'Fotoğraflarınızı ücretsiz filigran ile tarayıcınızda koruyun. Özel metin veya şeffaf PNG/SVG logo ekleyin, sürükleyerek yerleştirin.',
     h1: 'Ücretsiz Çevrimiçi Filigran Ekleme Aracı',
     subtitle:
       'Fotoğrafçılar, illüstratörler, Etsy satıcıları ve dijital ajanslar için tasarlanan bu gizli tarayıcı aracı, sunucuya yükleme yapmadan net bir metin veya logo filigranı ekler. Filigranınızı tuval üzerinde serbestçe sürükleyin, 9 hazır konumdan birine yerleştirin veya eğik bir deseni bütün fotoğraf boyunca tekrarlayın.',
@@ -1020,7 +1020,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'privacy',
     seoTitle: 'Resim Meta Verilerini Görme Ücretsiz – EXIF ve GPS İnceleyin',
     seoDescription:
-      'EXIF etiketlerini, GPS koordinatlarını ve PNG veya WebP bloklarını bu meta veri görüntüleyiciyle inceleyin. JSON raporunu tarayıcınızda kopyalayın veya kaydedin.',
+      'EXIF etiketlerini, GPS koordinatlarını ve PNG veya WebP bloklarını bu meta veri görüntüleyiciyle inceleyin. JSON raporunu tarayıcınızda kopyalayın.',
     h1: 'Resim Meta Veri ve EXIF Görüntüleyici',
     subtitle:
       'Lens ayarlarını inceleyen fotoğrafçılar, başlıkları ayıklayan geliştiriciler ve paylaşmadan önce gizliliğini kontrol eden herkes için tasarlanan resim meta veri görüntüleyicimiz, dosyanın ham baytlarını yerel olarak inceler. Tek bir piksel bile yüklemeden gizli EXIF etiketlerini, GPS koordinatlarını, zaman damgalarını ve PNG veya WebP bloklarını ortaya çıkarır.',
@@ -1845,7 +1845,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'crop-edit',
     seoTitle: 'Resim Bulanıklaştırma Ücretsiz – Sansür ve Pikselleştirme',
     seoDescription:
-      'Resim bölgelerini çevrimiçi bulanıklaştırın veya pikselleştirin. Yumuşak sansür fırçası veya tam çerçeve moduyla yüzleri, plakaları ve özel metni tarayıcınızda gizleyin.',
+      'Resim bölgelerini çevrimiçi bulanıklaştırın veya pikselleştirin. Yumuşak sansür fırçası veya tam çerçeve moduyla yüzleri ve plakaları tarayıcınızda gizleyin.',
     h1: 'Resim Bulanıklaştırma ve Pikselleştirme',
     subtitle:
       'Gazeteciler, öğretmenler, çevrimiçi pazar satıcıları ve gizliliğine önem veren günlük kullanıcılar için hazırlanan bu tarayıcı aracı, paylaşmadan önce resim detaylarını kalıcı olarak bulanıklaştırmanızı veya pikselleştirmenizi sağlar. Etkileşimli sansür fırçasıyla yüzleri, plakaları veya adresleri seçerek boyayın ya da yumuşak bulanıklık ve pikselleştirmeyi bütün çerçeveye yerel olarak uygulayın.',
@@ -2521,7 +2521,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'crop-edit',
     seoTitle: 'Resim Parlaklık Ayarlama Ücretsiz – Fotoğraf Aydınlatın',
     seoDescription:
-      'Fotoğraf ışığını ücretsiz resim parlaklık düzenleyiciyle hızlıca ayarlayın. Yüzde −100 ile +100 arasında kaydırın, hazır şablonları kullanın ve öncesi sonrasını karşılaştırın.',
+      'Fotoğraf ışığını ücretsiz düzenleyiciyle hızlıca ayarlayın. Yüzde −100 ile +100 arasında kaydırın, hazır şablonları kullanın ve öncesi sonrasını karşılaştırın.',
     h1: 'Resim Parlaklık Düzenleyici Ücretsiz',
     subtitle:
       'Az pozlanmış fotoğrafları düzelten fotoğrafçılar, odaları aydınlatan emlakçılar ve ürün fotoğraflarını parlatmak isteyen satıcılar için oluşturulan tarayıcı içi resim parlaklık düzenleyicimiz, orijinalleri yüklemeden ışığı yumuşak bir şekilde ayarlar. Kaydırıcıyı yüzde −100 ile +100 arasında hareket ettirin, anında ışık şablonlarını deneyin ve sonuçları canlı bölünmüş karşılaştırmayla inceleyin.',
@@ -3013,7 +3013,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'crop-edit',
     seoTitle: 'Resim Filtreleri Ücretsiz – Vintage ve Sepya Filtreleri',
     seoDescription:
-      'Resim filtrelerini ücretsiz uygulayın: vintage, sepya, siyah beyaz, sıcak, soğuk ve daha fazlası. Filtre yoğunluğunu yüzde 0 ile 100 arasında ayarlayın; kayıt yok.',
+      'Resim filtrelerini ücretsiz uygulayın: vintage, sepya, siyah beyaz, sıcak, soğuk ve daha fazlası. Filtre yoğunluğunu yüzde 0 ile 100 arasında ayarlayın.',
     h1: 'Resim Filtreleri Ücretsiz',
     subtitle:
       'İçerik üreticileri, blog yazarları ve günlük fotoğraflarına tutarlı bir estetik katmak isteyen herkes için ideal olan bu ücretsiz resim filtreleri, canlı küçük resimli 11 seçilmiş renk tonu sunar. Herhangi bir filtreyi yoğunluk kaydırıcısıyla akıcı bir şekilde harmanlayın ve tam çözünürlüklü kopyaları tarayıcınızda kaydedin.',
@@ -3679,7 +3679,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'developer',
     seoTitle: 'Resimden Base64 Oluşturma Ücretsiz – Veri URL ve HTML',
     seoDescription:
-      'Resimleri ücretsiz Base64 formatına dönüştürün: veri URL, saf Base64, HTML <img> etiketleri ve CSS url() kuralları oluşturun. Tek tıkla kopyalayın; hepsi tarayıcınızda.',
+      'Resimleri ücretsiz Base64 formatına dönüştürün: veri URL, saf Base64, HTML <img> etiketleri ve CSS url() kuralları oluşturun. Tek tıkla kopyalayın.',
     h1: 'Resimden Base64 Dönüştürücü',
     subtitle:
       'Ön yüz geliştiricileri, e-posta şablonu programcıları ve teknik yazarlar için oluşturulan bu yerel resimden Base64 dönüştürücü, ikili resim öğelerini tek adımda kopyalamaya hazır metin dizelerine dönüştürür. Kendi simgelerinizi yüklemeden Veri URL, Saf Base64, HTML img ve CSS url() sekmeleri arasında anında geçiş yapın.',
@@ -3844,7 +3844,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'developer',
     seoTitle: 'Base64 Görüntüye Çevirme Ücretsiz – Çevrimiçi Kod Çözücü',
     seoDescription:
-      'Base64 görüntüye çevirme ücretsiz ve çevrimiçi: veri URL adresini veya saf Base64 kodunu yapıştırın, resmi anında görün. PNG, JPG, WebP, GIF ve SVG formatlarını tarayıcınızda algılar.',
+      'Base64 görüntüye çevirme ücretsiz ve çevrimiçi: veri URL adresini veya saf Base64 kodunu yapıştırın, resmi anında görün. PNG, JPG, WebP, GIF ve SVG algılar.',
     h1: 'Base64 Görüntüye Çevirici',
     subtitle:
       'API yüklemelerinde hata ayıklayan web mühendisleri, gömülü simgeleri inceleyen e-posta uzmanları ve kalite testçileri için tasarlanan bu tarayıcı içi Base64 görüntüye çevirici, veri URL adreslerini ve saf Base64 dizelerini indirilebilir dosyalara dönüştürür. Algılanan MIME türünü, piksel boyutlarını ve bayt boyutunu cihazınızda, gizli bir şekilde inceleyin.',
@@ -4004,7 +4004,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'developer',
     seoTitle: 'Renk Paleti Çıkarıcı Ücretsiz – Fotoğraftan Renk Bulma',
     seoDescription:
-      'Fotoğraftan renk paleti çıkarma ücretsiz ve çevrimiçi: 3 ile 12 arasında renk örneği, HEX, RGB ve HSL kodları, CSS değişkenleri, JSON ve PNG kartı; hepsi tarayıcınızda.',
+      'Fotoğraftan renk paleti çıkarma ücretsiz ve çevrimiçi: 3 ile 12 arasında renk örneği, HEX, RGB ve HSL kodları, CSS değişkenleri, JSON ve PNG kartı.',
     h1: 'Renk Paleti Çıkarıcı Ücretsiz',
     subtitle:
       'Median-Cut niceleme ile çalışan tarayıcı içi renk paleti çıkarıcımızla herhangi bir fotoğraf, illüstrasyon veya arayüz ekran görüntüsündeki ana renk uyumunu keşfedin. Arayüz tasarımcıları, marka stratejistleri ve ön yüz geliştiricileri için tasarlandı; bulunma yüzdeleriyle 3 ile 12 arasında dengeli örnek üretir, tek tıkla HEX, RGB ve HSL kodlarını kopyalar, CSS özel özellikleri, JSON verileri ve paylaşılabilir PNG palet kartları sunar; hepsi cihazınızda yerel olarak çalışır.',
@@ -4326,7 +4326,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'create',
     seoTitle: 'Kolaj Yapma Ücretsiz – Fotoğraf Kolajı Oluşturma',
     seoDescription:
-      'Kolaj yapma ücretsiz ve çevrimiçi, tarayıcınızda: 2×2 ve 3×3 ızgara veya şeritler, hücreleri sürükleyerek değiştirin ve 4000 piksele kadar JPG veya PNG olarak kaydedin.',
+      'Kolaj yapma ücretsiz ve çevrimiçi: 2×2 ve 3×3 ızgara veya şeritler, hücreleri sürükleyerek değiştirin ve 4000 piksele kadar JPG veya PNG kaydedin.',
     h1: 'Resim Kolaj Yapıcı Ücretsiz',
     subtitle:
       'Temiz fotoğraf ızgaraları, öncesi ve sonrası şeritleri ve sosyal hikâye düzenleri oluşturmak için ücretsiz resim kolaj yapıcımızla doğrudan tarayıcınızda çalışın. İçerik üreticileri, çevrimiçi satıcılar ve aileler için tasarlandı; 2×2 ve 3×3 ızgaralar ile dikey ve yatay şeritleri destekler, sürükleyerek hücre değiştirme, ayarlanabilir bölmeler, yuvarlatılmış köşeler, özel boşluklar ve filigransız JPG veya PNG dışa aktarma sunar; 4000 piksele kadar çözünürlük sağlar.',
@@ -4495,7 +4495,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'compress',
     seoTitle: 'Resmi 50 KB Yapma Ücretsiz – Pasaport ve Form Fotoğrafı',
     seoDescription:
-      'Resmi 50 KB yapma ücretsiz ve çevrimiçi: pasaport portalları, vize formları ve avatarlar için. İkili kalite araması ve akıllı ölçeklendirme ile tarayıcınızda çalışır.',
+      'Resmi 50 KB yapma ücretsiz ve çevrimiçi: pasaport portalları, vize formları ve avatarlar için. İkili kalite araması ve akıllı ölçeklendirme ile çalışır.',
     h1: 'Resmi 50 KB Yapma',
     subtitle:
       'Bir resmi 50 KB boyutuna güvenilir bir şekilde sıkıştırmanız gerektiğinde pasaport fotoğraflarını, vize taramalarını, el yazısı imzaları ve kompakt profil avatarlarını katı portal sınırları için hazırlayın. Dosya başına 25 MB boyutuna kadar, yüzde 100 tarayıcınızda yerel olarak çalışır; ikili kalite aramasını isteğe bağlı piksel ölçeklendirmeyle birleştirir, böylece hassas belgeler asla harici sunuculara dokunmaz.',
@@ -5163,7 +5163,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'compress',
     seoTitle: 'Toplu Resim Sıkıştırma Ücretsiz – ZIP ile İndirme',
     seoDescription:
-      'Toplu resim sıkıştırıcı ile onlarca dosyayı küçültün. Web Hızlı, E-posta veya Yüksek Doğruluk profillerini uygulayın, tasarruf edilen MB boyutunu görün ve ZIP indirin.',
+      'Toplu resim sıkıştırıcı ile onlarca dosyayı küçültün. Web Hızlı, E-posta veya Yüksek Doğruluk profillerini uygulayın ve ZIP indirin.',
     h1: 'Toplu Resim Sıkıştırıcı Ücretsiz',
     subtitle:
       'Bütün ürün fotoğrafı klasörlerini, kamera rulosu yedeklerini ve web sitesi öğelerini tarayıcınızda doğrudan ücretsiz toplu resim sıkıştırıcımızla aynı anda küçültün. Büyük toplu işleri yöneten e-ticaret ekipleri, fotoğrafçılar ve geliştiriciler için tasarlandı; tek tıklı hızlı toplu profilleri ve özel kalite kaydırıcılarını canlı ilerleme takibi, dosya başına görsel karşılaştırmalar ve anında tek ZIP indirmeleriyle birleştirir.',
@@ -5494,7 +5494,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'resize',
     seoTitle: 'Toplu Resim Boyutlandırma Ücretsiz – ZIP ile İndirme',
     seoDescription:
-      'Toplu resim boyutlandırıcı ile onlarca fotoğrafı ücretsiz ve çevrimiçi olarak tarayıcınızda ölçeklendirin. En Büyük Sığdırma, Tek Tip Genişlik, Tam veya % seçin ve tek ZIP indirin.',
+      'Toplu resim boyutlandırıcı ile onlarca fotoğrafı ücretsiz ve çevrimiçi ölçeklendirin. En Büyük Sığdırma, Tek Tip Genişlik, Tam veya % seçin.',
     h1: 'Toplu Resim Boyutlandırıcı Ücretsiz',
     subtitle:
       'Tarayıcınızda yerel olarak çalışan ücretsiz toplu resim boyutlandırıcımızla bütün ürün oturumları, blog klasörleri ve fotoğraf albümlerinde piksel boyutlarını standartlaştırın. E-ticaret satıcıları, içerik ekipleri ve fotoğrafçılar için tasarlandı; karışık yatay ve dikey toplu işleri En Büyük Sığdırma G × Y, Tek Tip Genişlik, Tam G × Y veya yüzde ölçeklendirmeyle yönetir; dosya başına 25 MB boyutuna kadar destekler ve anında ZIP dışa aktarma sunar.',
@@ -5659,7 +5659,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'convert',
     seoTitle: 'Toplu Resim Dönüştürme Ücretsiz – ZIP İndir',
     seoDescription:
-      'Toplu resim dönüştürücü ile karışık klasörleri ücretsiz ve çevrimiçi olarak tarayıcınızda değiştirin. HEIC, PNG, SVG, AVIF ve BMP toplu işlerini WebP, JPG veya PNG formatına ZIP ile dönüştürün.',
+      'Toplu resim dönüştürücü ile karışık klasörleri ücretsiz değiştirin. HEIC, PNG, SVG, AVIF ve BMP işlerini WebP, JPG veya PNG formatına dönüştürün.',
     h1: 'Toplu Resim Dönüştürücü Ücretsiz',
     subtitle:
       'Apple HEIC fotoğraflarının, AVIF indirmelerinin, SVG simgelerinin, şeffaf PNG dosyalarının ve eski BMP bit eşlemlerinin karışık klasörlerini ücretsiz toplu resim dönüştürücümüzle tek geçişte birleştirin. Bütün öğe kitaplıklarını standartlaştıran geliştiriciler, içerik yöneticileri ve sıradan kullanıcılar için tasarlandı; dosya başına 25 MB boyutuna kadar toplu işleri yerel olarak temiz bir şekilde WebP, JPG veya PNG formatına dönüştürür; isteğe bağlı ad son ekleri ve tek ZIP indirme sunar.',
@@ -5824,7 +5824,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'compress',
     seoTitle: 'Web Resim İyileştirme Ücretsiz – Core Web Vitals Hızlandırma',
     seoDescription:
-      'Web iyileştirici ile ağır sayfa öğelerini ücretsiz ve çevrimiçi olarak tarayıcınızda küçültün. WebP şablonlarını kullanın, EXIF verilerini kaldırın ve hazır HTML img etiketlerini kopyalayın.',
+      'Web iyileştirici ile ağır sayfa öğelerini ücretsiz küçültün. WebP şablonlarını kullanın, EXIF verilerini kaldırın ve HTML img etiketlerini kopyalayın.',
     h1: 'Web Resimleri İçin İyileştirici (Core Web Vitals Hazır)',
     subtitle:
       'Core Web Vitals (LCP ve CLS) için tasarlanmış hızlı yüklenen web grafiklerini ücretsiz web resim iyileştiricimizle doğrudan tarayıcınızda hazırlayın. Ön yüz geliştiricileri, Shopify satıcıları ve teknik SEO uzmanları için tasarlandı; dosya başına 25 MB boyutuna kadar kanıtlanmış WebP ve JPG web alanı şablonlarını otomatik EXIF kaldırma, kopyalanabilir HTML <img> etiketleri ve tek ZIP indirmeleriyle birleştirir.',
@@ -5989,7 +5989,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'compress',
     seoTitle: 'GIF Sıkıştırma Ücretsiz – Animasyonlu GIF Küçültme',
     seoDescription:
-      'GIF sıkıştırıcı ile döngüsel animasyonları ücretsiz ve çevrimiçi olarak tarayıcınızda küçültün. Paleti düşürün, boyutları ölçekleyin veya tekrarlanan kareleri kaldırın.',
+      'GIF sıkıştırıcı ile döngüsel animasyonları ücretsiz ve çevrimiçi küçültün. Paleti düşürün, boyutları ölçekleyin veya tekrarlanan kareleri kaldırın.',
     h1: 'Animasyonlu GIF Sıkıştırıcı Ücretsiz',
     subtitle:
       'Ağır döngüsel GIF87a ve GIF89a dosyalarını tarayıcınızda temiz bir şekilde küçültün; onları sabit resimlere dönüştürmeden ücretsiz animasyonlu GIF sıkıştırıcımızla. Slack, Discord, e-posta uzmanları ve 30 MB boyutuna kadar dosyaları yöneten belge yazarları için tasarlandı; üç gerçek sıkıştırma kolunu birleştirir: Renk Paleti Sınırı, Çıktı Ölçeği ve Kare Hızı İyileştirme; ayrıca yan yana canlı animasyonlu oynatma sunar.',
@@ -6474,7 +6474,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'convert',
     seoTitle: 'PNG JPG Çevirme Ücretsiz – PNG Küçült ve Mat Renk Seç',
     seoDescription:
-      'PNG JPG çevirme ücretsiz ve çevrimiçi: PNG dosyalarını hafif fotoğraflara dönüştürün. Şeffaf bölgeler için mat renk seçin, kaliteyi ayarlayın ve ZIP ile indirin.',
+      'PNG JPG çevirme ücretsiz ve çevrimiçi: PNG dosyalarını hafif fotoğraflara dönüştürün. Şeffaf bölgeler için mat renk seçin, kaliteyi ayarlayın.',
     h1: 'PNG JPG Çevirici Ücretsiz',
     subtitle:
       'Hacimli PNG ekran görüntülerini, Retina yakalamalarını ve grafik dışa aktarmalarını tarayıcınızda ücretsiz PNG JPG çeviricimizle hızlı ve hafif .jpg dosyalarına küçültün. Çok büyük PNG ekleriyle uğraşan blog yazarları, pazarlama uzmanları ve e-posta göndericileri için tasarlandı; kalite kaydırıcısını şeffaf arka plan için mat renk seçiciyle birleştirir; böylece alfa bölgeleri asla katı siyaha dönmez.',
@@ -6962,7 +6962,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'convert',
     seoTitle: 'PNG WebP Çevirme Ücretsiz – Şeffaflığı Koruma',
     seoDescription:
-      'PNG WebP çevirme ücretsiz ve çevrimiçi: bütün şeffaflığı koruyarak dönüştürün. Logoları, simgeleri ve ekran görüntülerini tarayıcınızda kalite kaydırıcısı ve ZIP ile küçültün.',
+      'PNG WebP çevirme ücretsiz: bütün şeffaflığı koruyarak dönüştürün. Logoları, simgeleri ve ekran görüntülerini kalite kaydırıcısı ve ZIP ile küçültün.',
     h1: 'PNG WebP Çevirici Ücretsiz',
     subtitle:
       'Ağır şeffaf PNG logolarını, simgeleri ve ekran görüntülerini tarayıcınızda doğrudan ücretsiz PNG WebP çeviricimizle kompakt WebP dosyalarına küçültün. Hızlı yüklenen şeffaf grafiklere ihtiyaç duyan web geliştiricileri ve tasarımcılar için tasarlandı; her biri 25 MB boyutuna kadar PNG dosyalarını varsayılan yüzde 85 kaliteyle dönüştürür ve bütün alfa kanalını korur; toplu işleme ve ZIP indirmeleri sunar.',
@@ -7290,7 +7290,7 @@ export const TOOLS_REGISTRY_TR: ToolDefinition[] = [
     category: 'convert',
     seoTitle: 'SVG PNG Çevirme Ücretsiz – 1x ile 4x Arasında',
     seoDescription:
-      'SVG vektörlerini şeffaf PNG formatına ücretsiz ve çevrimiçi olarak tarayıcınızda dönüştürün. 1x, 2x, 3x veya 4x net PNG dosyaları dışa aktarın; harici öğelerle ilgili net sınırlar.',
+      'SVG vektörlerini şeffaf PNG formatına ücretsiz ve çevrimiçi olarak tarayıcınızda dönüştürün. 1x, 2x, 3x veya 4x net PNG dosyaları dışa aktarın.',
     h1: 'SVG PNG Çevirici Ücretsiz',
     subtitle:
       'SVG logolarını, simgeleri ve illüstrasyonları tamamen tarayıcınızda ücretsiz SVG PNG çeviricimizle şeffaf ve net PNG dosyalarına rasterleştirin. Sunumlar, belgeler ve uygulama mağazaları için yüksek çözünürlüklü dışa aktarmalara ihtiyaç duyan tasarımcılar ve geliştiriciler için tasarlandı; kendi kendine yeten SVG dosyalarını 1×, 2×, 3× veya 4× ölçekte (8000 px boyutuna kadar) işler; toplu işleme ve ZIP indirmeleri sunar.',
