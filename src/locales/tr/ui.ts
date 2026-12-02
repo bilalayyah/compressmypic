@@ -12,6 +12,8 @@ export const TR = {
   header: {
     home: 'Ana Sayfa',
     tools: 'Araçlar',
+    allTools: 'Tüm Araçlar',
+    searchTools: 'Araç ara',
     howItWorks: 'Nasıl Çalışır',
     faq: 'Sık Sorulan Sorular',
     about: 'Hakkımızda',
@@ -405,8 +407,8 @@ export const TR = {
     altProcessed: '{name} adlı görselin işlenmiş sürümü', // 'Processed version of {name}'
   },
   homeMeta: {
-    seoTitle: 'Ücretsiz Görsel Sıkıştırıcı – Fotoğrafları Çevrimiçi Sıkıştırın',
-    seoDescription: 'Görselleri çevrimiçi ücretsiz sıkıştırın; kalite kaybı olmadan JPG, PNG ve WebP boyutunu küçültün. Kayıtsız ve filigransız: fotoğraflarınız tarayıcıdan asla ayrılmaz.',
+    seoTitle: 'Ücretsiz Görsel Sıkıştırıcı | CompressMyPic',
+    seoDescription: 'Görselleri çevrimiçi ücretsiz sıkıştırın; JPG, PNG ve WebP boyutunu kalite kaybı olmadan küçültün. Kayıtsız, filigransız — fotoğraflarınız tarayıcıdan çıkmaz.',
     h1: 'Ücretsiz Görsel Sıkıştırıcı – Görselleri Çevrimiçi Sıkıştırın',
     subtitle: 'JPG, PNG, WebP ve HEIC dosyalarının boyutunu doğrudan tarayıcınızda küçültün.',
   },

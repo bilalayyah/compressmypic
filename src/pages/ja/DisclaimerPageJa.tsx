@@ -81,7 +81,7 @@ export const DisclaimerPageJa: React.FC<DisclaimerPageJaProps> = ({ onNavigate }
               5. 第三者サービスとリンク
             </h2>
             <p>
-              このサイトは、利用統計のためのGoogleアナリティクス4、お問い合わせフォームのためのFormSubmit、匿名コメントのためのCloudflare Workerといった第三者サービスを利用し、外部サイトへリンクしています。これらのサービスやサイトを私たちは管理しておらず、その内容、利用可能性、プライバシー慣行、正確性について責任を負いません。これらを利用する際は、それぞれの規約とプライバシーポリシーが適用されます。
+              このサイトは、利用統計のためのGoogleアナリティクス4、広告のためのGoogle AdSense、お問い合わせフォームのためのFormSubmit、匿名コメントのためのCloudflare Workerといった第三者サービスを利用し、外部サイトへリンクしています。これらのサービスやサイトを私たちは管理しておらず、その内容、利用可能性、プライバシー慣行、正確性について責任を負いません。これらを利用する際は、それぞれの規約とプライバシーポリシーが適用されます。
             </p>
           </section>
 
@@ -90,7 +90,7 @@ export const DisclaimerPageJa: React.FC<DisclaimerPageJaProps> = ({ onNavigate }
               6. 広告
             </h2>
             <p>
-              このサイトでは現在、広告を表示していません。
+              このサイトでは、Google AdSenseが配信する広告が表示される場合があります。広告コンテンツはGoogleとその広告主によって提供されるものであり、当社は広告される商品やサービスを管理したり推奨したりしません。
             </p>
           </section>
 

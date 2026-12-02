@@ -76,7 +76,7 @@ export async function onRequest(context: MiddlewareContext): Promise<Response> {
   // legitimate path lives under /blog/ or /guides/ any more.
   if (REMOVED_PATH.test(url.pathname)) {
     return new Response(
-      '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>410 Gone — CompressMyPic</title></head><body><h1>410 Gone</h1><p>This page has been removed.</p></body></html>',
+      '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1"><title>410 Gone — CompressMyPic</title><style>body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fafafa;color:#1f2937;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:24px}main{max-width:480px}.logo{font-size:28px;font-weight:800;color:#dc2626;letter-spacing:-.02em}h1{font-size:32px;margin:16px 0 8px}p{color:#4b5563;line-height:1.6;margin:0 0 24px}a{display:inline-block;background:#dc2626;color:#fff;text-decoration:none;font-weight:600;padding:12px 24px;border-radius:8px}a:hover{background:#b91c1c}</style></head><body><main><div class="logo">CompressMyPic</div><h1>410 Gone</h1><p>This page has been removed. The content you were looking for is no longer available on CompressMyPic.</p><a href="https://compressmypic.online/">Go to CompressMyPic home</a></main></body></html>',
       { status: 410, headers: { 'Content-Type': 'text/html; charset=UTF-8' } },
     );
   }

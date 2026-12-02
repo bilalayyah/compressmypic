@@ -63,7 +63,7 @@ export const CookiePolicyPageId: React.FC<CookiePolicyPageIdProps> = ({ onNaviga
               3. Cookie iklan
             </h2>
             <p>
-              CompressMyPic saat ini tidak menampilkan iklan dan tidak memasang cookie iklan.
+              CompressMyPic dapat menampilkan iklan yang ditayangkan oleh Google AdSense, dan Google dapat memasang cookie iklan untuk iklan tersebut. CompressMyPic sendiri tidak memasang cookie iklan.
             </p>
           </section>
 
@@ -81,7 +81,7 @@ export const CookiePolicyPageId: React.FC<CookiePolicyPageIdProps> = ({ onNaviga
               5. Persetujuan (EEA, Inggris, dan Swiss)
             </h2>
             <p>
-              Karena situs ini saat ini tidak menampilkan iklan, tidak ada pesan persetujuan iklan yang ditampilkan dan tidak ada persetujuan iklan yang diminta. Statistik penggunaan dikumpulkan dengan Google Analytics; Anda dapat memblokir cookie analitik melalui pengaturan browser Anda (lihat bagian 8).
+              Karena iklan dapat ditampilkan, Google dapat menampilkan pesan persetujuan iklan jika diperlukan dan meminta persetujuan Anda untuk iklan yang dipersonalisasi. Statistik penggunaan dikumpulkan dengan Google Analytics; Anda dapat memblokir cookie analitik melalui pengaturan browser Anda (lihat bagian 8).
             </p>
           </section>
 

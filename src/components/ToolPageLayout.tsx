@@ -15,6 +15,7 @@ import type { SupportedLang } from '../locales/config';
 import { getOgLocale, getOgLocaleAlternates, localizePath, localizedHomePath, withTrailingSlash } from '../locales/alternates';
 import { getPastelCardClass, getPastelTileClass } from '../utils/pastel';
 import { ShareButtons, type ShareButtonLabels } from './ShareButtons';
+import { AdSlot } from './AdSlot';
 
 export interface ToolPageLayoutStrings {
   home: string;
@@ -520,6 +521,11 @@ export const ToolPageLayout: React.FC<ToolPageLayoutProps> = ({
       <section ref={toolAreaRef} className="max-w-[1180px] w-full mx-auto px-4 sm:px-6 pb-14">
         {children}
       </section>
+
+      {/* AdSense slot: tool-page mid banner (between the tool workspace and
+          the share section). Renders nothing until a real ad-unit ID is
+          configured in src/config/ads.ts. Max 2 ad units per tool page. */}
+      <AdSlot slotId={`tool-${tool.slug.replace(/\//g, '')}-mid`} format="horizontal" />
 
       {/* Share this tool: red share buttons (redesign 2026-11-21) */}
       <section className="py-10 border-t border-[var(--line)] bg-[var(--bg)]">

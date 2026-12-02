@@ -9,7 +9,7 @@ export const AboutPageRu: React.FC<AboutPageRuProps> = ({ onNavigate }) => {
   useEffect(() => {
     document.title = 'О CompressMyPic – бесплатный online-компрессор изображений';
     const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) metaDescription.setAttribute('content', 'О CompressMyPic — бесплатный online-компрессор изображений для JPG, PNG и WebP. Сжимайте изображения online бесплатно, без регистрации, без водяных знаков и без загрузки на сервер.');
+    if (metaDescription) metaDescription.setAttribute('content', 'О CompressMyPic — бесплатный online-компрессор изображений для JPG, PNG и WebP. Сжимайте изображения online бесплатно, без регистрации и без водяных знаков.');
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

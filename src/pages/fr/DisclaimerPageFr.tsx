@@ -81,7 +81,7 @@ export const DisclaimerPageFr: React.FC<DisclaimerPageFrProps> = ({ onNavigate }
               5. Services et liens tiers
             </h2>
             <p>
-              Ce site utilise des services tiers — Google Analytics 4 pour les statistiques d’utilisation, FormSubmit pour le formulaire de contact et un Cloudflare Worker pour les commentaires anonymes — et contient des liens vers des sites externes. Nous ne contrôlons pas ces services ni ces sites, et nous ne sommes pas responsables de leur contenu, de leur disponibilité, de leurs pratiques de confidentialité ni de leur exactitude. Leurs propres conditions et politiques de confidentialité s’appliquent lorsque vous les utilisez.
+              Ce site utilise des services tiers — Google Analytics 4 pour les statistiques d’utilisation, Google AdSense pour la publicité, FormSubmit pour le formulaire de contact et un Cloudflare Worker pour les commentaires anonymes — et contient des liens vers des sites externes. Nous ne contrôlons pas ces services ni ces sites, et nous ne sommes pas responsables de leur contenu, de leur disponibilité, de leurs pratiques de confidentialité ni de leur exactitude. Leurs propres conditions et politiques de confidentialité s’appliquent lorsque vous les utilisez.
             </p>
           </section>
 
@@ -90,7 +90,7 @@ export const DisclaimerPageFr: React.FC<DisclaimerPageFrProps> = ({ onNavigate }
               6. Publicité
             </h2>
             <p>
-              Ce site n'affiche actuellement aucune publicité.
+              Ce site peut afficher des publicités diffusées par Google AdSense. Le contenu publicitaire est fourni par Google et ses annonceurs ; nous ne contrôlons ni n'approuvons les produits ou services annoncés.
             </p>
           </section>
 

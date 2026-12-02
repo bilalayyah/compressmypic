@@ -11,7 +11,9 @@
 export const BN = {
   header: {
     home: 'হোম',
-    tools: 'টুলস',
+    tools: 'টুল',
+    allTools: 'সব টুল',
+    searchTools: 'টুল খুঁজুন',
     howItWorks: 'কীভাবে কাজ করে',
     faq: 'প্রায়শই জিজ্ঞাসিত প্রশ্ন',
     about: 'আমাদের সম্পর্কে',

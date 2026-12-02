@@ -9,7 +9,7 @@ export const AboutPageVi: React.FC<AboutPageViProps> = ({ onNavigate }) => {
   useEffect(() => {
     document.title = 'Về CompressMyPic – Công cụ nén ảnh trực tuyến miễn phí';
     const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) metaDescription.setAttribute('content', 'Về CompressMyPic: công cụ nén ảnh trực tuyến miễn phí cho JPG, PNG và WebP. Nén ảnh trực tuyến miễn phí, không cần đăng ký, không watermark và không tải lên bất kỳ máy chủ nào.');
+    if (metaDescription) metaDescription.setAttribute('content', 'Về CompressMyPic: công cụ nén ảnh trực tuyến miễn phí cho JPG, PNG và WebP. Nén ảnh trực tuyến miễn phí, không cần đăng ký và không watermark.');
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

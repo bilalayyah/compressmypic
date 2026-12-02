@@ -8,6 +8,8 @@ export const VI = {
   header: {
     home: 'Trang chủ',
     tools: 'Công cụ',
+    allTools: 'Tất cả công cụ',
+    searchTools: 'Tìm công cụ',
     howItWorks: 'Cách hoạt động',
     faq: 'Câu hỏi thường gặp',
     about: 'Về chúng tôi',
@@ -402,7 +404,7 @@ export const VI = {
   },
   homeMeta: {
     seoTitle: 'Công cụ nén ảnh miễn phí – Nén ảnh trực tuyến',
-    seoDescription: 'Nén ảnh trực tuyến miễn phí và giảm dung lượng JPG, PNG và WebP mà không mất chất lượng. Không cần đăng ký hay watermark: ảnh của bạn không bao giờ rời khỏi trình duyệt.',
+    seoDescription: 'Nén ảnh trực tuyến miễn phí, giảm dung lượng JPG, PNG và WebP mà không mất chất lượng. Không cần đăng ký, không watermark — ảnh không rời khỏi trình duyệt.',
     h1: 'Công cụ nén ảnh miễn phí – Nén ảnh trực tuyến',
     subtitle: 'Giảm dung lượng tệp JPG, PNG, WebP và HEIC ngay trên trình duyệt của bạn.',
   },

@@ -7,9 +7,9 @@ interface AboutPageTrProps {
 
 export const AboutPageTr: React.FC<AboutPageTrProps> = ({ onNavigate }) => {
   useEffect(() => {
-    document.title = 'CompressMyPic Hakkında – Ücretsiz çevrimiçi görsel sıkıştırıcı';
+    document.title = 'CompressMyPic Hakkında';
     const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) metaDescription.setAttribute('content', 'CompressMyPic hakkında: JPG, PNG ve WebP için ücretsiz çevrimiçi görsel sıkıştırıcı. Görselleri çevrimiçi ücretsiz sıkıştırın; kayıt yok, filigran yok ve hiçbir şey bir sunucuya yüklenmez.');
+    if (metaDescription) metaDescription.setAttribute('content', 'CompressMyPic hakkında: JPG, PNG ve WebP için ücretsiz çevrimiçi görsel sıkıştırıcı. Görselleri çevrimiçi ücretsiz sıkıştırın; kayıt yok ve filigran yok.');
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

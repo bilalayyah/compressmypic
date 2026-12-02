@@ -18,7 +18,7 @@ export const ContactPageIt: React.FC<ContactPageItProps> = ({ onNavigate }) => {
   useEffect(() => {
     document.title = 'Contattaci - CompressMyPic';
     const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) metaDescription.setAttribute('content', 'Contatta il team di CompressMyPic: domande, commenti o segnalazioni di problemi sul compressore di immagini online gratuito. Rispondiamo di solito entro 24-48 ore lavorative.');
+    if (metaDescription) metaDescription.setAttribute('content', 'Contatta il team di CompressMyPic: domande, commenti o segnalazioni di problemi sul compressore di immagini gratuito. Rispondiamo entro 24-48 ore lavorative.');
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

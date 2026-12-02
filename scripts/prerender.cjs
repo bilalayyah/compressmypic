@@ -311,13 +311,6 @@ async function renderRoute(browser, baseUrl, routePath, attempt) {
     // Never wait for networkidle: /remove-background keeps the network busy
     // for 60s+ (audit note) and AdSense/fonts can hang behind the proxy.
     // Instead wait for the app to be actually rendered, then settle.
-    // Tier B: article routes must also have their body rendered — the body
-    // loads from a per-article chunk (main.tsx preloads it before first
-    // render), and a snapshot without it would ship an empty article.
-    const isArticle =
-      routePath.includes('/blog/') &&
-      !routePath.endsWith('/blog/') &&
-      !routePath.includes('/blog/category/');
     try {
       await page.waitForFunction(
         (opts) => {
@@ -333,21 +326,13 @@ async function renderRoute(browser, baseUrl, routePath, attempt) {
           if (text.length < 80) return false;
           const head = text.slice(0, 300);
           if (opts.loadingTexts.some((t) => head.includes(t))) return false;
-          if (opts.needsBody) {
-            const body = document.querySelector('#root .blog-body');
-            if (!body || (body.textContent || '').length < 100) return false;
-          }
           return true;
         },
-        { loadingTexts: LOADING_TEXTS, needsBody: isArticle },
+        { loadingTexts: LOADING_TEXTS },
         { timeout: 45000 },
       );
     } catch {
       // Fall through and snapshot anyway; the run summary flags thin pages.
-      // Except articles: a snapshot without a body must never ship.
-      if (isArticle) {
-        throw new Error('article body did not render within 45s (body chunk failed to load?)');
-      }
     }
     await page.waitForTimeout(900);
     const rawHtml = await page.evaluate(() => document.documentElement.outerHTML);

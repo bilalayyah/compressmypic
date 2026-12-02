@@ -7,7 +7,7 @@ interface DisclaimerPageItProps {
 
 export const DisclaimerPageIt: React.FC<DisclaimerPageItProps> = ({ onNavigate }) => {
   useEffect(() => {
-    document.title = 'Disclaimer | CompressMyPic – Strumenti per immagini gratuiti';
+    document.title = 'Esonero di responsabilità | CompressMyPic';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 
@@ -31,7 +31,7 @@ export const DisclaimerPageIt: React.FC<DisclaimerPageItProps> = ({ onNavigate }
           <div className="flex items-center gap-2.5 mb-2">
             <ShieldAlert className="w-6 h-6 text-[#16a34a] dark:text-[#4ade80]" />
             <h1 className="text-3xl sm:text-4xl font-sans font-extrabold text-[var(--ink-navy)] tracking-tight">
-              Disclaimer
+              Esonero di responsabilità
             </h1>
           </div>
           <p className="text-xs text-[var(--ink-3)] font-medium">
@@ -81,7 +81,7 @@ export const DisclaimerPageIt: React.FC<DisclaimerPageItProps> = ({ onNavigate }
               5. Servizi e link di terze parti
             </h2>
             <p>
-              Questo sito utilizza servizi di terze parti — Google Analytics 4 per le statistiche di utilizzo, FormSubmit per il modulo di contatto e un Cloudflare Worker per i commenti anonimi — e collega a siti web esterni. Non controlliamo questi servizi né questi siti e non siamo responsabili dei loro contenuti, disponibilità, pratiche sulla privacy o accuratezza. Quando li usi, si applicano i loro termini e le loro informative sulla privacy.
+              Questo sito utilizza servizi di terze parti — Google Analytics 4 per le statistiche di utilizzo, Google AdSense per gli annunci, FormSubmit per il modulo di contatto e un Cloudflare Worker per i commenti anonimi — e collega a siti web esterni. Non controlliamo questi servizi né questi siti e non siamo responsabili dei loro contenuti, disponibilità, pratiche sulla privacy o accuratezza. Quando li usi, si applicano i loro termini e le loro informative sulla privacy.
             </p>
           </section>
 
@@ -90,7 +90,7 @@ export const DisclaimerPageIt: React.FC<DisclaimerPageItProps> = ({ onNavigate }
               6. Pubblicità
             </h2>
             <p>
-              Questo sito al momento non mostra annunci.
+              Questo sito potrebbe mostrare annunci pubblicati da Google AdSense. I contenuti pubblicitari sono forniti da Google e dai suoi inserzionisti; non controlliamo né approviamo i prodotti o i servizi pubblicizzati.
             </p>
           </section>
 

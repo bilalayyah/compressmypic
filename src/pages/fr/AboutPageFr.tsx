@@ -7,9 +7,9 @@ interface AboutPageFrProps {
 
 export const AboutPageFr: React.FC<AboutPageFrProps> = ({ onNavigate }) => {
   useEffect(() => {
-    document.title = 'À propos de CompressMyPic – Compresseur d’images online gratuit';
+    document.title = 'À propos de CompressMyPic';
     const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) metaDescription.setAttribute('content', 'À propos de CompressMyPic : un compresseur d’images online gratuit pour JPG, PNG et WebP. Compressez des images online gratuitement, sans inscription, sans filigrane et sans rien envoyer vers un serveur.');
+    if (metaDescription) metaDescription.setAttribute('content', 'À propos de CompressMyPic : compresseur d’images online gratuit pour JPG, PNG et WebP. Compressez des images gratuitement, sans inscription et sans filigrane.');
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

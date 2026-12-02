@@ -9,7 +9,7 @@ export const AboutPageHi: React.FC<AboutPageHiProps> = ({ onNavigate }) => {
   useEffect(() => {
     document.title = 'CompressMyPic के बारे में – मुफ़्त ऑनलाइन इमेज कंप्रेसर';
     const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) metaDescription.setAttribute('content', 'CompressMyPic के बारे में: JPG, PNG और WebP के लिए मुफ़्त ऑनलाइन इमेज कंप्रेसर। बिना रजिस्ट्रेशन, बिना वॉटरमार्क और बिना कुछ भी किसी सर्वर पर अपलोड किए, इमेज ऑनलाइन मुफ़्त में कंप्रेस करें।');
+    if (metaDescription) metaDescription.setAttribute('content', 'CompressMyPic के बारे में: JPG, PNG और WebP के लिए मुफ़्त ऑनलाइन इमेज कंप्रेसर। बिना रजिस्ट्रेशन और बिना वॉटरमार्क, इमेज ऑनलाइन मुफ़्त में कंप्रेस करें।');
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

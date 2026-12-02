@@ -7,7 +7,7 @@ interface DisclaimerPageViProps {
 
 export const DisclaimerPageVi: React.FC<DisclaimerPageViProps> = ({ onNavigate }) => {
   useEffect(() => {
-    document.title = 'Tuyên bố Miễn trừ Trách nhiệm | CompressMyPic – Công cụ ảnh miễn phí';
+    document.title = 'Tuyên bố miễn trừ trách nhiệm | CompressMyPic';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 
@@ -81,7 +81,7 @@ export const DisclaimerPageVi: React.FC<DisclaimerPageViProps> = ({ onNavigate }
               5. Dịch vụ và liên kết của bên thứ ba
             </h2>
             <p>
-              Trang web này dùng các dịch vụ bên thứ ba — Google Analytics 4 cho số liệu thống kê sử dụng, FormSubmit cho biểu mẫu liên hệ và một Cloudflare Worker cho các bình luận ẩn danh — và liên kết tới các trang web bên ngoài. Chúng tôi không kiểm soát các dịch vụ hay trang web đó, và không chịu trách nhiệm về nội dung, tính khả dụng, thực tiễn bảo mật hay tính chính xác của chúng. Khi dùng chúng, điều khoản và chính sách quyền riêng tư của chính chúng sẽ được áp dụng.
+              Trang web này dùng các dịch vụ bên thứ ba — Google Analytics 4 cho số liệu thống kê sử dụng, Google AdSense cho quảng cáo, FormSubmit cho biểu mẫu liên hệ và một Cloudflare Worker cho các bình luận ẩn danh — và liên kết tới các trang web bên ngoài. Chúng tôi không kiểm soát các dịch vụ hay trang web đó, và không chịu trách nhiệm về nội dung, tính khả dụng, thực tiễn bảo mật hay tính chính xác của chúng. Khi dùng chúng, điều khoản và chính sách quyền riêng tư của chính chúng sẽ được áp dụng.
             </p>
           </section>
 
@@ -90,7 +90,7 @@ export const DisclaimerPageVi: React.FC<DisclaimerPageViProps> = ({ onNavigate }
               6. Quảng cáo
             </h2>
             <p>
-              Trang web này hiện không hiển thị quảng cáo.
+              Trang web này có thể hiển thị quảng cáo do Google AdSense cung cấp. Nội dung quảng cáo do Google và các nhà quảng cáo của Google cung cấp; chúng tôi không kiểm soát hay xác nhận các sản phẩm hoặc dịch vụ được quảng cáo.
             </p>
           </section>
 

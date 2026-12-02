@@ -64,7 +64,7 @@ export const PrivacyPageJa: React.FC<PrivacyPageJaProps> = ({ onNavigate }) => {
               3. 広告
             </h2>
             <p>
-              CompressMyPicでは現在、広告を表示していません。このサイトでは広告Cookieを設定していません。
+              CompressMyPicでは、Google AdSenseが配信する広告が表示される場合があります。Googleは、このサイトや他のウェブサイトへの訪問に基づいて広告を表示するためにCookieを設定する場合があります。パーソナライズド広告は、https://www.google.com/settings/ads でオプトアウトできます。CompressMyPic自体は広告Cookieを設定しません。
             </p>
           </section>
 
@@ -94,7 +94,7 @@ export const PrivacyPageJa: React.FC<PrivacyPageJaProps> = ({ onNavigate }) => {
               CompressMyPic自体は、画像ツール用にCookieを一切設定しません。圧縮はすべてお使いのブラウザー内で行われ、当社側でCookie、アカウント、保存された設定を必要としません。このサイトのCookieはサードパーティのサービスによるものです。たとえば、Googleアナリティクスが利用状況の統計のためにCookieを設定する場合があります。これらのCookieはお使いのブラウザーによってデバイスに保存され、ブラウザーの設定からいつでも削除できます。
             </p>
             <p>
-              CompressMyPicでは現在、広告を表示していないため、どの地域の訪問者にも広告に関する同意は求めていません。
+              広告が表示される場合、Googleは、必要な地域（たとえば、欧州経済領域や英国）において、パーソナライズド広告に対する同意を求める場合があります。広告の設定は、https://www.google.com/settings/ads で管理できます。
             </p>
           </section>
 

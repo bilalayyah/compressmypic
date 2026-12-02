@@ -7,7 +7,7 @@ interface CookiePolicyPageFrProps {
 
 export const CookiePolicyPageFr: React.FC<CookiePolicyPageFrProps> = ({ onNavigate }) => {
   useEffect(() => {
-    document.title = 'Politique relative aux cookies | CompressMyPic – Comment les cookies sont utilisés';
+    document.title = 'Politique relative aux cookies | CompressMyPic';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 
@@ -63,7 +63,7 @@ export const CookiePolicyPageFr: React.FC<CookiePolicyPageFrProps> = ({ onNaviga
               3. Cookies publicitaires
             </h2>
             <p>
-              CompressMyPic n'affiche actuellement aucune publicité et n'installe pas de cookies publicitaires.
+              CompressMyPic peut afficher des publicités diffusées par Google AdSense, et Google peut installer des cookies publicitaires pour elles. CompressMyPic n'installe pas lui-même de cookies publicitaires.
             </p>
           </section>
 
@@ -81,7 +81,7 @@ export const CookiePolicyPageFr: React.FC<CookiePolicyPageFrProps> = ({ onNaviga
               5. Consentement (EEE, Royaume-Uni et Suisse)
             </h2>
             <p>
-              Comme ce site n'affiche actuellement aucune publicité, aucun message de consentement publicitaire n'est affiché et aucun consentement publicitaire n'est demandé. Les statistiques d'utilisation sont collectées avec Google Analytics ; vous pouvez bloquer les cookies d'analyse dans les paramètres de votre navigateur (voir la section 8).
+              Comme des publicités peuvent être affichées, Google peut afficher un message de consentement publicitaire là où cela est requis et vous demander votre consentement pour la publicité personnalisée. sont collectées avec Google Analytics ; vous pouvez bloquer les cookies d'analyse dans les paramètres de votre navigateur (voir la section 8).
             </p>
           </section>
 

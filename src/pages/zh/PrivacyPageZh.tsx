@@ -2,7 +2,7 @@
 // Translated from the ENGLISH original only (src/pages/PrivacyPage.tsx,
 // repo HEAD cf50185). Same sections, same component shape, same props
 // (onNavigate). Legal meaning preserved. Section 3 states that the site
-// currently shows no advertisements. Back-link points at /zh/.
+// may show AdSense advertisements. Back-link points at /zh/.
 
 import React, { useEffect } from 'react';
 import { ArrowLeft, Shield } from 'lucide-react';
@@ -70,7 +70,7 @@ export const PrivacyPageZh: React.FC<PrivacyPageZhProps> = ({ onNavigate }) => {
               3. 广告
             </h2>
             <p>
-              CompressMyPic 目前不展示任何广告。本网站不设置广告 Cookie。
+              CompressMyPic 可能会展示由 Google AdSense 提供的广告。Google 可能会根据您对本网站和其他网站的访问设置 Cookie 以展示广告；您可以在 https://www.google.com/settings/ads 上选择不接收个性化广告。CompressMyPic 本身不会设置广告 Cookie。
             </p>
           </section>
 
@@ -100,7 +100,7 @@ export const PrivacyPageZh: React.FC<PrivacyPageZhProps> = ({ onNavigate }) => {
               CompressMyPic 本身不会为其图片工具设置任何 Cookie：压缩完全在你的浏览器中进行，不需要我们这边保存任何 Cookie、帐户或偏好设置。本网站的 Cookie 来自第三方服务。例如，Google Analytics 可能会为使用情况统计设置 Cookie。你的浏览器会把这些 Cookie 保存在你的设备上，你可以随时通过浏览器设置将其删除。
             </p>
             <p>
-              CompressMyPic 目前不展示广告，因此不会向任何地区的访客征求广告同意。
+              在展示广告的情况下，Google 可能会在有此要求的地区（例如欧洲经济区和英国）征求您对个性化广告的同意。您可以在 https://www.google.com/settings/ads 上管理您的广告选择。
             </p>
           </section>
 

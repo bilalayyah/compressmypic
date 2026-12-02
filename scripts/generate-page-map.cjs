@@ -4,10 +4,9 @@
 // LOCALIZED_PAGE_MODULES, DIRECTORY_PAGE_MODULES).
 // Run: node scripts/generate-page-map.cjs
 // Verifies counts against expectations; exits non-zero on mismatch.
-// Blog pages (Batch 2) are intentionally NOT in the output: the three blog
-// components are shared by all languages and resolve by route kind in
-// main.tsx (BLOG_PAGE_MODULES) — the router's `blogRoute?.kind` branches
-// match no branch pattern below, so the counts stay 47/87/11.
+// The blog/guides sections were deleted 2026-12-02 (delete-all): there are
+// no blog or guide branches in the router any more, so the counts stay
+// 47/104/16 (tools / localized legal + EN static + admin / directories).
 const fs = require('fs');
 const path = require('path');
 const appPath = path.join(__dirname, '..', 'src', 'App.tsx');
@@ -74,9 +73,9 @@ for (const [prefix, lang] of Object.entries(LANG_FROM_CONST)) {
 
 console.log(`// branches parsed: ${branches.length} (tools ${tools.size}, localized ${localized.size}, dirs ${dirs.size})`);
 if (tools.size !== 47) { console.error('EXPECTED 47 tools, got', tools.size); process.exit(1); }
-// Localized = 6 legal pages x 17 locales (102) + 3 guides x 17 (51) +
-// 1 EN-only static (/all-tools) + 1 admin. (/pricing/ + /refund-policy/
-// removed 2026-11-24 with the paid plan.)
+// Localized = 6 legal pages x 17 locales (102) + 1 EN-only static
+// (/all-tools) + 1 admin. (/pricing/ + /refund-policy/ removed 2026-11-24
+// with the paid plan; the 3 guides x 17 locales were deleted 2026-12-02.)
 if (localized.size !== 102 + 1 + 1) { console.error('EXPECTED 104 localized (102 legal + 1 EN static + admin), got', localized.size); process.exit(1); }
 if (dirs.size !== 16) { console.error('EXPECTED 16 dirs, got', dirs.size); process.exit(1); }
 const sorted = (map) => [...map.entries()].sort((a, b) => (a[0] < b[0] ? -1 : 1));

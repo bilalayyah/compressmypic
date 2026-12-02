@@ -64,7 +64,7 @@ export const PrivacyPageTr: React.FC<PrivacyPageTrProps> = ({ onNavigate }) => {
               3. Reklam
             </h2>
             <p>
-              CompressMyPic şu anda reklam göstermemektedir. Bu site reklam çerezleri yüklemez.
+              CompressMyPic, Google AdSense tarafından sunulan reklamları gösterebilir. Google, bu siteye ve diğer web sitelerine yaptığınız ziyaretlere göre reklam göstermek için çerezler yükleyebilir; kişiselleştirilmiş reklamları https://www.google.com/settings/ads adresinden devre dışı bırakabilirsiniz. CompressMyPic kendisi reklam çerezi yüklemez.
             </p>
           </section>
 
@@ -94,7 +94,7 @@ export const PrivacyPageTr: React.FC<PrivacyPageTrProps> = ({ onNavigate }) => {
               CompressMyPic, görsel araçları için hiçbir çerez yüklemez: sıkıştırma tamamen tarayıcınızda gerçekleşir ve bizden herhangi bir çerez, hesap ya da kayıtlı tercih gerektirmez. Bu sitedeki çerezler üçüncü taraf hizmetlerden gelir. Örneğin Google Analytics, kullanım istatistikleri için çerezler yükleyebilir. Tarayıcınız bu çerezleri cihazınızda saklar ve bunları tarayıcı ayarlarından dilediğiniz zaman silebilirsiniz.
             </p>
             <p>
-              CompressMyPic şu anda reklam göstermediği için hiçbir bölgedeki ziyaretçilerden reklam onayı istenmez.
+              Reklamların gösterildiği durumlarda Google, bunun gerekli olduğu bölgelerde (örneğin AEA ve Birleşik Krallık) kişiselleştirilmiş reklamlar için onayınızı isteyebilir. Reklam tercihlerinizi https://www.google.com/settings/ads adresinden yönetebilirsiniz.
             </p>
           </section>
 

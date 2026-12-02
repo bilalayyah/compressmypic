@@ -9,7 +9,7 @@ export const PrivacyPageDe: React.FC<PrivacyPageDeProps> = ({ onNavigate }) => {
   useEffect(() => {
     document.title = 'Datenschutzerklärung – CompressMyPic';
     const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) metaDescription.setAttribute('content', 'Datenschutzerklärung von CompressMyPic: Bilder werden lokal in Ihrem Browser verarbeitet und niemals hochgeladen. Keine Konten, keine Bilderspeicherung – nur die wesentlichen Hinweise zu Werbung und Kontakt.');
+    if (metaDescription) metaDescription.setAttribute('content', 'Datenschutzerklärung von CompressMyPic: Bilder werden lokal in Ihrem Browser verarbeitet und niemals hochgeladen. Keine Konten, keine Bilderspeicherung.');
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 
@@ -66,7 +66,7 @@ export const PrivacyPageDe: React.FC<PrivacyPageDeProps> = ({ onNavigate }) => {
               3. Werbung
             </h2>
             <p>
-              CompressMyPic zeigt derzeit keine Werbung. Diese Website setzt keine Werbe-Cookies.
+              CompressMyPic kann Werbung anzeigen, die von Google AdSense bereitgestellt wird. Google kann Cookies setzen, um Werbung basierend auf Ihren Besuchen auf dieser und anderen Websites anzuzeigen; Sie können personalisierte Werbung unter https://www.google.com/settings/ads deaktivieren. CompressMyPic selbst setzt keine Werbe-Cookies.
             </p>
           </section>
 
@@ -96,7 +96,7 @@ export const PrivacyPageDe: React.FC<PrivacyPageDeProps> = ({ onNavigate }) => {
               CompressMyPic selbst setzt keine Cookies für seine Bild-Tools: Die Komprimierung läuft vollständig in Ihrem Browser und benötigt kein Cookie, kein Konto und keine gespeicherte Einstellung unsererseits. Cookies auf dieser Website stammen von Drittanbietern. So kann beispielsweise Google Analytics Cookies für Nutzungsstatistiken setzen. Ihr Browser speichert diese Cookies auf Ihrem Gerät, und Sie können sie jederzeit über Ihre Browser-Einstellungen löschen.
             </p>
             <p>
-              CompressMyPic zeigt derzeit keine Werbung, daher wird von Besuchern aus keiner Region eine Einwilligung zur Werbung eingeholt.
+              Wo Werbung angezeigt wird, kann Google in Regionen, in denen dies erforderlich ist (zum Beispiel im EWR und im Vereinigten Königreich), um Ihre Einwilligung in personalisierte Werbung bitten. Ihre Werbeeinstellungen können Sie unter https://www.google.com/settings/ads verwalten.
             </p>
           </section>
 

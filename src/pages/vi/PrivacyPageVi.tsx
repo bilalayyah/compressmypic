@@ -64,7 +64,7 @@ export const PrivacyPageVi: React.FC<PrivacyPageViProps> = ({ onNavigate }) => {
               3. Quảng cáo
             </h2>
             <p>
-              CompressMyPic hiện không hiển thị quảng cáo. Trang web này không đặt cookie quảng cáo.
+              CompressMyPic có thể hiển thị quảng cáo do Google AdSense cung cấp. Google có thể đặt cookie để hiển thị quảng cáo dựa trên lượt truy cập của bạn vào trang web này và các trang web khác; bạn có thể từ chối quảng cáo được cá nhân hóa tại https://www.google.com/settings/ads. Bản thân CompressMyPic không đặt cookie quảng cáo.
             </p>
           </section>
 
@@ -94,7 +94,7 @@ export const PrivacyPageVi: React.FC<PrivacyPageViProps> = ({ onNavigate }) => {
               CompressMyPic không đặt bất kỳ cookie nào cho các công cụ xử lý ảnh của mình: việc nén diễn ra hoàn toàn trong trình duyệt của bạn và không cần bất kỳ cookie, tài khoản hay tùy chọn đã lưu nào từ phía chúng tôi. Cookie trên trang web này đến từ các dịch vụ bên thứ ba. Ví dụ, Google Analytics có thể đặt cookie cho số liệu thống kê sử dụng. Trình duyệt của bạn lưu các cookie này trên thiết bị và bạn có thể xóa chúng bất cứ lúc nào trong cài đặt trình duyệt.
             </p>
             <p>
-              CompressMyPic hiện không hiển thị quảng cáo, vì vậy khách truy cập từ bất kỳ khu vực nào cũng không được yêu cầu đồng ý cho quảng cáo.
+              Khi quảng cáo được hiển thị, Google có thể yêu cầu sự đồng ý của bạn đối với quảng cáo được cá nhân hóa ở những khu vực có yêu cầu này (ví dụ: Khu vực Kinh tế Châu Âu và Vương quốc Anh). Bạn có thể quản lý lựa chọn quảng cáo của mình tại https://www.google.com/settings/ads.
             </p>
           </section>
 

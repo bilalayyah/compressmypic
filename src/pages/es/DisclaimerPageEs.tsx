@@ -7,7 +7,7 @@ interface DisclaimerPageEsProps {
 
 export const DisclaimerPageEs: React.FC<DisclaimerPageEsProps> = ({ onNavigate }) => {
   useEffect(() => {
-    document.title = 'Aviso legal | CompressMyPic – Herramientas de imagen gratuitas';
+    document.title = 'Aviso legal | CompressMyPic';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 
@@ -81,7 +81,7 @@ export const DisclaimerPageEs: React.FC<DisclaimerPageEsProps> = ({ onNavigate }
               5. Servicios y enlaces de terceros
             </h2>
             <p>
-              Este sitio utiliza servicios de terceros — Google Analytics 4 para las estadísticas de uso, FormSubmit para el formulario de contacto y un Cloudflare Worker para los comentarios anónimos — y enlaza a sitios web externos. No controlamos esos servicios ni esos sitios, y no somos responsables de su contenido, disponibilidad, prácticas de privacidad ni exactitud. Al usarlos se aplican sus propios términos y políticas de privacidad.
+              Este sitio utiliza servicios de terceros — Google Analytics 4 para las estadísticas de uso, Google AdSense para los anuncios, FormSubmit para el formulario de contacto y un Cloudflare Worker para los comentarios anónimos — y enlaza a sitios web externos. No controlamos esos servicios ni esos sitios, y no somos responsables de su contenido, disponibilidad, prácticas de privacidad ni exactitud. Al usarlos se aplican sus propios términos y políticas de privacidad.
             </p>
           </section>
 
@@ -90,7 +90,7 @@ export const DisclaimerPageEs: React.FC<DisclaimerPageEsProps> = ({ onNavigate }
               6. Publicidad
             </h2>
             <p>
-              Este sitio actualmente no muestra anuncios.
+              Este sitio puede mostrar anuncios publicados por Google AdSense. El contenido publicitario lo proporcionan Google y sus anunciantes; no controlamos ni respaldamos los productos o servicios anunciados.
             </p>
           </section>
 

@@ -7,7 +7,7 @@ interface PrivacyPageUrProps {
 
 export const PrivacyPageUr: React.FC<PrivacyPageUrProps> = ({ onNavigate }) => {
   useEffect(() => {
-    document.title = 'رازداری کی پالیسی | CompressMyPic – آپ کی تصویریں نجی رہتی ہیں';
+    document.title = 'رازداری کی پالیسی | CompressMyPic';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 
@@ -64,7 +64,7 @@ export const PrivacyPageUr: React.FC<PrivacyPageUrProps> = ({ onNavigate }) => {
               3. اشتہارات
             </h2>
             <p>
-              CompressMyPic فی الحال کوئی اشتہار نہیں دکھاتا۔ اس سائٹ سے کوئی اشتہاری کوکی نہیں لگائی جاتی۔
+              CompressMyPic Google AdSense کی جانب سے پیش کردہ اشتہارات دکھا سکتا ہے۔ Google اس سائٹ اور دیگر ویب سائٹس پر آپ کی وزٹس کی بنیاد پر اشتہارات دکھانے کے لیے کوکیز لگا سکتا ہے؛ آپ https://www.google.com/settings/ads پر جا کر ذاتی نوعیت کے اشتہارات سے آپٹ آؤٹ کر سکتے ہیں۔ CompressMyPic خود کوئی اشتہاری کوکی نہیں لگاتا۔
             </p>
           </section>
 
@@ -94,7 +94,7 @@ export const PrivacyPageUr: React.FC<PrivacyPageUrProps> = ({ onNavigate }) => {
               CompressMyPic خود اپنے امیج ٹولز کے لیے کوئی کوکی نہیں لگاتا: کمپریشن مکمل طور پر آپ کے براؤزر میں چلتی ہے اور اسے ہماری طرف سے کسی کوکی، اکاؤنٹ، یا محفوظ ترجیح کی ضرورت نہیں ہوتی۔ اس سائٹ پر کوکیز تھرڈ پارٹی سروسز سے آتی ہیں۔ مثال کے طور پر، Google Analytics استعمال کے اعداد و شمار کے لیے کوکیز لگا سکتا ہے۔ آپ کا براؤزر یہ کوکیز آپ کے آلے پر محفوظ کرتا ہے، اور آپ انہیں اپنے براؤزر کی سیٹنگز سے کسی بھی وقت حذف کر سکتے ہیں۔
             </p>
             <p>
-              CompressMyPic فی الحال کوئی اشتہار نہیں دکھاتا، اس لیے کسی بھی خطے میں وزیٹرز سے کوئی اشتہاری رضامندی نہیں مانگی جاتی۔
+              جہاں اشتہارات دکھائے جائیں، وہاں Google ان علاقوں میں ذاتی نوعیت کے اشتہارات کے لیے آپ کی رضامندی مانگ سکتا ہے جہاں یہ ضروری ہو (مثال کے طور پر، یورپی اقتصادی علاقہ اور برطانیہ)۔ آپ https://www.google.com/settings/ads پر اپنی اشتہاری ترجیحات کا انتظام کر سکتے ہیں۔
             </p>
           </section>
 

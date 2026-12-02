@@ -7,7 +7,7 @@ interface CookiePolicyPageRuProps {
 
 export const CookiePolicyPageRu: React.FC<CookiePolicyPageRuProps> = ({ onNavigate }) => {
   useEffect(() => {
-    document.title = 'Политика использования файлов cookie | CompressMyPic – Как используются cookie';
+    document.title = 'Политика cookie | CompressMyPic';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 
@@ -63,7 +63,7 @@ export const CookiePolicyPageRu: React.FC<CookiePolicyPageRuProps> = ({ onNaviga
               3. Рекламные cookie
             </h2>
             <p>
-              CompressMyPic в настоящее время не показывает рекламу и не устанавливает рекламные файлы cookie.
+              CompressMyPic может показывать рекламу, предоставляемую Google AdSense, и Google может устанавливать рекламные файлы cookie для неё. Сам CompressMyPic не устанавливает рекламные файлы cookie.
             </p>
           </section>
 
@@ -81,7 +81,7 @@ export const CookiePolicyPageRu: React.FC<CookiePolicyPageRuProps> = ({ onNaviga
               5. Согласие (ЕЭЗ, Великобритания и Швейцария)
             </h2>
             <p>
-              Поскольку этот сайт в настоящее время не показывает рекламу, сообщение о согласии на рекламу не отображается и согласие на рекламу не запрашивается. Статистика использования собирается с помощью Google Analytics; вы можете заблокировать аналитические cookie в настройках браузера (см. раздел 8).
+              Поскольку реклама может показываться, Google может отображать сообщение о согласии на рекламу там, где это требуется, и запрашивать ваше согласие на персонализированную рекламу. Статистика использования собирается с помощью Google Analytics; вы можете заблокировать аналитические cookie в настройках браузера (см. раздел 8).
             </p>
           </section>
 

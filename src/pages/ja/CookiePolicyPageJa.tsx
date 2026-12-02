@@ -63,7 +63,7 @@ export const CookiePolicyPageJa: React.FC<CookiePolicyPageJaProps> = ({ onNaviga
               3. 広告Cookie
             </h2>
             <p>
-              CompressMyPicでは現在、広告を表示しておらず、広告Cookieも設定していません。
+              CompressMyPicでは、Google AdSenseが配信する広告が表示される場合があり、Googleはその広告のために広告Cookieを設定する場合があります。CompressMyPic自体は広告Cookieを設定しません。
             </p>
           </section>
 
@@ -81,7 +81,7 @@ export const CookiePolicyPageJa: React.FC<CookiePolicyPageJaProps> = ({ onNaviga
               5. 同意（EEA、英国、スイス）
             </h2>
             <p>
-              このサイトでは現在、広告を表示していないため、広告に関する同意メッセージは表示されず、広告への同意も求めていません。利用状況の統計はGoogleアナリティクスで収集しています。分析用Cookieはブラウザの設定からブロックできます（セクション8を参照）。
+              広告が表示される場合があるため、Googleは必要な場所で広告の同意メッセージを表示し、パーソナライズド広告への同意を求める場合があります。利用状況の統計はGoogleアナリティクスで収集しています。分析用Cookieはブラウザの設定からブロックできます（セクション8を参照）。
             </p>
           </section>
 

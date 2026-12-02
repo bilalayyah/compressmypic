@@ -432,8 +432,8 @@ export const ID = {
     altProcessed: 'Versi yang diproses dari {name}', // 'Processed version of {name}'
   },
   homeMeta: {
-    seoTitle: 'Kompresor Gambar Gratis – Kompres Gambar Online, Tanpa Daftar',
-    seoDescription: 'Kompres gambar online gratis dan perkecil ukuran JPG, PNG, dan WebP tanpa mengurangi kualitas. Tanpa daftar, tanpa watermark — foto Anda tidak pernah meninggalkan browser Anda.',
+    seoTitle: 'Kompresor Gambar Gratis | CompressMyPic',
+    seoDescription: 'Kompres gambar online gratis dan perkecil ukuran JPG, PNG, dan WebP tanpa mengurangi kualitas. Tanpa daftar, tanpa watermark — foto Anda tetap di browser Anda.',
     h1: 'Kompresor Gambar Gratis – Kompres Gambar Online',
     subtitle: 'Perkecil ukuran file JPG, PNG, WebP & HEIC langsung di browser Anda.',
   },

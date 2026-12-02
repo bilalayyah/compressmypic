@@ -9,7 +9,7 @@ export const PrivacyPageRu: React.FC<PrivacyPageRuProps> = ({ onNavigate }) => {
   useEffect(() => {
     document.title = 'Политика конфиденциальности — CompressMyPic';
     const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) metaDescription.setAttribute('content', 'Политика конфиденциальности CompressMyPic: изображения обрабатываются локально в вашем браузере и никогда не загружаются. Никаких аккаунтов и хранения изображений — только самое важное о рекламе и связи с нами.');
+    if (metaDescription) metaDescription.setAttribute('content', 'Политика конфиденциальности CompressMyPic: изображения обрабатываются локально в браузере и никогда не загружаются. Никаких аккаунтов и хранения изображений.');
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 
@@ -66,7 +66,7 @@ export const PrivacyPageRu: React.FC<PrivacyPageRuProps> = ({ onNavigate }) => {
               3. Реклама
             </h2>
             <p>
-              CompressMyPic в настоящее время не показывает рекламу. Этот сайт не устанавливает рекламные файлы cookie.
+              CompressMyPic может показывать рекламу, предоставляемую Google AdSense. Google может устанавливать файлы cookie для показа рекламы на основе ваших посещений этого и других сайтов; вы можете отказаться от персонализированной рекламы на странице https://www.google.com/settings/ads. Сам CompressMyPic не устанавливает рекламные файлы cookie.
             </p>
           </section>
 
@@ -96,7 +96,7 @@ export const PrivacyPageRu: React.FC<PrivacyPageRuProps> = ({ onNavigate }) => {
               Сам CompressMyPic не устанавливает никаких файлов cookie для своих инструментов обработки изображений: сжатие полностью выполняется в вашем браузере и не требует ни cookie, ни учётной записи, ни сохранённых настроек с нашей стороны. Файлы cookie на этом сайте поступают от сторонних сервисов. Например, Google Analytics может устанавливать cookie для статистики использования. Ваш браузер сохраняет эти cookie на вашем устройстве, и вы можете удалить их в любое время в настройках браузера.
             </p>
             <p>
-              CompressMyPic в настоящее время не показывает рекламу, поэтому согласие на рекламу не запрашивается у посетителей ни из одного региона.
+              Там, где показывается реклама, Google может запросить ваше согласие на персонализированную рекламу в регионах, где это требуется (например, в ЕЭЗ и Великобритании). Управлять своими рекламными настройками можно на странице https://www.google.com/settings/ads.
             </p>
           </section>
 

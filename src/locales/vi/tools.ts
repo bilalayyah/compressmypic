@@ -24,7 +24,7 @@ export const TOOLS_REGISTRY_VI: ToolDefinition[] = [
     shortDescription: 'Nén ảnh JPG, PNG, WebP và HEIC mà không giảm chất lượng.',
     category: 'compress',
     seoTitle: 'Nén Ảnh Miễn Phí – Giảm Dung Lượng Ảnh Online',
-    seoDescription: 'Nén ảnh online miễn phí, giảm dung lượng JPG, PNG và WebP mà không mất chất lượng. Không cần đăng ký, không watermark — ảnh của bạn không bao giờ rời khỏi trình duyệt.',
+    seoDescription: 'Nén ảnh online miễn phí, giảm dung lượng JPG, PNG và WebP mà không mất chất lượng. Không cần đăng ký, không watermark — ảnh không rời khỏi trình duyệt.',
     h1: 'Nén Ảnh Miễn Phí – Giảm Dung Lượng Ảnh Online',
     subtitle: 'Giảm dung lượng file JPG, PNG, WebP và HEIC ngay trong trình duyệt của bạn.',
     howToSteps: [],
