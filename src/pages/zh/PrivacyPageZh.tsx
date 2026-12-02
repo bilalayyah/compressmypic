@@ -2,7 +2,7 @@
 // Translated from the ENGLISH original only (src/pages/PrivacyPage.tsx,
 // repo HEAD cf50185). Same sections, same component shape, same props
 // (onNavigate). Legal meaning preserved. Section 3 states that the site
-// currently shows no advertisements. Back-link points at /zh/.
+// may show AdSense advertisements. Back-link points at /zh/.
 
 import React, { useEffect } from 'react';
 import { ArrowLeft, Shield } from 'lucide-react';
