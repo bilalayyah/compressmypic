@@ -63,7 +63,7 @@ export const CookiePolicyPageVi: React.FC<CookiePolicyPageViProps> = ({ onNaviga
               3. Cookie quảng cáo
             </h2>
             <p>
-              CompressMyPic hiện không hiển thị quảng cáo và không đặt cookie quảng cáo.
+              CompressMyPic có thể hiển thị quảng cáo do Google AdSense cung cấp, và Google có thể đặt cookie quảng cáo cho các quảng cáo đó. Bản thân CompressMyPic không đặt cookie quảng cáo.
             </p>
           </section>
 
@@ -81,7 +81,7 @@ export const CookiePolicyPageVi: React.FC<CookiePolicyPageViProps> = ({ onNaviga
               5. Sự đồng ý (EEA, Vương quốc Anh và Thụy Sĩ)
             </h2>
             <p>
-              Vì trang web này hiện không hiển thị quảng cáo nên không có thông báo đồng ý quảng cáo nào xuất hiện và không yêu cầu sự đồng ý cho quảng cáo. Số liệu thống kê sử dụng được thu thập bằng Google Analytics; bạn có thể chặn cookie phân tích trong cài đặt trình duyệt của mình (xem mục 8).
+              Vì quảng cáo có thể được hiển thị nên Google có thể hiển thị thông báo đồng ý quảng cáo khi cần và yêu cầu sự đồng ý của bạn đối với quảng cáo được cá nhân hóa. Số liệu thống kê sử dụng được thu thập bằng Google Analytics; bạn có thể chặn cookie phân tích trong cài đặt trình duyệt của mình (xem mục 8).
             </p>
           </section>
 

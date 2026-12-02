@@ -81,7 +81,7 @@ export const DisclaimerPageIt: React.FC<DisclaimerPageItProps> = ({ onNavigate }
               5. Servizi e link di terze parti
             </h2>
             <p>
-              Questo sito utilizza servizi di terze parti — Google Analytics 4 per le statistiche di utilizzo, FormSubmit per il modulo di contatto e un Cloudflare Worker per i commenti anonimi — e collega a siti web esterni. Non controlliamo questi servizi né questi siti e non siamo responsabili dei loro contenuti, disponibilità, pratiche sulla privacy o accuratezza. Quando li usi, si applicano i loro termini e le loro informative sulla privacy.
+              Questo sito utilizza servizi di terze parti — Google Analytics 4 per le statistiche di utilizzo, Google AdSense per gli annunci, FormSubmit per il modulo di contatto e un Cloudflare Worker per i commenti anonimi — e collega a siti web esterni. Non controlliamo questi servizi né questi siti e non siamo responsabili dei loro contenuti, disponibilità, pratiche sulla privacy o accuratezza. Quando li usi, si applicano i loro termini e le loro informative sulla privacy.
             </p>
           </section>
 
@@ -90,7 +90,7 @@ export const DisclaimerPageIt: React.FC<DisclaimerPageItProps> = ({ onNavigate }
               6. Pubblicità
             </h2>
             <p>
-              Questo sito al momento non mostra annunci.
+              Questo sito potrebbe mostrare annunci pubblicati da Google AdSense. I contenuti pubblicitari sono forniti da Google e dai suoi inserzionisti; non controlliamo né approviamo i prodotti o i servizi pubblicizzati.
             </p>
           </section>
 

@@ -63,7 +63,7 @@ export const CookiePolicyPageTr: React.FC<CookiePolicyPageTrProps> = ({ onNaviga
               3. Reklam çerezleri
             </h2>
             <p>
-              CompressMyPic şu anda reklam göstermez ve reklam çerezi yüklemez.
+              CompressMyPic, Google AdSense tarafından sunulan reklamları gösterebilir ve Google bunlar için reklam çerezleri yükleyebilir. CompressMyPic kendisi reklam çerezi yüklemez.
             </p>
           </section>
 
@@ -81,7 +81,7 @@ export const CookiePolicyPageTr: React.FC<CookiePolicyPageTrProps> = ({ onNaviga
               5. Onay (AEA, Birleşik Krallık ve İsviçre)
             </h2>
             <p>
-              Bu site şu anda reklam göstermediği için hiçbir reklam onayı mesajı gösterilmez ve reklam için onay istenmez. Kullanım istatistikleri Google Analytics ile toplanır; analitik çerezleri tarayıcınızın ayarlarından engelleyebilirsiniz (bkz. bölüm 8).
+              Reklamlar gösterilebileceği için Google, gerekli olduğu yerlerde bir reklam onayı mesajı gösterebilir ve kişiselleştirilmiş reklamlar için onayınızı isteyebilir. Kullanım istatistikleri Google Analytics ile toplanır; analitik çerezleri tarayıcınızın ayarlarından engelleyebilirsiniz (bkz. bölüm 8).
             </p>
           </section>
 

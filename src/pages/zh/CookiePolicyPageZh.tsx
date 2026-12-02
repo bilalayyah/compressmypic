@@ -63,7 +63,7 @@ export const CookiePolicyPageZh: React.FC<CookiePolicyPageZhProps> = ({ onNaviga
               3. 广告 Cookie
             </h2>
             <p>
-              CompressMyPic 目前不展示广告，也不会设置广告 Cookie。
+              CompressMyPic 可能会展示由 Google AdSense 提供的广告，Google 可能会为此设置广告 Cookie。CompressMyPic 本身不会设置广告 Cookie。
             </p>
           </section>
 
@@ -81,7 +81,7 @@ export const CookiePolicyPageZh: React.FC<CookiePolicyPageZhProps> = ({ onNaviga
               5. 同意（欧洲经济区、英国和瑞士）
             </h2>
             <p>
-              由于本站目前不展示广告，因此不会显示广告同意消息，也不会征求广告同意。使用情况统计通过 Google Analytics 收集；您可以通过浏览器设置阻止分析 Cookie（见第 8 节）。
+              由于可能会展示广告，Google 可能会在需要的地方显示广告同意消息，并征求您对个性化广告的同意。使用情况统计通过 Google Analytics 收集；您可以通过浏览器设置阻止分析 Cookie（见第 8 节）。
             </p>
           </section>
 

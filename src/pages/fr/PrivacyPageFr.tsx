@@ -64,7 +64,7 @@ export const PrivacyPageFr: React.FC<PrivacyPageFrProps> = ({ onNavigate }) => {
               3. Publicité
             </h2>
             <p>
-              CompressMyPic n'affiche actuellement aucune publicité. Ce site n'installe pas de cookies publicitaires.
+              CompressMyPic peut afficher des publicités diffusées par Google AdSense. Google peut installer des cookies pour diffuser des annonces en fonction de vos visites sur ce site et sur d'autres sites web ; vous pouvez refuser la publicité personnalisée sur https://www.google.com/settings/ads. CompressMyPic n'installe pas lui-même de cookies publicitaires.
             </p>
           </section>
 
@@ -94,7 +94,7 @@ export const PrivacyPageFr: React.FC<PrivacyPageFrProps> = ({ onNavigate }) => {
               CompressMyPic n'installe lui-même aucun cookie pour ses outils d'image : la compression s'effectue entièrement dans votre navigateur et ne nécessite ni cookie, ni compte, ni préférence enregistrée de notre part. Les cookies de ce site proviennent de services tiers. Par exemple, Google Analytics peut installer des cookies pour les statistiques d'utilisation. Votre navigateur stocke ces cookies sur votre appareil et vous pouvez les supprimer à tout moment dans les paramètres de votre navigateur.
             </p>
             <p>
-              CompressMyPic n'affiche actuellement aucune publicité, donc aucun consentement publicitaire n'est demandé aux visiteurs, quelle que soit leur région.
+              Lorsque des publicités sont affichées, Google peut vous demander votre consentement pour la publicité personnalisée dans les régions où cela est requis (par exemple, l'EEE et le Royaume-Uni). Vous pouvez gérer vos choix publicitaires sur https://www.google.com/settings/ads.
             </p>
           </section>
 

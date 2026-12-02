@@ -81,7 +81,7 @@ export const DisclaimerPageId: React.FC<DisclaimerPageIdProps> = ({ onNavigate }
               5. Layanan dan Tautan Pihak Ketiga
             </h2>
             <p>
-              Situs ini menggunakan layanan pihak ketiga — Google Analytics 4 untuk statistik penggunaan, FormSubmit untuk formulir kontak, dan Cloudflare Worker untuk komentar anonim — serta menautkan ke situs web eksternal. Kami tidak mengendalikan layanan atau situs tersebut, dan kami tidak bertanggung jawab atas konten, ketersediaan, praktik privasi, atau keakuratan mereka. Ketentuan dan kebijakan privasi mereka sendiri berlaku saat Anda menggunakannya.
+              Situs ini menggunakan layanan pihak ketiga — Google Analytics 4 untuk statistik penggunaan, Google AdSense untuk iklan, FormSubmit untuk formulir kontak, dan Cloudflare Worker untuk komentar anonim — serta menautkan ke situs web eksternal. Kami tidak mengendalikan layanan atau situs tersebut, dan kami tidak bertanggung jawab atas konten, ketersediaan, praktik privasi, atau keakuratan mereka. Ketentuan dan kebijakan privasi mereka sendiri berlaku saat Anda menggunakannya.
             </p>
           </section>
 
@@ -90,7 +90,7 @@ export const DisclaimerPageId: React.FC<DisclaimerPageIdProps> = ({ onNavigate }
               6. Iklan
             </h2>
             <p>
-              Situs ini saat ini tidak menampilkan iklan.
+              Situs ini dapat menampilkan iklan yang ditayangkan oleh Google AdSense. Konten iklan disediakan oleh Google dan pengiklannya; kami tidak mengendalikan atau mendukung produk atau layanan yang diiklankan.
             </p>
           </section>
 

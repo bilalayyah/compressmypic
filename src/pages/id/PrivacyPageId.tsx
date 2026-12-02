@@ -64,7 +64,7 @@ export const PrivacyPageId: React.FC<PrivacyPageIdProps> = ({ onNavigate }) => {
               3. Iklan
             </h2>
             <p>
-              CompressMyPic saat ini tidak menampilkan iklan apa pun. Situs ini tidak memasang cookie iklan.
+              CompressMyPic dapat menampilkan iklan yang ditayangkan oleh Google AdSense. Google dapat memasang cookie untuk menampilkan iklan berdasarkan kunjungan Anda ke situs ini dan situs web lainnya; Anda dapat memilih tidak ikut serta dalam iklan yang dipersonalisasi di https://www.google.com/settings/ads. CompressMyPic sendiri tidak memasang cookie iklan.
             </p>
           </section>
 
@@ -94,7 +94,7 @@ export const PrivacyPageId: React.FC<PrivacyPageIdProps> = ({ onNavigate }) => {
               CompressMyPic sendiri tidak memasang cookie apa pun untuk alat gambarnya: kompresi berjalan sepenuhnya di browser Anda dan tidak memerlukan cookie, akun, atau preferensi yang disimpan oleh kami. Cookie di situs ini berasal dari layanan pihak ketiga. Misalnya, Google Analytics dapat memasang cookie untuk statistik penggunaan. Browser Anda menyimpan cookie ini di perangkat Anda, dan Anda dapat menghapusnya kapan saja melalui pengaturan browser.
             </p>
             <p>
-              CompressMyPic saat ini tidak menampilkan iklan, jadi tidak ada persetujuan iklan yang diminta dari pengunjung di wilayah mana pun.
+              Jika iklan ditampilkan, Google dapat meminta persetujuan Anda untuk iklan yang dipersonalisasi di wilayah yang mewajibkannya (misalnya, EEA dan Inggris). Anda dapat mengelola pilihan iklan Anda di https://www.google.com/settings/ads.
             </p>
           </section>
 

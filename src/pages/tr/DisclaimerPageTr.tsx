@@ -81,7 +81,7 @@ export const DisclaimerPageTr: React.FC<DisclaimerPageTrProps> = ({ onNavigate }
               5. Üçüncü taraf hizmetleri ve bağlantıları
             </h2>
             <p>
-              Bu site, kullanım istatistikleri için Google Analytics 4, iletişim formu için FormSubmit ve anonim yorumlar için bir Cloudflare Worker gibi üçüncü taraf hizmetleri kullanır ve harici web sitelerine bağlantı verir. Bu hizmetleri ya da siteleri kontrol etmiyoruz; içeriklerinden, kullanılabilirliklerinden, gizlilik uygulamalarından ya da doğruluklarından sorumlu değiliz. Bunları kullanırken kendi şartları ve gizlilik politikaları geçerlidir.
+              Bu site, kullanım istatistikleri için Google Analytics 4, reklamlar için Google AdSense, iletişim formu için FormSubmit ve anonim yorumlar için bir Cloudflare Worker gibi üçüncü taraf hizmetleri kullanır ve harici web sitelerine bağlantı verir. Bu hizmetleri ya da siteleri kontrol etmiyoruz; içeriklerinden, kullanılabilirliklerinden, gizlilik uygulamalarından ya da doğruluklarından sorumlu değiliz. Bunları kullanırken kendi şartları ve gizlilik politikaları geçerlidir.
             </p>
           </section>
 
@@ -90,7 +90,7 @@ export const DisclaimerPageTr: React.FC<DisclaimerPageTrProps> = ({ onNavigate }
               6. Reklam
             </h2>
             <p>
-              Bu site şu anda reklam göstermemektedir.
+              Bu site, Google AdSense tarafından sunulan reklamları gösterebilir. Reklam içeriği Google ve reklamverenleri tarafından sağlanır; reklamı yapılan ürün veya hizmetleri kontrol etmiyor ya da onaylamıyoruz.
             </p>
           </section>
 

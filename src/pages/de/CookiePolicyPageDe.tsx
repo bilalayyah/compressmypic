@@ -63,7 +63,7 @@ export const CookiePolicyPageDe: React.FC<CookiePolicyPageDeProps> = ({ onNaviga
               3. Werbe-Cookies
             </h2>
             <p>
-              CompressMyPic zeigt derzeit keine Werbung und setzt keine Werbe-Cookies.
+              CompressMyPic kann Werbung anzeigen, die von Google AdSense bereitgestellt wird, und Google kann dafür Werbe-Cookies setzen. CompressMyPic selbst setzt keine Werbe-Cookies.
             </p>
           </section>
 
@@ -81,7 +81,7 @@ export const CookiePolicyPageDe: React.FC<CookiePolicyPageDeProps> = ({ onNaviga
               5. Einwilligung (EWR, Vereinigtes Königreich und Schweiz)
             </h2>
             <p>
-              Da diese Website derzeit keine Werbung zeigt, wird keine Einwilligungsmeldung zur Werbung angezeigt und keine Einwilligung zur Werbung eingeholt. Nutzungsstatistiken werden mit Google Analytics erfasst; Analytics-Cookies können Sie über Ihre Browser-Einstellungen blockieren (siehe Abschnitt 8).
+              Da Werbung angezeigt werden kann, kann Google dort, wo dies erforderlich ist, eine Einwilligungsmeldung zur Werbung anzeigen und um Ihre Einwilligung in personalisierte Werbung bitten. Nutzungsstatistiken werden mit Google Analytics erfasst; Analytics-Cookies können Sie über Ihre Browser-Einstellungen blockieren (siehe Abschnitt 8).
             </p>
           </section>
 
