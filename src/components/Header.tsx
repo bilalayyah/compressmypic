@@ -35,7 +35,6 @@ import { ThemePreference, useTheme, type ResolvedTheme } from '../utils/theme';
 
 export interface HeaderStrings {
   home: string; tools: string; howItWorks: string; faq: string; about: string;
-  blog: string;
   // Optional: locales that predate the UF-style mobile drawer omit these;
   // DEFAULT_HEADER_STRINGS fills them in (see the spread at `strings` below).
   categories?: string; appearance?: string; allTools?: string;
@@ -57,7 +56,6 @@ const DEFAULT_HEADER_STRINGS: HeaderStrings = {
   howItWorks: 'How It Works',
   faq: 'FAQ',
   about: 'About',
-  blog: 'Blog',
   categories: 'Categories',
   appearance: 'Appearance',
   allTools: 'All Tools',
@@ -96,10 +94,8 @@ interface HeaderProps {
   /** Languages that have a translation of the CURRENT page (App computes this).
       Defaults to ['en']. */
   availableLanguages?: SupportedLang[];
-  /** Per-language href for the switcher anchors. App passes a resolver that
-      points at the equivalent translated page on blog routes (falling back
-      to the localized blog home when the translation is not published).
-      Defaults to the language home (`/` / `/<lang>/`). */
+  /** Per-language href for the switcher anchors. App passes a resolver;
+      defaults to the language home (`/` / `/<lang>/`). */
   languageHrefFor?: (lang: SupportedLang) => string;
 }
 
@@ -161,7 +157,6 @@ export const Header: React.FC<HeaderProps> = ({
   const localizedMap = PATH_BY_EN_BY_LANG[lang];
   const homeUrl = lang === 'en' ? '/' : `/${lang}/`;
   const aboutUrl = withTrailingSlash(localizedMap?.['/about'] ?? '/about');
-  const blogUrl = withTrailingSlash(localizedMap?.['/blog'] ?? '/blog');
   const contactUrl = withTrailingSlash(localizedMap?.['/contact'] ?? '/contact');
 
   const { preference, resolvedTheme, setPreference } = useTheme();
@@ -383,16 +378,6 @@ export const Header: React.FC<HeaderProps> = ({
             className="px-2 py-1.5 rounded-lg hover:bg-white/70 dark:hover:bg-white/10 transition-colors whitespace-nowrap shrink-0"
           >
             {strings.about}
-          </a>
-          <a
-            href={blogUrl}
-            onClick={(e) => {
-              e.preventDefault();
-              handleNav('/blog');
-            }}
-            className="px-2 py-1.5 rounded-lg hover:bg-white/70 dark:hover:bg-white/10 transition-colors whitespace-nowrap shrink-0"
-          >
-            {strings.blog}
           </a>
           <a
             href={contactUrl}
@@ -714,16 +699,6 @@ export const Header: React.FC<HeaderProps> = ({
             className="flex items-center rounded-lg px-3 py-2.5 text-base font-medium min-h-[44px] text-[var(--ink-2)] hover:bg-[var(--surface-2)] hover:text-[var(--ink)]"
           >
             {strings.categories}
-          </a>
-          <a
-            href={blogUrl}
-            onClick={(e) => {
-              e.preventDefault();
-              handleNav(localizedMap?.['/blog'] ?? '/blog');
-            }}
-            className="flex items-center rounded-lg px-3 py-2.5 text-base font-medium min-h-[44px] text-[var(--ink-2)] hover:bg-[var(--surface-2)] hover:text-[var(--ink)]"
-          >
-            {strings.blog}
           </a>
           <a
             href={aboutUrl}

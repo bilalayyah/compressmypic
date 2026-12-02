@@ -9,8 +9,7 @@
 
 import React, { useEffect, useState } from 'react';
 import { ArrowRight, Search, Sparkles } from 'lucide-react';
-import type { ToolMeta, ToolCategoryId } from '../../data/toolsMeta';
-import { CategoryGuides } from '../../components/blog/CategoryGuides';
+import type { ToolMeta } from '../../data/toolsMeta';
 import { getPastelTileClass } from '../../utils/pastel';
 import { localizePath } from '../../locales/alternates';
 
@@ -226,13 +225,6 @@ export const AllToolsPageKo: React.FC<AllToolsPageKoProps> = ({
                         })}
           </div>
         )}
-        {selectedCategory !== 'all' ? (
-          <CategoryGuides
-            categoryId={selectedCategory as ToolCategoryId}
-            lang="ko"
-            categories={categories}
-          />
-        ) : null}
       </section>
     </div>
   );

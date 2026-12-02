@@ -1,5 +1,5 @@
 // One-time generator for the Tier G metadata split (speed fix, 2026-11-19).
-// Reads src/data/tools.ts (via esbuild bundle, like split-blog-data.cjs)
+// Reads src/data/tools.ts (via esbuild bundle)
 // and emits src/data/toolsMeta.ts: a light metadata-only module
 // (ToolMeta = slug/name/shortDescription/category/seoTitle/seoDescription)
 // plus TOOL_CATEGORIES and TOOL_META_BY_SLUG.
@@ -28,8 +28,8 @@ function main() {
   );
   const { TOOLS_REGISTRY, TOOL_CATEGORIES } = require(bundled);
 
-  // JSON.stringify is the escaping workhorse (same pattern as
-  // split-blog-data.cjs): values are data, never hand-built source.
+  // JSON.stringify is the escaping workhorse: values are data, never
+  // hand-built source.
   const metas = TOOLS_REGISTRY.map((t) => ({
     slug: t.slug,
     name: t.name,

@@ -45,7 +45,6 @@ export const ZH = {
     howItWorks: '使用方法', // 'How It Works'
     faq: '常见问题', // 'FAQ'
     about: '关于', // 'About'
-    blog: '博客',
     contact: '联系', // 'Contact'
     compressImages: '压缩图片', // 'Compress Images'
     themeLight: '浅色模式', // 'Light Mode'
@@ -72,8 +71,6 @@ export const ZH = {
     privacyNote: '100% 本地隐私保护', // '100% Client-Side Privacy'
     toolsHeading: '图片工具', // 'Image Tools'
     legalHeading: '信任与法律', // 'Trust & Legal'
-    guidesHeading: '指南', // 'Guides'
-    blogLabel: '博客',
     moreHeading: '更多实用工具', // 'More Utilities'
     directoryHeading: '高级压缩、编辑与开发者工具', // 'Advanced Compression, Editing & Developer Tools'
     processedLocally: '通过HTML5 Canvas在本地处理', // 'Processed locally via HTML5 Canvas'
@@ -96,20 +93,6 @@ export const ZH = {
       { slug: '/contact', label: '联系客服' }, // 'Contact Support'
       { slug: '/disclaimer', label: '免责声明' },
       { slug: '/cookie-policy', label: 'Cookie 政策' },
-    ],
-    guidesLinks: [
-      {
-        slug: '/guides/compress-images-for-whatsapp',
-        label: '如何在不损失画质的前提下为WhatsApp压缩图片', // 'How to compress images for WhatsApp without losing quality'
-      },
-      {
-        slug: '/guides/jpg-vs-png-vs-webp',
-        label: 'JPG vs PNG vs WebP：应该选择哪种格式？', // 'JPG vs PNG vs WebP: Which Format Should You Use?'
-      },
-      {
-        slug: '/guides/reduce-image-size-to-100kb',
-        label: '如何把图片大小减小到100KB（适用于网站和邮件）', // 'How to Reduce Image Size to 100KB for Web & Email'
-      },
     ],
     moreLinks: [
       { slug: '/image-metadata-viewer', label: '元数据与EXIF查看器' }, // 'Metadata & EXIF Viewer'
@@ -372,68 +355,6 @@ export const ZH = {
           '上传图片后，请选择保留原始格式，或转换为JPG、PNG或WebP。WebP通常是优化网页图片的最佳选择，因为在同等画质下，它比JPEG小25–35%；而需要透明度时，PNG是最佳选择。', // 'After uploading an image, choose whether to keep the original format or convert to JPG, PNG or WebP. WebP is usually the best choice to optimize images for web pages because it is 25-35% smaller than JPEG at similar quality, while PNG is best when you need transparency.'
       },
     ],
-  },
-  guidesSection: {
-    heading: '指南', // 'Guides'
-    subheading:
-      '一步步教你减小文件体积，同时不损失肉眼可见的画质。', // 'Step-by-step guides to get smaller files without losing visible quality.'
-    cards: [
-      {
-        title: '如何在不损失画质的前提下为WhatsApp压缩图片', // 'How to compress images for WhatsApp without losing quality'
-        desc: '发送前先缩小照片，保持清晰、发送更快。', // 'Shrink photos before sending so they stay sharp and send fast.'
-        cta: '阅读指南 →', // 'Read guide →'
-      },
-      {
-        title: 'JPG vs PNG vs WebP：应该选择哪种格式？', // 'JPG vs PNG vs WebP: Which Format Should You Use?'
-        desc: '对比文件大小、画质和透明度，帮你选对格式。', // 'File size, quality and transparency compared, so you can pick the right format.'
-        cta: '阅读指南 →', // 'Read guide →'
-      },
-      {
-        title: '如何把图片大小减小到100KB（适用于网站和邮件）', // 'How to Reduce Image Size to 100KB for Web & Email'
-        desc: '一步步操作：在不损失肉眼可见画质的前提下达到100KB。', // 'Step-by-step: hit 100KB without losing visible quality.'
-        cta: '阅读指南 →', // 'Read guide →'
-      },
-    ],
-  },
-  blog: {
-    blog: '博客',
-    homeHeading: '图片指南、教程与资源',
-    homeSubheading:
-      '压缩、调整大小、转换和编辑图片的实用指南——为真实任务而写，而非为搜索引擎而写。',
-    searchPlaceholder: '搜索指南…',
-    searchNoResults: '未找到与“{query}”相关的指南。',
-    featuredHeading: '精选指南',
-    latestHeading: '最新指南（{count}）',
-    categoriesHeading: '按分类浏览',
-    emptyHeading: '暂无指南',
-    emptyText:
-      '我们正在撰写本版块的第一批指南。请稍后再来——或先试用上方的免费工具。',
-    readArticle: '阅读指南 →',
-    minRead: '阅读约 {minutes} 分钟',
-    publishedOn: '发布于 {date}',
-    updatedOn: '更新于 {date}',
-    bylineAuthor: 'CompressMyPic编辑团队',
-    tableOfContents: '本页内容',
-    faqHeading: '常见问题',
-    relatedArticlesHeading: '相关指南',
-    relatedToolsHeading: '试用工具',
-    tryToolCta: '试用{tool}——免费，无需注册',
-    prevArticle: '← 上一篇指南',
-    nextArticle: '下一篇指南 →',
-    backToBlog: '← 返回博客',
-    shareHeading: '分享本指南',
-    copyLink: '复制链接',
-    copied: '已复制！',
-    shareOnX: '分享到 X',
-    shareOnFacebook: '分享到 Facebook',
-    shareOnWhatsApp: '分享到WhatsApp',
-    notAvailableHeading: '本指南暂未提供您的语言版本',
-    notAvailableText:
-      '我们仍在翻译本指南。您可以阅读英文版，或浏览已有您的语言版本的指南。',
-    viewBlogHome: '浏览博客',
-    guidesHeading: '我们的分步指南',
-    categoryGuidesHeading: '指南：{category}',
-    relatedArticlesForTool: '相关指南：{tool}',
   },
   shareSection: {
     heading: '与朋友分享CompressMyPic', // 'Share CompressMyPic with friends'

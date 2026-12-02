@@ -7,7 +7,7 @@
 //   /home/ /home -> 301 to /
 //   /<route>     -> 308 to /<route>/ (directory index, like Pages)
 //   /<route>/    -> dist/<route>/index.html
-//   /assets/*, /blog-images/*, /og-*.png, /favicon.svg, ... -> served directly
+//   /assets/*, /og-*.png, /favicon.svg, ... -> served directly
 //   unknown      -> dist/404.html with HTTP 404
 //
 // Why this exists (2026-11-19): vite preview serves the SPA shell for

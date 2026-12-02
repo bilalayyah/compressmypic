@@ -13,9 +13,7 @@ import { trackToolUsed } from '../utils/analytics';
 import { Comments, EN_COMMENT_STRINGS, type CommentStrings } from './Comments';
 import type { SupportedLang } from '../locales/config';
 import { getOgLocale, getOgLocaleAlternates, localizePath, localizedHomePath, withTrailingSlash } from '../locales/alternates';
-import { getBlogCategoryUrl } from '../data/blogArticles';
 import { getPastelCardClass, getPastelTileClass } from '../utils/pastel';
-import { ToolRelatedArticles } from './blog/ToolRelatedArticles';
 import { ShareButtons, type ShareButtonLabels } from './ShareButtons';
 
 export interface ToolPageLayoutStrings {
@@ -367,10 +365,10 @@ export const ToolPageLayout: React.FC<ToolPageLayoutProps> = ({
       lang === 'en'
         ? 'https://compressmypic.online/'
         : `https://compressmypic.online/${lang}/`;
-    // Category crumb points at the category pillar hub
-    // (/blog/category/<cat>/) — the same URL the visible breadcrumb links
-    // to (fixes #3 + #5, 2026-11-21). Previously it pointed at /all-tools/.
-    const categoryHubUrl = `https://compressmypic.online${getBlogCategoryUrl(tool.category, lang)}`;
+    // Category crumb points at the tools directory (/all-tools/) — the
+    // same URL the visible breadcrumb links to. (It pointed at the blog
+    // category hub until the blog was removed 2026-12-02.)
+    const categoryHubUrl = `https://compressmypic.online${localizePath('/all-tools', lang)}`;
     const breadcrumbItems: Record<string, unknown>[] = [
       { '@type': 'ListItem', position: 1, name: ui.home, item: homeUrl },
       { '@type': 'ListItem', position: 2, name: categoryLabel, item: categoryHubUrl },
@@ -471,10 +469,10 @@ export const ToolPageLayout: React.FC<ToolPageLayoutProps> = ({
           </a>
           <ChevronRight className="w-3.5 h-3.5 text-[var(--ink-3)] rtl:rotate-180" />
           <a
-            href={getBlogCategoryUrl(tool.category, lang)}
+            href={localizePath('/all-tools', lang)}
             onClick={(e) => {
               e.preventDefault();
-              onNavigate(getBlogCategoryUrl(tool.category, lang));
+              onNavigate(localizePath('/all-tools', lang));
             }}
             className="text-[var(--ink-3)] hover:text-[#dc2626] transition-colors"
           >
@@ -772,17 +770,6 @@ export const ToolPageLayout: React.FC<ToolPageLayoutProps> = ({
           </div>
         </section>
       )}
-
-      {/* Related Articles (Batch 2): renders nothing until articles exist
-          for this tool — the hook reads the registry via BlogContext. */}
-      <div className="max-w-[1180px] mx-auto px-4 sm:px-6">
-        <ToolRelatedArticles
-          toolSlug={tool.slug}
-          lang={lang}
-          toolName={tool.name}
-          categories={categoryLabels}
-        />
-      </div>
 
       {/* Related Tools: White Cards with Pastel Tile & Open tool link */}
       {relatedTools.length > 0 && (

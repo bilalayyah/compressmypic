@@ -12,7 +12,11 @@
 // locale load, once the body had arrived (144/145). The prerender repair
 // pass regenerates the missing node from the real data instead of
 // trusting the stale head.
-import type { BlogArticleFaq } from '../types/blog';
+/** One FAQ entry (question + answer) — used by tool-page FAQs. */
+export interface BlogArticleFaq {
+  question: string;
+  answer: string;
+}
 
 /** Strip HTML tags + collapse whitespace, exactly as the head effect does. */
 export function stripFaqAnswerText(answer: string): string {

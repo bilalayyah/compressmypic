@@ -46,7 +46,7 @@ const INDEX_HTML = path.join(REPO_ROOT, 'index.html');
 const DIST_DIR = path.join(REPO_ROOT, 'dist');
 const PROXY_ARGS = ['--proxy-server=http://127.0.0.1:18080', '--ignore-certificate-errors'];
 
-const ROUTES = ['/', '/image-resizer', '/blog/jpg-to-png-guide/'];
+const ROUTES = ['/', '/image-resizer', '/image-converter'];
 const VIEWPORTS = [
   { width: 390, height: 844, name: 'mobile' },
   { width: 1280, height: 900, name: 'desktop' },

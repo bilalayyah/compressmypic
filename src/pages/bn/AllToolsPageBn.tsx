@@ -11,9 +11,8 @@
 
 import React, { useState } from 'react';
 import { ArrowRight, Search, Sparkles } from 'lucide-react';
-import type { ToolMeta, ToolCategoryId } from '../../data/toolsMeta';
+import type { ToolMeta } from '../../data/toolsMeta';
 import type { SupportedLang } from '../../locales/config';
-import { CategoryGuides } from '../../components/blog/CategoryGuides';
 import { getPastelTileClass } from '../../utils/pastel';
 import { localizePath } from '../../locales/alternates';
 
@@ -222,16 +221,6 @@ export const AllToolsPageBn: React.FC<AllToolsPageBnProps> = ({
                         })}
           </div>
         )}
-        {selectedCategory !== 'all' ? (
-          <CategoryGuides
-            categoryId={selectedCategory as ToolCategoryId}
-            // 'bn' joins SupportedLang when the coordinator wires it into
-            // src/locales/config.ts (as 'hi' was wired for Hindi); the cast
-            // keeps this file compiling until then.
-            lang={'bn' as SupportedLang}
-            categories={categories}
-          />
-        ) : null}
       </section>
     </div>
   );

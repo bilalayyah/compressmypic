@@ -48,7 +48,6 @@ export const JA = {
     howItWorks: '使い方', // 'How It Works'
     faq: 'よくある質問', // 'FAQ'
     about: '概要', // 'About'
-    blog: 'ブログ',
     contact: 'お問い合わせ', // 'Contact'
     compressImages: '画像を圧縮', // 'Compress Images'
     themeLight: 'ライトモード', // 'Light Mode'
@@ -75,8 +74,6 @@ export const JA = {
     privacyNote: '100% デバイス内プライバシー', // '100% Client-Side Privacy'
     toolsHeading: '画像ツール', // 'Image Tools'
     legalHeading: '信頼と法務', // 'Trust & Legal'
-    guidesHeading: 'ガイド', // 'Guides'
-    blogLabel: 'ブログ',
     moreHeading: 'その他のユーティリティ', // 'More Utilities'
     directoryHeading: '高度な圧縮・編集・開発者向けツール', // 'Advanced Compression, Editing & Developer Tools'
     processedLocally: 'HTML5 Canvasでローカル処理', // 'Processed locally via HTML5 Canvas'
@@ -99,20 +96,6 @@ export const JA = {
       { slug: '/contact', label: 'サポートに連絡' }, // 'Contact Support'
       { slug: '/disclaimer', label: '免責事項' },
       { slug: '/cookie-policy', label: 'Cookieポリシー' },
-    ],
-    guidesLinks: [
-      {
-        slug: '/guides/compress-images-for-whatsapp',
-        label: '画質を落とさずにWhatsApp用に画像を圧縮する方法', // 'How to compress images for WhatsApp without losing quality'
-      },
-      {
-        slug: '/guides/jpg-vs-png-vs-webp',
-        label: 'JPG vs PNG vs WebP：どの形式を使うべきか？', // 'JPG vs PNG vs WebP: Which Format Should You Use?'
-      },
-      {
-        slug: '/guides/reduce-image-size-to-100kb',
-        label: 'Web・メール用に画像サイズを100KBまで小さくする方法', // 'How to Reduce Image Size to 100KB for Web & Email'
-      },
     ],
     moreLinks: [
       { slug: '/image-metadata-viewer', label: 'メタデータ・EXIFビューアー' }, // 'Metadata & EXIF Viewer'
@@ -375,68 +358,6 @@ export const JA = {
           '画像をアップロードした後、元の形式を維持するか、JPG・PNG・WebPに変換するかを選びます。WebPは通常、ウェブページ用に画像を最適化するのに最適な選択です。同等の画質でJPEGより25～35%小さくなります。一方、透明度が必要な場合はPNGが最適です。', // 'After uploading an image, choose whether to keep the original format or convert to JPG, PNG or WebP. WebP is usually the best choice to optimize images for web pages because it is 25-35% smaller than JPEG at similar quality, while PNG is best when you need transparency.'
       },
     ],
-  },
-  guidesSection: {
-    heading: 'ガイド', // 'Guides'
-    subheading:
-      '画質を落とさずにファイルサイズを小さくするためのステップバイステップガイド。', // 'Step-by-step guides to get smaller files without losing visible quality.'
-    cards: [
-      {
-        title: '画質を落とさずにWhatsApp用に画像を圧縮する方法', // 'How to compress images for WhatsApp without losing quality'
-        desc: '送信前に写真を小さくして、シャープなまま速く送信できます。', // 'Shrink photos before sending so they stay sharp and send fast.'
-        cta: 'ガイドを読む →', // 'Read guide →'
-      },
-      {
-        title: 'JPG vs PNG vs WebP：どの形式を使うべきか？', // 'JPG vs PNG vs WebP: Which Format Should You Use?'
-        desc: 'ファイルサイズ、画質、透明度を比較して、適切な形式を選びましょう。', // 'File size, quality and transparency compared, so you can pick the right format.'
-        cta: 'ガイドを読む →', // 'Read guide →'
-      },
-      {
-        title: 'Web・メール用に画像サイズを100KBまで小さくする方法', // 'How to Reduce Image Size to 100KB for Web & Email'
-        desc: 'ステップバイステップ：画質を落とさずに100KBを達成します。', // 'Step-by-step: hit 100KB without losing visible quality.'
-        cta: 'ガイドを読む →', // 'Read guide →'
-      },
-    ],
-  },
-  blog: {
-    blog: 'ブログ',
-    homeHeading: '画像ガイド、チュートリアル、リソース',
-    homeSubheading:
-      '画像の圧縮、リサイズ、変換、編集のための実践的なガイド。検索エンジンではなく、実際の作業のために書かれています。',
-    searchPlaceholder: 'ガイドを検索…',
-    searchNoResults: '「{query}」に一致するガイドが見つかりませんでした。',
-    featuredHeading: '注目のガイド',
-    latestHeading: '最新のガイド（{count}）',
-    categoriesHeading: 'カテゴリーから探す',
-    emptyHeading: 'ガイドはまだありません',
-    emptyText:
-      'このセクションの最初のガイドを執筆中です。また後でご覧ください。無料ツールもお試しください。',
-    readArticle: 'ガイドを読む →',
-    minRead: '読了時間 {minutes} 分',
-    publishedOn: '公開日 {date}',
-    updatedOn: '更新日 {date}',
-    bylineAuthor: 'CompressMyPic編集チーム',
-    tableOfContents: 'このページの内容',
-    faqHeading: 'よくある質問',
-    relatedArticlesHeading: '関連ガイド',
-    relatedToolsHeading: 'ツールを試す',
-    tryToolCta: '{tool}を試す — 無料、登録不要',
-    prevArticle: '← 前のガイド',
-    nextArticle: '次のガイド →',
-    backToBlog: '← ブログに戻る',
-    shareHeading: 'このガイドを共有',
-    copyLink: 'リンクをコピー',
-    copied: 'コピーしました！',
-    shareOnX: 'Xで共有',
-    shareOnFacebook: 'Facebookで共有',
-    shareOnWhatsApp: 'WhatsAppでシェア',
-    notAvailableHeading: 'このガイドはまだお使いの言語では利用できません',
-    notAvailableText:
-      'このガイドは翻訳中です。英語版を読むか、お使いの言語で利用できるガイドをご覧ください。',
-    viewBlogHome: 'ブログを見る',
-    guidesHeading: 'ステップバイステップのガイド',
-    categoryGuidesHeading: 'ガイド：{category}',
-    relatedArticlesForTool: '関連ガイド：{tool}',
   },
   shareSection: {
     heading: 'CompressMyPicを友達とシェアする', // 'Share CompressMyPic with friends'

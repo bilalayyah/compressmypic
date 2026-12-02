@@ -34,8 +34,8 @@ const PAGES = [
   { route: '/', viewport: { width: 390, height: 844 }, name: 'home mobile' },
   { route: '/de/', viewport: { width: 390, height: 844 }, name: 'DE home mobile' },
   { route: '/ja/', viewport: { width: 390, height: 844 }, name: 'JA home mobile' },
-  { route: '/blog/jpg-to-png-guide/', viewport: { width: 390, height: 844 }, name: 'EN article mobile' },
-  { route: '/de/blog/bild-auf-50-kb-komprimieren-anleitung/', viewport: { width: 390, height: 844 }, name: 'DE article mobile' },
+  { route: '/image-converter/', viewport: { width: 390, height: 844 }, name: 'tool 2 mobile' },
+  { route: '/de/image-resizer/', viewport: { width: 390, height: 844 }, name: 'DE tool mobile' },
   { route: '/image-resizer/', viewport: { width: 390, height: 844 }, name: 'tool mobile' },
 ];
 

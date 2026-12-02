@@ -14,7 +14,7 @@ const fs = require('node:fs');
   }
   const { renderRoute } = await import(bundle);
   const routes = process.argv.slice(2);
-  const list = routes.length ? routes : ['/', '/image-resizer', '/blog/jpg-to-png-guide/'];
+  const list = routes.length ? routes : ['/', '/image-resizer', '/image-converter'];
   let failed = false;
   for (const route of list) {
     const t0 = Date.now();

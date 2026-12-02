@@ -11,8 +11,7 @@
 
 import React, { useState } from 'react';
 import { ArrowRight, Search, Sparkles } from 'lucide-react';
-import type { ToolMeta, ToolCategoryId } from '../../data/toolsMeta';
-import { CategoryGuides } from '../../components/blog/CategoryGuides';
+import type { ToolMeta } from '../../data/toolsMeta';
 import { getPastelTileClass } from '../../utils/pastel';
 import { localizePath } from '../../locales/alternates';
 
@@ -221,13 +220,6 @@ export const AllToolsPageHi: React.FC<AllToolsPageHiProps> = ({
                         })}
           </div>
         )}
-        {selectedCategory !== 'all' ? (
-          <CategoryGuides
-            categoryId={selectedCategory as ToolCategoryId}
-            lang="hi"
-            categories={categories}
-          />
-        ) : null}
       </section>
     </div>
   );

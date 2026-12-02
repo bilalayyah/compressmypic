@@ -202,7 +202,7 @@ function refreshHead(head, current) {
   return out;
 }
 
-// Static pages (the 33 guides, some legal pages, /admin/comments) have no
+// Static pages (some legal pages, /admin/comments) have no
 // dynamic text interpolations, so React emits ZERO <!-- --> separators for
 // them — that is correct, not a failure. The regeneration proof for those
 // pages is the bundle hash: the old snapshot carries the old entry hash,
@@ -223,11 +223,11 @@ function verifyFile(filePath, newEntry, oldEntry) {
 // P2-1 (master audit 2026-11-24): internal page links in prerendered HTML
 // were slash-less, so ~95% of internal links paid a 308 hop (Cloudflare
 // enforces trailing slashes on directory routes). The React tree emits
-// slash-less hrefs from blog-body HTML strings, guide pages and other spots
-// that do not go through localizePath(), so this post-process normalizes
+// slash-less hrefs from a few spots that do not go through localizePath(),
+// so this post-process normalizes
 // them in the emitted HTML on every prerender run. Only href="..."
 // attributes outside <script> blocks are touched. Skipped: absolute URLs,
-// //-protocol-relative, asset paths (/assets/*, /blog-images/*) and file
+// //-protocol-relative, asset paths (/assets/*) and file
 // URLs (last segment has an extension). Anchors/queries keep working — the
 // slash is inserted before the # or ?. Idempotent: a second run changes
 // nothing.
@@ -242,7 +242,7 @@ function normalizeInternalHrefs(html) {
       (whole, p, suffix) => {
         if (p === '/' || p.endsWith('/')) return whole;
         if (p.startsWith('//')) return whole;
-        if (p.startsWith('/assets/') || p.startsWith('/blog-images/')) return whole;
+        if (p.startsWith('/assets/')) return whole;
         const last = p.split('/').pop();
         if (last.includes('.')) return whole; // file URL (favicon.svg, sitemap.xml, ...)
         fixed += 1;
@@ -275,7 +275,7 @@ async function main() {
   if (opts.limit) routes = routes.slice(0, opts.limit);
   console.log(`[prerender-ssr] routes: ${routes.length}`);
 
-  const { renderRoute, getArticleFaqPage, getToolPageHead, getRouteHreflang } = await import(SSR_BUNDLE);
+  const { renderRoute, getToolPageHead, getRouteHreflang } = await import(SSR_BUNDLE);
   let done = 0;
   let skipped = 0;
   const failed = [];
@@ -368,69 +368,6 @@ async function main() {
     }
   }
 
-  // FAQPage repair pass — the page JSON-LD is emitted by a client-side
-  // effect, so this script carries heads from old Chromium snapshots, and
-  // EN article heads were captured without FAQPage (0/145: the effect ran
-  // at mount before the body loaded and never re-ran for EN). Regenerate
-  // the node from the real data and inject it into the carried head's
-  // @graph when it is missing. Idempotent: heads that already carry
-  // FAQPage (144/145 localized) are left byte-identical, and non-article
-  // routes are never touched.
-  let faqRepaired = 0;
-  let faqNoNode = 0;
-  for (const route of routes) {
-    let faqNode = null;
-    try {
-      faqNode = await getArticleFaqPage(route);
-    } catch (e) {
-      console.error(
-        `[prerender-ssr] FAQPage lookup failed for ${route}: ${String((e && e.message) || e).slice(0, 120)}`,
-      );
-      continue;
-    }
-    if (!faqNode) {
-      faqNoNode += 1;
-      continue;
-    }
-    const outPath = outPathFor(route);
-    if (!fs.existsSync(outPath)) continue;
-    let html;
-    try {
-      html = fs.readFileSync(outPath, 'utf8');
-    } catch {
-      continue;
-    }
-    const m = html.match(
-      /<script type="application\/ld\+json" id="app-page-jsonld">([\s\S]*?)<\/script>/,
-    );
-    if (!m) continue;
-    let doc;
-    try {
-      doc = JSON.parse(m[1]);
-    } catch {
-      continue;
-    }
-    const graph = doc && Array.isArray(doc['@graph']) ? doc['@graph'] : null;
-    if (!graph || !graph.some((n) => n && n['@type'] === 'BlogPosting')) continue;
-    if (graph.some((n) => n && n['@type'] === 'FAQPage')) continue;
-    graph.push(faqNode);
-    const updated = html.replace(
-      m[0],
-      `<script type="application/ld+json" id="app-page-jsonld">${JSON.stringify(doc)}</script>`,
-    );
-    if (updated === html) continue;
-    try {
-      fs.writeFileSync(outPath, updated, 'utf8');
-      faqRepaired += 1;
-    } catch (e) {
-      console.error(
-        `[prerender-ssr] FAQPage write failed for ${route}: ${String((e && e.message) || e).slice(0, 120)}`,
-      );
-    }
-  }
-  console.log(
-    `[prerender-ssr] FAQPage repair: injected into ${faqRepaired} article heads (${faqNoNode} non-article/no-FAQ routes skipped)`,
-  );
 
   // Tool-head refresh pass — the carried head is a Chromium-captured
   // snapshot, so when tool copy changes (seoTitle, seoDescription,
@@ -707,7 +644,7 @@ async function main() {
   );
 
   // P2-1: normalize trailing slashes on internal page hrefs in ALL emitted
-  // HTML (covers blog bodies + guide pages that bypass localizePath).
+  // HTML (covers pages that bypass localizePath).
   let hrefFiles = 0;
   let hrefFixed = 0;
   const walkHtml = (dir) => {

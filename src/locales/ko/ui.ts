@@ -39,7 +39,6 @@ export const KO = {
     howItWorks: '사용 방법', // 'How It Works'
     faq: '자주 묻는 질문', // 'FAQ'
     about: '소개', // 'About'
-    blog: '블로그',
     contact: '문의', // 'Contact'
     compressImages: '이미지 압축', // 'Compress Images'
     themeLight: '라이트 모드', // 'Light Mode'
@@ -66,8 +65,6 @@ export const KO = {
     privacyNote: '100% 기기 내 개인정보 보호', // '100% Client-Side Privacy'
     toolsHeading: '이미지 도구', // 'Image Tools'
     legalHeading: '신뢰 및 법률 정보', // 'Trust & Legal'
-    guidesHeading: '가이드', // 'Guides'
-    blogLabel: '블로그',
     moreHeading: '기타 유틸리티', // 'More Utilities'
     directoryHeading: '고급 압축·편집·개발자 도구', // 'Advanced Compression, Editing & Developer Tools'
     processedLocally: 'HTML5 Canvas로 기기에서 처리', // 'Processed locally via HTML5 Canvas'
@@ -90,20 +87,6 @@ export const KO = {
       { slug: '/contact', label: '고객 지원 문의' }, // 'Contact Support'
       { slug: '/disclaimer', label: '면책 조항' },
       { slug: '/cookie-policy', label: '쿠키 정책' },
-    ],
-    guidesLinks: [
-      {
-        slug: '/guides/compress-images-for-whatsapp',
-        label: 'WhatsApp용 이미지 화질 저하 없이 압축하는 방법', // 'How to compress images for WhatsApp without losing quality'
-      },
-      {
-        slug: '/guides/jpg-vs-png-vs-webp',
-        label: 'JPG vs PNG vs WebP: 어떤 형식을 선택해야 할까요?', // 'JPG vs PNG vs WebP: Which Format Should You Use?'
-      },
-      {
-        slug: '/guides/reduce-image-size-to-100kb',
-        label: '웹 및 이메일용 이미지 용량을 100KB까지 줄이는 방법', // 'How to Reduce Image Size to 100KB for Web & Email'
-      },
     ],
     moreLinks: [
       { slug: '/image-metadata-viewer', label: '메타데이터 및 EXIF 뷰어' }, // 'Metadata & EXIF Viewer'
@@ -366,68 +349,6 @@ export const KO = {
           '이미지를 업로드한 뒤 원본 형식을 유지할지, JPG, PNG, WebP로 변환할지 선택하세요. WebP는 비슷한 화질에서 JPEG보다 25~35% 작으므로 웹 페이지용 이미지를 최적화할 때 보통 가장 좋은 선택이며, 투명도가 필요할 때는 PNG가 가장 좋습니다.', // 'After uploading an image, choose whether to keep the original format or convert to JPG, PNG or WebP. WebP is usually the best choice to optimize images for web pages because it is 25-35% smaller than JPEG at similar quality, while PNG is best when you need transparency.'
       },
     ],
-  },
-  guidesSection: {
-    heading: '가이드', // 'Guides'
-    subheading:
-      '눈에 보이는 화질 저하 없이 더 작은 파일을 얻는 단계별 가이드입니다.', // 'Step-by-step guides to get smaller files without losing visible quality.'
-    cards: [
-      {
-        title: 'WhatsApp용 이미지 화질 저하 없이 압축하는 방법', // 'How to compress images for WhatsApp without losing quality'
-        desc: '전송 전에 사진을 줄여 선명하게 유지하고 빠르게 전송하세요.', // 'Shrink photos before sending so they stay sharp and send fast.'
-        cta: '가이드 읽기 →', // 'Read guide →'
-      },
-      {
-        title: 'JPG vs PNG vs WebP: 어떤 형식을 선택해야 할까요?', // 'JPG vs PNG vs WebP: Which Format Should You Use?'
-        desc: '파일 크기, 화질, 투명도를 비교해 올바른 형식을 선택하세요.', // 'File size, quality and transparency compared, so you can pick the right format.'
-        cta: '가이드 읽기 →', // 'Read guide →'
-      },
-      {
-        title: '웹 및 이메일용 이미지 용량을 100KB까지 줄이는 방법', // 'How to Reduce Image Size to 100KB for Web & Email'
-        desc: '단계별 안내: 눈에 보이는 화질 저하 없이 100KB에 도달하세요.', // 'Step-by-step: hit 100KB without losing visible quality.'
-        cta: '가이드 읽기 →', // 'Read guide →'
-      },
-    ],
-  },
-  blog: {
-    blog: '블로그',
-    homeHeading: '이미지 가이드, 튜토리얼 및 자료',
-    homeSubheading:
-      '이미지 압축, 크기 조정, 변환, 편집을 위한 실용적인 가이드 — 검색 엔진이 아닌 실제 작업을 위해 작성되었습니다.',
-    searchPlaceholder: '가이드 검색…',
-    searchNoResults: '“{query}”에 대한 가이드를 찾을 수 없습니다.',
-    featuredHeading: '추천 가이드',
-    latestHeading: '최신 가이드 ({count})',
-    categoriesHeading: '카테고리별로 찾아보기',
-    emptyHeading: '아직 가이드가 없습니다',
-    emptyText:
-      '이 섹션의 첫 가이드를 작성하고 있습니다. 곧 다시 확인해 주세요. 무료 도구를 먼저 사용해 보셔도 좋습니다.',
-    readArticle: '가이드 읽기 →',
-    minRead: '읽는 시간 {minutes}분',
-    publishedOn: '게시일 {date}',
-    updatedOn: '업데이트 {date}',
-    bylineAuthor: 'CompressMyPic 편집팀',
-    tableOfContents: '이 페이지의 내용',
-    faqHeading: '자주 묻는 질문',
-    relatedArticlesHeading: '관련 가이드',
-    relatedToolsHeading: '도구 사용해 보기',
-    tryToolCta: '{tool} 사용해 보기 — 무료, 가입 불필요',
-    prevArticle: '← 이전 가이드',
-    nextArticle: '다음 가이드 →',
-    backToBlog: '← 블로그로 돌아가기',
-    shareHeading: '이 가이드 공유하기',
-    copyLink: '링크 복사',
-    copied: '복사됨!',
-    shareOnX: 'X에 공유',
-    shareOnFacebook: 'Facebook에 공유',
-    shareOnWhatsApp: 'WhatsApp에서 공유',
-    notAvailableHeading: '이 가이드는 아직 사용 중인 언어로 제공되지 않습니다',
-    notAvailableText:
-      '이 가이드를 아직 번역하고 있습니다. 영어로 읽거나 사용 중인 언어로 제공되는 가이드를 살펴보세요.',
-    viewBlogHome: '블로그 살펴보기',
-    guidesHeading: '단계별 가이드',
-    categoryGuidesHeading: '가이드: {category}',
-    relatedArticlesForTool: '관련 가이드: {tool}',
   },
   shareSection: {
     heading: 'CompressMyPic을 친구들과 공유하세요', // 'Share CompressMyPic with friends'

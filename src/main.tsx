@@ -5,7 +5,6 @@ import {isSupportedLang, LANG_STORAGE_KEY, type SupportedLang} from './locales/c
 import { loadThirdPartyScripts } from './utils/thirdParty';
 import { loadLocaleData } from './locales/loadLocaleData';
 import { setCachedLocale } from './locales/localeCache';
-import { loadBlogBody, loadBlogBodyLocale } from './data/blogBody';
 import {EN_PATH_BY_ES} from './locales/es/slugs';
 import {EN_PATH_BY_PT} from './locales/pt/slugs';
 import {EN_PATH_BY_FR} from './locales/fr/slugs';
@@ -22,7 +21,6 @@ import {EN_PATH_BY_TR} from './locales/tr/slugs';
 import {EN_PATH_BY_VI} from './locales/vi/slugs';
 import {EN_PATH_BY_BN} from './locales/bn/slugs';
 import {EN_PATH_BY_UR} from './locales/ur/slugs';
-import { isBlogEnPath, resolveBlogRoute } from './data/blogArticles';
 
 // SEO audit issue 4 (non-EN CLS 1.2964): the app used to render its first
 // paint with English strings, then swap in the locale dictionary once the
@@ -62,12 +60,12 @@ function localeFromPath(pathname: string): SupportedLang | null {
   return isSupportedLang(firstSegment) && firstSegment !== 'en' ? firstSegment : null;
 }
 
-async function preloadLocale(lang: SupportedLang, opts?: { withBlog?: boolean }): Promise<void> {
+async function preloadLocale(lang: SupportedLang): Promise<void> {
   // One shared loader for boot and App (src/locales/loadLocaleData.ts):
   // same module specifiers, so Vite serves the same chunks from its module
   // cache when App mounts. The assembled object goes into the locale
   // cache, not just the module cache — App's first render reads it.
-  const data = await loadLocaleData(lang, opts);
+  const data = await loadLocaleData(lang);
   setCachedLocale(lang, data);
 }
 
@@ -121,14 +119,6 @@ function resolvePageModule(pathname: string): string | null {
   // No EN path: a home alias (e.g. /de/bilder-komprimieren) or an unknown
   // path (404 page) — nothing to preload, App handles both itself.
   if (!enPath) return null;
-  // Blog routes (Batch 2): one page component per route kind, shared by all
-  // languages — resolve by kind, not by slug. (Draft articles resolve to
-  // null here; App 404s them.)
-  if (isBlogEnPath(enPath)) {
-    const blogRoute = resolveBlogRoute(enPath);
-    if (!blogRoute) return null;
-    return BLOG_PAGE_MODULES[blogRoute.kind] ?? null;
-  }
   return TOOL_PAGE_MODULES[enPath] ?? LOCALIZED_PAGE_MODULES[`${lang}|${enPath}`] ?? null;
 }
 
@@ -170,33 +160,16 @@ async function start(): Promise<void> {
     }
   }
   const toPreload = [...new Set([urlLang, storedLang].filter((l): l is SupportedLang => l !== null))];
-  // Tier C: the locale blog chunk loads only when the current route is a
-  // blog route in that language. The stored-language redirect always lands
-  // on the home page, so its locale loads without the blog chunk.
   const cleanPath = pathname.toLowerCase().replace(/\/+$/, '') || '/';
   const enPath = urlLang === 'en' || urlLang === null ? cleanPath : EN_PATH_BY_LANG[urlLang]?.[cleanPath];
-  const blogRoute = enPath && isBlogEnPath(enPath) ? resolveBlogRoute(enPath) : null;
   // allSettled (not all): the preloads are independent — a failed page
   // chunk or article body must never cut the locale preload short. (A
   // single rejection here once aborted the locale load and broke hydration
   // on every non-EN route: the locale cache stayed empty, the first render
   // was English, React #418 discarded the SSR DOM. 2026-11-19.)
   await Promise.allSettled([
-    ...toPreload.map((lang) =>
-      preloadLocale(lang, { withBlog: lang === urlLang && blogRoute !== null }),
-    ),
+    ...toPreload.map((lang) => preloadLocale(lang)),
     preloadPage(pathname),
-    // Tier B: the article body must be in the cache before the first
-    // render, or hydration would render an empty body and the prerender
-    // snapshot would ship without content.
-    blogRoute?.kind === 'article' ? loadBlogBody(blogRoute.articleId) : Promise.resolve(),
-    // Perf split 2026-11-19: the same for the LOCALE body on non-EN
-    // article routes — without it hydration would render the English body
-    // over the localized prerender (React #418). On EN routes the locale
-    // loader is a no-op passthrough to the EN body.
-    blogRoute?.kind === 'article' && urlLang !== null && urlLang !== 'en'
-      ? loadBlogBodyLocale(urlLang, blogRoute.articleId)
-      : Promise.resolve(),
   ]);
   const rootEl = document.getElementById('root')!;
   // Tier J (hydration fix, 2026-11-19): React adopts the prerendered DOM
@@ -230,16 +203,6 @@ async function start(): Promise<void> {
 // 48 tools + 87 localized legal/guide/admin pages + 11 directories; home is
 // inline and needs no entry). Regenerate with /tmp/gen-pagemap.cjs if the
 // router changes; a stale entry only costs a missed preload, never a crash.
-// Blog pages (Batch 2) are NOT in these maps: the three blog components are
-// shared by all languages and resolve by route kind (BLOG_PAGE_MODULES, via
-// resolveBlogRoute in resolvePageModule above), so the generator must skip
-// App.tsx's `blogRoute?.kind` branches — it does (they match no tool/legal/
-// directory branch pattern).
-const BLOG_PAGE_MODULES: Record<string, string> = {
-  home: './pages/BlogHomePage.tsx',
-  category: './pages/BlogCategoryPage.tsx',
-  article: './pages/ArticlePage.tsx',
-};
 const TOOL_PAGE_MODULES: Record<string, string> = {
   '/add-background-to-image': './pages/AddBackgroundPage.tsx',
   '/add-text-to-image': './pages/AddTextPage.tsx',

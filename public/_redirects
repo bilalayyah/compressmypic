@@ -1,13 +1,5 @@
 # _redirects — CompressMyPic (Cloudflare Pages)
 #
-# ACTIVE RULE (0): WhatsApp compressor 301 (re-audit 2026-11-15, H3).
-# /compress-image-for-whatsapp/ 404s — no such tool exists (only the guide).
-# Redirect to the guide instead of building a new tool page (new tools go
-# through AI Studio — a separate decision, not this fix). Both forms, because
-# Pages 308-redirects the slash-less form to the slash form first.
-/compress-image-for-whatsapp/ /guides/compress-images-for-whatsapp/ 301
-/compress-image-for-whatsapp /guides/compress-images-for-whatsapp/ 301
-#
 # ACTIVE RULE (1a): /home/ is an unlisted duplicate of the homepage (P2-5,
 # audit 2026-11-18) — 301 it to / so only one homepage URL exists. This
 # MUST stay above rule (1b): rules match top-down, first match wins, so a
@@ -38,7 +30,6 @@
 #
 # ACTIVE RULE (2): 100KB redirects (audit 2026-11-16, M1).
 /reduce-image-to-100kb/ /compress-image-to-100kb/ 301
-/reduce-image-size-to-100kb/ /guides/reduce-image-size-to-100kb/ 301
 #
 # REMOVED 2026-11-15 — trailing-slash 301 rule (/* /:splat 301):
 # Live-verified in a real browser (Chromium, 2026-11-15 ~08:36 Dubai):

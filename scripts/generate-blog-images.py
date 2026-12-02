@@ -14,9 +14,8 @@ title = tool name, same red style). Deterministic: same input ->
 byte-identical output (PNG, no timestamps). $0 — uses only Pillow +
 system fonts (Noto Sans).
 
-Full batch driver (all 1,551 articles) is a separate step: it extracts titles
-from src/data/blogArticles.ts + src/locales/<lang>/blog.ts and calls this
-script in chunks. See scripts/generate-blog-images-driver.ts.
+Article mode is retired (the blog was deleted 2026-12-02); only --og
+(per-tool social cards) is still used, via scripts/generate-og-images-driver.ts.
 """
 
 import argparse

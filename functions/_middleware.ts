@@ -1,8 +1,12 @@
 // functions/_middleware.ts — Cloudflare Pages Functions middleware
-// (SEO audit issue #11: verification files).
+// (SEO audit issue #11: verification files; delete-all 2026-12-02: 410s).
 //
-// ONLY job: serve the two search-engine verification files' exact bytes
-// directly with HTTP 200.
+// Two jobs: (1) serve the two search-engine verification files' exact
+// bytes directly with HTTP 200; (2) serve HTTP 410 for the deleted
+// blog/guides sections (the whole /blog/ and /guides/ trees, every
+// language). _redirects cannot serve 410 (only 301/302/303/307/308 +
+// 200 rewrites — a 410 line is silently ignored), so this Function
+// returns it.
 //
 // Why: Cloudflare Pages ALWAYS 308-redirects *.html URLs to the clean
 // (extensionless) URL — no setting disables it (confirmed from Cloudflare
@@ -31,6 +35,21 @@ const VERIFICATION_FILES: Record<string, { body: string; contentType: string }> 
   },
 };
 
+const REMOVED_LANGS = [
+  'es', 'pt', 'fr', 'de', 'it', 'id', 'ru', 'ja', 'ko', 'zh', 'hi', 'ar', 'tr', 'vi', 'bn', 'ur',
+];
+// Localized guide directories (the 3 guides were translated per locale,
+// so their URL segment is localized too — e.g. /es/guias/, /de/anleitungen/,
+// /ar/adilla/). Verified 2026-12-02: none of these segments collides with
+// any live URL in scripts/sitemap-nonblog.xml.
+const REMOVED_GUIDE_DIRS = [
+  'adilla', 'anleitungen', 'gaideu', 'gaido', 'guias', 'guide', 'guides',
+  'huong-dan', 'panduan', 'rehberler', 'rehnumai', 'rukovodstva', 'zhinan',
+];
+const REMOVED_PATH = new RegExp(
+  `^/(?:blog|guides)(?:/|$)|^/(?:${REMOVED_LANGS.join('|')})/(?:blog|guides|${REMOVED_GUIDE_DIRS.join('|')})(?:/|$)`,
+);
+
 interface MiddlewareContext {
   request: Request;
   next: () => Promise<Response>;
@@ -48,6 +67,18 @@ export async function onRequest(context: MiddlewareContext): Promise<Response> {
       status: 200,
       headers: { 'Content-Type': verification.contentType },
     });
+  }
+
+  // 410 Gone for the deleted blog/guides sections (delete-all
+  // 2026-12-02): the whole /blog/ and /guides/ trees are gone in every
+  // language, so any path under those prefixes is a removed URL, not a
+  // 404. The prefix pattern covers exactly the removed set — no
+  // legitimate path lives under /blog/ or /guides/ any more.
+  if (REMOVED_PATH.test(url.pathname)) {
+    return new Response(
+      '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>410 Gone — CompressMyPic</title></head><body><h1>410 Gone</h1><p>This page has been removed.</p></body></html>',
+      { status: 410, headers: { 'Content-Type': 'text/html; charset=UTF-8' } },
+    );
   }
 
   return context.next();

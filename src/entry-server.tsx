@@ -32,18 +32,6 @@ import { Writable } from 'node:stream';
 import App, { parsePath, toLocalizedPath } from './App.tsx';
 import { loadLocaleData } from './locales/loadLocaleData';
 import { getCachedLocale, setCachedLocale } from './locales/localeCache';
-import { getBlogBody, getBlogBodyLocale, loadBlogBody, loadBlogBodyLocale } from './data/blogBody';
-import {
-  BLOG_ARTICLES,
-  getBlogArticleVersion,
-  getBlogArticleAlternates,
-  getBlogCategoryAlternates,
-  getBlogHomeAlternates,
-  isBlogArticlePublishedIn,
-  isBlogEnPath,
-  resolveBlogRoute,
-} from './data/blogArticles';
-import { EN_BLOG_STRINGS } from './components/blog/blogStrings';
 import {
   withTrailingSlash,
   getAlternates,
@@ -77,74 +65,21 @@ import { TOOL_BY_SLUG } from './data/tools';
 import type { ToolDefinition } from './data/tools';
 import { EN_STRINGS } from './components/ToolPageLayout';
 import type { ToolPageLayoutStrings } from './components/ToolPageLayout';
-import type { BlogArticleLocaleOverride } from './types/blog';
 
 async function preloadRoute(urlPath: string): Promise<void> {
   const parsed = parsePath(urlPath);
   const lang = parsed.lang;
-  const blogRoute = isBlogEnPath(parsed.path) ? resolveBlogRoute(parsed.path) : null;
   const preloads: Promise<unknown>[] = [];
   if (lang !== 'en') {
     preloads.push(
-      loadLocaleData(lang, { withBlog: blogRoute !== null }).then((data) => {
+      loadLocaleData(lang).then((data) => {
         setCachedLocale(lang, data);
       }),
     );
   }
-  if (blogRoute?.kind === 'article') {
-    preloads.push(loadBlogBody(blogRoute.articleId));
-    // Perf split 2026-11-19: the locale body too (non-EN) — without it
-    // the SSR snapshot would render the English body/FAQs over the
-    // localized prerender.
-    if (lang !== 'en') preloads.push(loadBlogBodyLocale(lang, blogRoute.articleId));
-  }
   await Promise.all(preloads);
 }
 
-// FAQPage JSON-LD node for one article route, computed from the real data
-// (registry + loaded body + locale strings) — the SSR-side counterpart of
-// the App.tsx head effect. The effect is client-only (useEffect), so the
-// SSR prerender cannot reuse it; this helper lets scripts/prerender-ssr.cjs
-// regenerate the FAQPage node that the old Chromium-captured heads are
-// missing for EN articles (0/145) instead of carrying the stale head
-// forward. Returns null for non-article routes, unpublished-in-language
-// articles (noindex — App emits no page JSON-LD for those), and articles
-// with no FAQs.
-export async function getArticleFaqPage(
-  urlPath: string,
-): Promise<Record<string, unknown> | null> {
-  await preloadRoute(urlPath);
-  const parsed = parsePath(urlPath);
-  const lang = parsed.lang;
-  const blogRoute = isBlogEnPath(parsed.path) ? resolveBlogRoute(parsed.path) : null;
-  if (blogRoute?.kind !== 'article') return null;
-  const article = BLOG_ARTICLES.find((a) => a.id === blogRoute.articleId);
-  if (!article) return null;
-  if (!isBlogArticlePublishedIn(article, lang)) return null;
-  const body = getBlogBody(article.id);
-  const localeData =
-    lang === 'en'
-      ? null
-      : getCachedLocale<{
-          ui?: { blog?: { faqHeading?: string } };
-          blog?: Record<string, BlogArticleLocaleOverride>;
-        }>(lang);
-  const overrides = localeData?.blog ?? {};
-  const version = getBlogArticleVersion(
-    article,
-    lang,
-    overrides,
-    body,
-    lang === 'en' ? undefined : getBlogBodyLocale(lang, article.id),
-  );
-  if (!version.faqs || version.faqs.length === 0) return null;
-  const heading =
-    localeData?.ui?.blog?.faqHeading ?? EN_BLOG_STRINGS.faqHeading;
-  // Same canonical the App head effect computes (its baseDomain is a local
-  // const inside that effect; the literal is the site's canonical domain).
-  const canonical = `https://compressmypic.online${withTrailingSlash(toLocalizedPath(parsed.path, lang))}`;
-  return buildFaqPageNode({ faqs: version.faqs, heading, url: canonical });
-}
 
 // Tool-page head data for one tool route, computed from the real data
 // (registry + locale strings) — the SSR-side counterpart of the
@@ -224,8 +159,8 @@ export async function getToolPageHead(urlPath: string): Promise<{
 }
 
 // Hreflang + og:locale for one route, computed from the real data — the
-// SSR-side counterpart of the App.tsx SEO effect (home/legal/directory/
-// guide/blog pages) and the ToolPageLayout effect (tool pages). Those
+// SSR-side counterpart of the App.tsx SEO effect (home/legal/directory
+// pages) and the ToolPageLayout effect (tool pages). Those
 // effects are client-only (useEffect), so the SSR prerender carries heads
 // from old Chromium-captured snapshots that predate the 6 newest locales
 // (hi, ar, tr, vi, bn, ur): the static HTML lists 12 alternates while the
@@ -280,34 +215,6 @@ export async function getRouteHreflang(
   const currentPath = parsed.path;
   const ogLocale = getOgLocale(lang);
   const ogLocaleAlternates = getOgLocaleAlternates(lang);
-
-  const blogRoute = isBlogEnPath(currentPath) ? resolveBlogRoute(currentPath) : null;
-  if (blogRoute) {
-    if (blogRoute.kind === 'article') {
-      const article = BLOG_ARTICLES.find((a) => a.id === blogRoute.articleId);
-      if (!article) return null;
-      if (!isBlogArticlePublishedIn(article, lang)) {
-        return { alternates: [], ogLocale, ogLocaleAlternates };
-      }
-      return {
-        alternates: getBlogArticleAlternates(article),
-        ogLocale,
-        ogLocaleAlternates,
-      };
-    }
-    if (blogRoute.kind === 'category') {
-      return {
-        alternates: getBlogCategoryAlternates(blogRoute.categoryId),
-        ogLocale,
-        ogLocaleAlternates,
-      };
-    }
-    return {
-      alternates: getBlogHomeAlternates(),
-      ogLocale,
-      ogLocaleAlternates,
-    };
-  }
 
   // '/' is the home entry in the registry, not a tool page (same guard as
   // the App effect).
