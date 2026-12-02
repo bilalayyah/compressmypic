@@ -7,7 +7,7 @@ interface PrivacyPageUrProps {
 
 export const PrivacyPageUr: React.FC<PrivacyPageUrProps> = ({ onNavigate }) => {
   useEffect(() => {
-    document.title = 'رازداری کی پالیسی | CompressMyPic – آپ کی تصویریں نجی رہتی ہیں';
+    document.title = 'رازداری کی پالیسی | CompressMyPic';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

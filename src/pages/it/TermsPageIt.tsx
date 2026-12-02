@@ -9,7 +9,7 @@ export const TermsPageIt: React.FC<TermsPageItProps> = ({ onNavigate }) => {
   useEffect(() => {
     document.title = 'Termini di servizio - CompressMyPic';
     const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) metaDescription.setAttribute('content', 'Termini di servizio di CompressMyPic: uso consentito dello strumento gratuito di compressione immagini, diritti sulle tue immagini e limitazioni di responsabilità.');
+    if (metaDescription) metaDescription.setAttribute('content', 'Termini di servizio di CompressMyPic: uso consentito dello strumento gratuito, diritti sulle tue immagini e limitazioni di responsabilità.');
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

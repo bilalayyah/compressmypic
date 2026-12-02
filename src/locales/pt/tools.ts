@@ -25,7 +25,7 @@ export const TOOLS_REGISTRY_PT: ToolDefinition[] = [
   name: 'Compressor de imagens',
   shortDescription: 'Comprima imagens JPG, PNG, WebP e HEIC sem perder qualidade.',
   category: 'compress',
-  seoTitle: 'Compressor de imagens grátis – Comprima imagens online, sem cadastro',
+  seoTitle: 'Compressor de imagens grátis | CompressMyPic',
   seoDescription: 'Comprima imagens online grátis e reduza o tamanho de JPG, PNG e WebP sem perder qualidade. Sem cadastro nem marca d’água — suas fotos nunca saem do navegador.',
   h1: 'Compressor de imagens grátis – Comprima imagens online',
   subtitle: 'Reduza o tamanho de arquivos JPG, PNG, WebP e HEIC direto no seu navegador.',

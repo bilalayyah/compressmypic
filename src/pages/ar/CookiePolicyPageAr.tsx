@@ -7,7 +7,7 @@ interface CookiePolicyPageArProps {
 
 export const CookiePolicyPageAr: React.FC<CookiePolicyPageArProps> = ({ onNavigate }) => {
   useEffect(() => {
-    document.title = 'سياسة ملفات تعريف الارتباط | CompressMyPic – كيف تُستخدم ملفات تعريف الارتباط';
+    document.title = 'سياسة ملفات تعريف الارتباط | CompressMyPic';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

@@ -9,7 +9,7 @@ export const AboutPageBn: React.FC<AboutPageBnProps> = ({ onNavigate }) => {
   useEffect(() => {
     document.title = 'CompressMyPic সম্পর্কে – বিনামূল্যে অনলাইন ইমেজ কম্প্রেসর';
     const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) metaDescription.setAttribute('content', 'CompressMyPic সম্পর্কে: JPG, PNG ও WebP-এর জন্য বিনামূল্যের অনলাইন ইমেজ কম্প্রেসর। রেজিস্ট্রেশন ছাড়া, ওয়াটারমার্ক ছাড়া এবং কোনো সার্ভারে কিছু আপলোড না করেই অনলাইনে বিনামূল্যে ইমেজ কম্প্রেস করুন।');
+    if (metaDescription) metaDescription.setAttribute('content', 'CompressMyPic সম্পর্কে: JPG, PNG ও WebP-এর জন্য বিনামূল্যের অনলাইন ইমেজ কম্প্রেসর। রেজিস্ট্রেশন বা ওয়াটারমার্ক ছাড়া অনলাইনে বিনামূল্যে ইমেজ কম্প্রেস করুন।');
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

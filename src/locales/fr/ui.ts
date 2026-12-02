@@ -413,8 +413,8 @@ export const FR = {
     altProcessed: 'Version traitée de {name}', // 'Processed version of {name}'
   },
   homeMeta: {
-    seoTitle: 'Compresseur d’images gratuit – Compressez vos images en ligne, sans inscription',
-    seoDescription: 'Compressez vos images en ligne gratuitement et réduisez la taille des JPG, PNG et WebP sans perdre en qualité. Sans inscription ni filigrane — vos photos ne quittent jamais votre navigateur.',
+    seoTitle: 'Compresseur d’images gratuit | CompressMyPic',
+    seoDescription: 'Compressez vos images en ligne gratuitement : JPG, PNG et WebP sans perdre en qualité. Sans inscription, vos photos ne quittent jamais votre navigateur.',
     h1: 'Compresseur d’images gratuit – Compressez vos images en ligne',
     subtitle: 'Réduisez la taille des fichiers JPG, PNG, WebP et HEIC directement dans votre navigateur.',
   },
@@ -501,9 +501,9 @@ export const HOME_FR = {
   name: 'Compresseur d’images',
   shortDescription: 'Compressez des images JPG, PNG, WebP et HEIC sans perdre en qualité.',
   category: 'compress',
-  seoTitle: 'Compresseur d’images gratuit – Compressez vos images en ligne, sans inscription',
+  seoTitle: 'Compresseur d’images gratuit | CompressMyPic',
   seoDescription:
-    'Compressez vos images en ligne gratuitement et réduisez la taille des JPG, PNG et WebP sans perdre en qualité. Sans inscription ni filigrane — vos photos ne quittent jamais votre navigateur.',
+    'Compressez vos images en ligne gratuitement : JPG, PNG et WebP sans perdre en qualité. Sans inscription, vos photos ne quittent jamais votre navigateur.',
   h1: 'Compresseur d’images gratuit – Compressez vos images en ligne',
   subtitle: 'Réduisez la taille des fichiers JPG, PNG, WebP et HEIC directement dans votre navigateur.',
   howToSteps: [],

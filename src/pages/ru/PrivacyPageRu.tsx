@@ -9,7 +9,7 @@ export const PrivacyPageRu: React.FC<PrivacyPageRuProps> = ({ onNavigate }) => {
   useEffect(() => {
     document.title = 'Политика конфиденциальности — CompressMyPic';
     const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) metaDescription.setAttribute('content', 'Политика конфиденциальности CompressMyPic: изображения обрабатываются локально в вашем браузере и никогда не загружаются. Никаких аккаунтов и хранения изображений — только самое важное о рекламе и связи с нами.');
+    if (metaDescription) metaDescription.setAttribute('content', 'Политика конфиденциальности CompressMyPic: изображения обрабатываются локально в браузере и никогда не загружаются. Никаких аккаунтов и хранения изображений.');
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

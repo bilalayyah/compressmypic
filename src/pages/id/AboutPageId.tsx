@@ -9,7 +9,7 @@ export const AboutPageId: React.FC<AboutPageIdProps> = ({ onNavigate }) => {
   useEffect(() => {
     document.title = 'Tentang CompressMyPic – Kompresor Gambar Online Gratis';
     const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) metaDescription.setAttribute('content', 'Tentang CompressMyPic – kompresor gambar online gratis untuk JPG, PNG, dan WebP. Kompres gambar online gratis, tanpa daftar, tanpa watermark, dan tanpa mengunggah ke server.');
+    if (metaDescription) metaDescription.setAttribute('content', 'Tentang CompressMyPic – kompresor gambar online gratis untuk JPG, PNG, dan WebP. Kompres gambar online gratis, tanpa daftar dan tanpa watermark.');
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

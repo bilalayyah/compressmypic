@@ -7,7 +7,7 @@ interface DisclaimerPagePtProps {
 
 export const DisclaimerPagePt: React.FC<DisclaimerPagePtProps> = ({ onNavigate }) => {
   useEffect(() => {
-    document.title = 'Aviso legal | CompressMyPic – Ferramentas de imagem gratuitas';
+    document.title = 'Aviso legal | CompressMyPic';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

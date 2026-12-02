@@ -7,7 +7,7 @@ interface DisclaimerPageRuProps {
 
 export const DisclaimerPageRu: React.FC<DisclaimerPageRuProps> = ({ onNavigate }) => {
   useEffect(() => {
-    document.title = 'Отказ от ответственности | CompressMyPic – Бесплатные инструменты для изображений';
+    document.title = 'Отказ от ответственности | CompressMyPic';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

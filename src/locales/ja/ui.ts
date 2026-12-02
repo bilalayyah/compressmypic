@@ -62,6 +62,7 @@ export const JA = {
     categories: 'カテゴリー',
     appearance: '外観',
     allTools: 'すべてのツール',
+    searchTools: 'ツールを検索',
     menuAriaLabel: 'ナビゲーションメニューの表示・非表示を切り替える', // 'Toggle navigation menu'
     themeAriaLabel: 'カラーテーマを変更（現在：{current}）', // 'Change color theme (Current: {current})'
     themeTitle: 'テーマ：{current}', // 'Theme: {current}'

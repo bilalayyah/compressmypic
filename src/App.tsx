@@ -1359,12 +1359,12 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
 
     const staticTitlesEs: Record<string, string> = {
       '/': esLocale?.ui.homeMeta.seoTitle ?? '',
-      '/about': 'Nosotros – CompressMyPic, compresor de imágenes gratis online',
-      '/contact': 'Contacto – CompressMyPic, compresor de imágenes gratis online',
+      '/about': 'Nosotros – CompressMyPic',
+      '/contact': 'Contacto – CompressMyPic',
       '/privacy': 'Política de privacidad – CompressMyPic',
       '/terms': 'Términos de servicio – CompressMyPic',
-      '/disclaimer': 'Aviso legal | CompressMyPic – Herramientas de imagen gratuitas',
-      '/cookie-policy': 'Política de cookies | CompressMyPic – Cómo se usan las cookies',
+      '/disclaimer': 'Aviso legal | CompressMyPic',
+      '/cookie-policy': 'Política de cookies | CompressMyPic',
       [ES_ALL_TOOLS_PATH]: 'Todas las herramientas de imagen gratis | CompressMyPic',
     };
 
@@ -1374,19 +1374,19 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
       '/contact': 'Fale conosco - CompressMyPic',
       '/privacy': 'Política de Privacidade - CompressMyPic',
       '/terms': 'Termos de Serviço - CompressMyPic',
-      '/disclaimer': 'Aviso legal | CompressMyPic – Ferramentas de imagem gratuitas',
-      '/cookie-policy': 'Política de cookies | CompressMyPic – Como os cookies são usados',
+      '/disclaimer': 'Aviso legal | CompressMyPic',
+      '/cookie-policy': 'Política de cookies | CompressMyPic',
       [PT_ALL_TOOLS_PATH]: 'Todas as ferramentas de imagem grátis | CompressMyPic',
     };
 
     const staticTitlesFr: Record<string, string> = {
       '/': frLocale?.ui.homeMeta.seoTitle ?? '',
-      '/about': 'À propos de CompressMyPic – Compresseur d’images online gratuit',
+      '/about': 'À propos de CompressMyPic',
       '/contact': 'Contactez-nous - CompressMyPic',
       '/privacy': 'Politique de confidentialité - CompressMyPic',
       '/terms': 'Conditions d’utilisation - CompressMyPic',
       '/disclaimer': 'Avertissement | CompressMyPic – Outils d’image gratuits',
-      '/cookie-policy': 'Politique relative aux cookies | CompressMyPic – Comment les cookies sont utilisés',
+      '/cookie-policy': 'Politique relative aux cookies | CompressMyPic',
       [FR_ALL_TOOLS_PATH]: 'Tous les outils image gratuits en ligne | CompressMyPic',
     };
 
@@ -1397,18 +1397,18 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
       '/privacy': 'Datenschutzerklärung – CompressMyPic',
       '/terms': 'Nutzungsbedingungen – CompressMyPic',
       '/disclaimer': 'Haftungsausschluss | CompressMyPic – Kostenlose Bild-Tools',
-      '/cookie-policy': 'Cookie-Richtlinie | CompressMyPic – Wie Cookies verwendet werden',
+      '/cookie-policy': 'Cookie-Richtlinie | CompressMyPic',
       [DE_ALL_TOOLS_PATH]: 'Alle kostenlosen Bildtools online | CompressMyPic',
     };
 
     const staticTitlesIt: Record<string, string> = {
       '/': itLocale?.ui.homeMeta.seoTitle ?? '',
-      '/about': 'Chi siamo – CompressMyPic, compressore di immagini online gratuito',
+      '/about': 'Chi siamo – CompressMyPic',
       '/contact': 'Contattaci - CompressMyPic',
       '/privacy': 'Informativa sulla privacy - CompressMyPic',
       '/terms': 'Termini di servizio - CompressMyPic',
-      '/disclaimer': 'Disclaimer | CompressMyPic – Strumenti per immagini gratuiti',
-      '/cookie-policy': 'Politica dei cookie | CompressMyPic – Come vengono usati i cookie',
+      '/disclaimer': 'Esonero di responsabilità | CompressMyPic',
+      '/cookie-policy': 'Politica dei cookie | CompressMyPic',
       [IT_ALL_TOOLS_PATH]: 'Tutti gli strumenti immagine gratuiti | CompressMyPic',
     };
     const staticTitlesId: Record<string, string> = {
@@ -1427,8 +1427,8 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
       '/contact': 'Связаться с нами — CompressMyPic',
       '/privacy': 'Политика конфиденциальности — CompressMyPic',
       '/terms': 'Условия использования — CompressMyPic',
-      '/disclaimer': 'Отказ от ответственности | CompressMyPic – Бесплатные инструменты для изображений',
-      '/cookie-policy': 'Политика использования файлов cookie | CompressMyPic – Как используются cookie',
+      '/disclaimer': 'Отказ от ответственности | CompressMyPic',
+      '/cookie-policy': 'Политика cookie | CompressMyPic',
       [RU_ALL_TOOLS_PATH]: 'Все бесплатные инструменты для изображений | CompressMyPic',
     };
     const staticTitlesJa: Record<string, string> = {
@@ -1468,25 +1468,25 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
       '/privacy': 'سياسة الخصوصية - CompressMyPic',
       '/terms': 'شروط الاستخدام - CompressMyPic',
       '/disclaimer': 'إخلاء المسؤولية | CompressMyPic – أدوات صور مجانية',
-      '/cookie-policy': 'سياسة ملفات تعريف الارتباط | CompressMyPic – كيفية استخدام ملفات تعريف الارتباط',
+      '/cookie-policy': 'سياسة ملفات تعريف الارتباط | CompressMyPic',
       [AR_ALL_TOOLS_PATH]: 'جميع أدوات الصور المجانية | CompressMyPic',
     };
 
     const staticTitlesVi: Record<string, string> = {
       '/': viLocale?.ui.homeMeta.seoTitle ?? '',
-      '/about': 'Giới thiệu – CompressMyPic, công cụ nén ảnh trực tuyến miễn phí',
+      '/about': 'Giới thiệu – CompressMyPic',
       '/contact': 'Liên hệ – CompressMyPic',
       '/privacy': 'Chính sách bảo mật – CompressMyPic',
       '/terms': 'Điều khoản dịch vụ – CompressMyPic',
-      '/disclaimer': 'Tuyên bố miễn trừ trách nhiệm | CompressMyPic – Công cụ ảnh miễn phí',
-      '/cookie-policy': 'Chính sách cookie | CompressMyPic – Cách chúng tôi sử dụng cookie',
+      '/disclaimer': 'Tuyên bố miễn trừ trách nhiệm | CompressMyPic',
+      '/cookie-policy': 'Chính sách cookie | CompressMyPic',
       [VI_ALL_TOOLS_PATH]: 'Tất cả công cụ ảnh miễn phí | CompressMyPic',
     };
     const staticTitlesUr: Record<string, string> = {
       '/': urLocale?.ui.homeMeta.seoTitle ?? '',
       '/about': 'CompressMyPic کے بارے میں – مفت آن لائن تصویر کمپریسر',
       '/contact': 'CompressMyPic سے رابطہ کریں – مدد، فیڈ بیک اور بگ رپورٹس',
-      '/privacy': 'رازداری کی پالیسی | CompressMyPic – آپ کی تصویریں نجی رہتی ہیں',
+      '/privacy': 'رازداری کی پالیسی | CompressMyPic',
       '/terms': 'شرائطِ خدمت | CompressMyPic – مفت امیج ٹولز کے قواعد',
       '/disclaimer': 'دستبرداری | CompressMyPic – مفت امیج ٹولز',
       '/cookie-policy': 'کوکی پالیسی | CompressMyPic – کوکیز کیسے استعمال ہوتی ہیں',
@@ -1494,35 +1494,35 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
     };
 
     const staticDescriptionsEs: Record<string, string> = {
-      '/disclaimer': 'Aviso legal de CompressMyPic: nuestras herramientas gratuitas se ofrecen tal cual, sin garantía. Lea los límites de responsabilidad y la exactitud de las guías.',
+      '/disclaimer': 'Aviso legal de CompressMyPic: herramientas gratuitas tal cual, sin garantía. Lea los límites de responsabilidad y la exactitud de herramientas y contenido.',
       '/cookie-policy': 'Política de cookies de CompressMyPic: nosotros no instalamos cookies. Descubra qué cookies usa Google Analytics y cómo controlarlas.',
       '/': esLocale?.ui.homeMeta.seoDescription ?? '',
       '/about': 'Acerca de CompressMyPic: un compresor de imágenes online gratis para JPG, PNG y WebP, sin registro, sin marca de agua y sin subir nada a ningún servidor.',
       '/contact': '¿Tiene preguntas, comentarios o necesita ayuda? Escríbale a nuestro equipo con el formulario de abajo o contáctenos directamente por correo electrónico.',
       '/privacy': 'CompressMyPic procesa sus imágenes localmente en su navegador: nunca se suben a nuestros servidores y no recopilamos, almacenamos ni compartimos sus imágenes.',
-      '/terms': 'Términos del servicio de CompressMyPic, el compresor de imágenes online gratis. Lea las reglas de uso de nuestras herramientas gratuitas: uso justo, su contenido y responsabilidad.',
+      '/terms': 'Términos del servicio de CompressMyPic: reglas de uso de nuestras herramientas gratuitas — uso justo, su contenido y responsabilidad.',
       [ES_ALL_TOOLS_PATH]: 'Las 47 herramientas gratis de CompressMyPic para comprimir, convertir, recortar y editar imágenes online, directamente en tu navegador y sin registrarte.',
     };
 
     const staticDescriptionsPt: Record<string, string> = {
-      '/disclaimer': 'Aviso legal do CompressMyPic: nossas ferramentas gratuitas são fornecidas como estão, sem garantia. Leia os limites de responsabilidade e a exatidão dos guias.',
+      '/disclaimer': 'Aviso legal do CompressMyPic: ferramentas gratuitas como estão, sem garantia. Leia os limites de responsabilidade e a exatidão das ferramentas e do conteúdo.',
       '/cookie-policy': 'Política de cookies do CompressMyPic: nós não definimos cookies. Saiba quais cookies o Google Analytics usa e como controlá-los.',
       '/': ptLocale?.ui.homeMeta.seoDescription ?? '',
       '/about': 'Sobre o CompressMyPic: um compressor de imagens online grátis para JPG, PNG e WebP, sem cadastro, sem marca d’água e sem enviar nada para nenhum servidor.',
       '/contact': 'Tem perguntas, comentários ou precisa de ajuda? Escreva para nossa equipe com o formulário abaixo ou fale conosco diretamente por e-mail.',
-      '/privacy': 'O CompressMyPic processa suas imagens localmente no seu navegador: elas nunca são enviadas para os nossos servidores e não coletamos, armazenamos nem compartilhamos suas imagens.',
-      '/terms': 'Termos de Serviço do CompressMyPic, o compressor de imagens online grátis. Leia as regras de uso das nossas ferramentas gratuitas: uso justo, seu conteúdo e responsabilidade.',
+      '/privacy': 'O CompressMyPic processa suas imagens localmente no seu navegador: elas nunca são enviadas e não coletamos nem compartilhamos suas imagens.',
+      '/terms': 'Termos de Serviço do CompressMyPic: regras de uso das nossas ferramentas gratuitas — uso justo, seu conteúdo e responsabilidade.',
       [PT_ALL_TOOLS_PATH]: 'As 47 ferramentas grátis do CompressMyPic para comprimir, converter, cortar e editar imagens JPG, PNG e WebP online, direto no seu navegador e sem cadastro.',
     };
 
     const staticDescriptionsFr: Record<string, string> = {
-      '/disclaimer': 'Avertissement de CompressMyPic : nos outils gratuits sont fournis tels quels, sans garantie. Lisez les limites de responsabilité et l’exactitude des guides.',
+      '/disclaimer': 'Avertissement de CompressMyPic : outils fournis tels quels, sans garantie. Lisez les limites de responsabilité et l’exactitude des outils et du contenu.',
       '/cookie-policy': 'Politique relative aux cookies de CompressMyPic : nous ne définissons aucun cookie. Découvrez ceux de Google Analytics et comment les contrôler.',
       '/': frLocale?.ui.homeMeta.seoDescription ?? '',
       '/about': 'À propos de CompressMyPic : un compresseur d’images online gratuit pour JPG, PNG et WebP, sans inscription, sans filigrane et sans rien envoyer vers un serveur.',
       '/contact': 'Vous avez des questions, des commentaires ou besoin d’aide ? Écrivez à notre équipe avec le formulaire ci-dessous ou contactez-nous directement par e-mail.',
-      '/privacy': 'CompressMyPic traite vos images localement dans votre navigateur : elles ne sont jamais envoyées vers nos serveurs et nous ne collectons, ne stockons ni ne partageons vos images.',
-      '/terms': 'Conditions d’utilisation de CompressMyPic, le compresseur d’images en ligne gratuit. Lisez les règles d’usage de nos outils gratuits : usage raisonnable, votre contenu et responsabilité.',
+      '/privacy': 'CompressMyPic traite vos images localement dans votre navigateur : elles ne sont jamais envoyées vers nos serveurs et nous ne collectons pas vos images.',
+      '/terms': 'Conditions d’utilisation de CompressMyPic : règles d’usage de nos outils gratuits — usage raisonnable, votre contenu et responsabilité.',
       [FR_ALL_TOOLS_PATH]: 'Les 47 outils gratuits de CompressMyPic pour compresser, convertir, recadrer et éditer des images en ligne, directement dans votre navigateur, sans inscription.',
     };
 
@@ -1532,28 +1532,28 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
       '/': deLocale?.ui.homeMeta.seoDescription ?? '',
       '/about': 'Über CompressMyPic: ein kostenloser Online-Bildkomprimierer für JPG, PNG und WebP, ohne Anmeldung, ohne Wasserzeichen und ohne Upload auf einen Server.',
       '/contact': 'Haben Sie Fragen, Feedback oder brauchen Sie Hilfe? Wenden Sie sich über das Formular unten an unser Team oder kontaktieren Sie uns direkt per E-Mail.',
-      '/privacy': 'CompressMyPic verarbeitet Ihre Bilder lokal in Ihrem Browser: Sie werden niemals auf unsere Server hochgeladen, und wir erfassen, speichern oder teilen Ihre Bilder nicht.',
-      '/terms': 'Nutzungsbedingungen von CompressMyPic, dem kostenlosen Online-Bildkomprimierer. Lesen Sie die Regeln für unsere kostenlosen Tools: faire Nutzung, Ihre Inhalte und Haftung.',
+      '/privacy': 'CompressMyPic verarbeitet Ihre Bilder lokal in Ihrem Browser: Sie werden niemals hochgeladen, und wir erfassen oder teilen Ihre Bilder nicht.',
+      '/terms': 'Nutzungsbedingungen von CompressMyPic: Regeln für unsere kostenlosen Tools — faire Nutzung, Ihre Inhalte und Haftung.',
       [DE_ALL_TOOLS_PATH]: 'Alle 47 kostenlosen Bildtools von CompressMyPic: Bilder online komprimieren, konvertieren, zuschneiden und bearbeiten – direkt im Browser, ohne Anmeldung.',
     };
 
     const staticDescriptionsIt: Record<string, string> = {
-      '/disclaimer': 'Disclaimer di CompressMyPic: i nostri strumenti gratuiti sono forniti così come sono, senza garanzia. Leggi i limiti di responsabilità e l’accuratezza delle guide.',
+      '/disclaimer': 'Disclaimer di CompressMyPic: strumenti gratuiti così come sono, senza garanzia. Leggi i limiti di responsabilità e l’accuratezza di strumenti e contenuti.',
       '/cookie-policy': 'Politica dei cookie di CompressMyPic: noi non impostiamo cookie. Scopri quali cookie usa Google Analytics e come controllarli.',
       '/': itLocale?.ui.homeMeta.seoDescription ?? '',
-      '/about': 'Chi è CompressMyPic: un compressore di immagini online gratuito per JPG, PNG e WebP, senza registrazione, senza filigrana e senza caricare nulla su nessun server.',
+      '/about': 'Chi è CompressMyPic: un compressore di immagini online gratuito per JPG, PNG e WebP, senza registrazione e senza filigrana.',
       '/contact': 'Hai domande, commenti o hai bisogno di aiuto? Scrivi al nostro team con il modulo qui sotto, oppure contattaci direttamente via email.',
-      '/privacy': 'CompressMyPic elabora le tue immagini localmente nel tuo browser: non vengono mai caricate sui nostri server e non raccogliamo, archiviamo né condividiamo le tue immagini.',
-      '/terms': 'Termini di servizio di CompressMyPic, il compressore di immagini online gratuito. Leggi le regole per usare i nostri strumenti gratuiti: uso corretto, i tuoi contenuti e responsabilità.',
+      '/privacy': 'CompressMyPic elabora le tue immagini localmente nel tuo browser: non vengono mai caricate sui nostri server e non raccogliamo né condividiamo le tue immagini.',
+      '/terms': 'Termini di servizio di CompressMyPic: regole per usare i nostri strumenti gratuiti — uso corretto, i tuoi contenuti e responsabilità.',
       [IT_ALL_TOOLS_PATH]: 'I 47 strumenti gratuiti di CompressMyPic per comprimere, convertire, ritagliare e modificare immagini online, direttamente nel browser e senza registrazione.',
     };
     const staticDescriptionsId: Record<string, string> = {
-      '/disclaimer': 'Penafian CompressMyPic: alat gratis kami disediakan apa adanya, tanpa jaminan. Baca batasan tanggung jawab dan keakuratan panduan kami.',
+      '/disclaimer': 'Penafian CompressMyPic: alat gratis kami disediakan apa adanya, tanpa jaminan. Baca batasan tanggung jawab dan keakuratan alat dan konten kami.',
       '/cookie-policy': 'Kebijakan Cookie CompressMyPic: kami tidak memasang cookie sendiri. Pelajari cookie yang digunakan Google Analytics serta cara mengendalikannya.',
       '/': idLocale?.ui.homeMeta.seoDescription ?? '',
-      '/about': 'CompressMyPic adalah kompresor gambar gratis dan privat. Kompres gambar JPG, PNG, dan WebP langsung di browser Anda — cepat, aman, dan tanpa mengunggah file Anda ke mana pun.',
+      '/about': 'CompressMyPic adalah kompresor gambar gratis dan privat. Kompres gambar JPG, PNG, dan WebP di browser Anda — cepat, aman, tanpa mengunggah file ke mana pun.',
       '/contact': 'Punya pertanyaan, masukan, atau butuh bantuan? Hubungi tim kami melalui formulir di bawah ini, atau hubungi kami langsung lewat email.',
-      '/privacy': 'CompressMyPic adalah kompresor gambar online gratis. Gambar diproses secara lokal di browser Anda menggunakan HTML5 Canvas — gambar tidak pernah diunggah ke server kami, dan kami tidak mengumpulkan, menyimpan, atau membagikan gambar Anda.',
+      '/privacy': 'CompressMyPic adalah kompresor gambar online gratis. Gambar diproses lokal di browser Anda — tidak pernah diunggah, dan kami tidak membagikan gambar Anda.',
       '/terms': 'Syarat Layanan CompressMyPic, kompresor gambar online gratis. Baca aturan penggunaan alat gratis kami: penggunaan wajar, konten Anda, dan tanggung jawab.',
       [ID_ALL_TOOLS_PATH]: '47 alat gambar gratis CompressMyPic untuk mengompres, mengonversi, memotong, dan mengedit gambar online — langsung di browser Anda, tanpa perlu mendaftar.',
     };
@@ -1561,14 +1561,14 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
       '/disclaimer': 'Отказ от ответственности CompressMyPic: наши бесплатные инструменты предоставляются как есть, без гарантий. Прочтите об ограничениях ответственности.',
       '/cookie-policy': 'Политика использования файлов cookie CompressMyPic: мы сами не устанавливаем cookie. Узнайте, какие cookie использует Google Analytics и как ими управлять.',
       '/': ruLocale?.ui.homeMeta.seoDescription ?? '',
-      '/about': 'CompressMyPic — это бесплатный и приватный компрессор изображений. Сжимайте изображения JPG, PNG и WebP прямо в браузере — быстро, безопасно и без загрузки файлов куда-либо.',
+      '/about': 'CompressMyPic — бесплатный и приватный компрессор изображений. Сжимайте JPG, PNG и WebP прямо в браузере — быстро и безопасно.',
       '/contact': 'Есть вопросы, отзывы или нужна помощь? Обратитесь к нашей команде через форму ниже или свяжитесь с нами напрямую по электронной почте.',
-      '/privacy': 'CompressMyPic — это бесплатный online-компрессор изображений. Изображения обрабатываются локально в вашем браузере с помощью HTML5 Canvas — они никогда не загружаются на наши серверы, и мы не собираем, не храним и не передаём ваши изображения.',
-      '/terms': 'Условия использования CompressMyPic — бесплатного онлайн-компрессора изображений. Прочитайте правила использования наших бесплатных инструментов: добросовестное использование, ваш контент и ответственность.',
+      '/privacy': 'CompressMyPic — бесплатный online-компрессор изображений. Изображения обрабатываются локально и никогда не загружаются на серверы — мы их не собираем.',
+      '/terms': 'Условия использования CompressMyPic: правила наших бесплатных инструментов — добросовестное использование, ваш контент и ответственность.',
       [RU_ALL_TOOLS_PATH]: 'Все 47 бесплатных инструментов CompressMyPic для сжатия, конвертации, обрезки и редактирования изображений онлайн — прямо в браузере, без регистрации.',
     };
     const staticDescriptionsJa: Record<string, string> = {
-      '/disclaimer': 'CompressMyPicの免責事項：無料ツールは現状のまま提供され、保証はありません。責任の範囲とガイドの正確性についてお読みください。',
+      '/disclaimer': 'CompressMyPicの免責事項：無料ツールは現状のまま提供され、保証はありません。責任の範囲とツールとコンテンツの正確性についてお読みください。',
       '/cookie-policy': 'CompressMyPicのCookieポリシー：当サイト自体はCookieを設定しません。Googleアドセンスとアナリティクスが使用するCookieとその管理方法をご覧ください。',
       '/': jaLocale?.ui.homeMeta.seoDescription ?? '',
       '/about': 'CompressMyPicは、無料でプライバシーを守る画像圧縮ツールです。JPG、PNG、WebPの画像をブラウザー上で直接圧縮できます。速く、安全で、ファイルをどこにもアップロードしません。',
@@ -1578,7 +1578,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
       [JA_ALL_TOOLS_PATH]: 'CompressMyPicの無料画像ツール47種類：画像の圧縮、変換、切り抜き、編集、リサイズがブラウザー上で直接でき、登録不要。JPG、PNG、WebP、HEICに対応し、写真はアップロードされません。',
     };
     const staticDescriptionsKo: Record<string, string> = {
-      '/disclaimer': 'CompressMyPic 면책 조항: 무료 도구는 있는 그대로 제공되며 보증이 없습니다. 책임 범위와 가이드 정확성에 대해 읽어보세요.',
+      '/disclaimer': 'CompressMyPic 면책 조항: 무료 도구는 있는 그대로 제공되며 보증이 없습니다. 책임 범위와 도구와 콘텐츠 정확성에 대해 읽어보세요.',
       '/cookie-policy': 'CompressMyPic 쿠키 정책: 저희는 직접 쿠키를 설정하지 않습니다. Google 애드센스와 애널리틱스가 사용하는 쿠키와 관리 방법을 알아보세요.',
       '/': koLocale?.ui.homeMeta.seoDescription ?? '',
       '/about': 'CompressMyPic은 무료이며 개인정보를 보호하는 이미지 압축기입니다. JPG, PNG, WebP 이미지를 브라우저에서 바로 압축하세요. 빠르고 안전하며, 파일을 어디에도 업로드하지 않습니다.',
@@ -1588,11 +1588,11 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
       [KO_ALL_TOOLS_PATH]: 'CompressMyPic의 무료 이미지 도구 47가지로 이미지를 압축, 변환, 자르고, 크기를 조정하세요. 브라우저에서 바로 사용 가능하며 가입이 필요 없고, JPG, PNG, WebP, HEIC를 지원합니다.',
     };
     const staticDescriptionsZh: Record<string, string> = {
-      '/disclaimer': 'CompressMyPic 免责声明：我们的免费图片工具按原样提供，不作任何保证。请阅读责任范围与指南准确性说明。',
+      '/disclaimer': 'CompressMyPic 免责声明：我们的免费图片工具按原样提供，不作任何保证。请阅读责任范围与工具和内容准确性说明。',
       '/cookie-policy': 'CompressMyPic Cookie 政策：我们自己不设置 Cookie。了解 Google Analytics 使用的 Cookie 以及如何管理它们。',
       '/': zhLocale?.ui.homeMeta.seoDescription ?? '',
       '/about': 'CompressMyPic 是一款免费、私密的图片压缩器。直接在浏览器中压缩 JPG、PNG 与 WebP 图片——快速、安全，无需把文件上传到任何地方。',
-      '/contact': '有问题、反馈或需要帮助？请使用下面的表格联系我们的团队，或直接通过邮箱联系我们。',
+      '/contact': '有问题、反馈或需要帮助？请使用下面的表格联系 CompressMyPic 团队，或直接通过邮箱联系我们。请在来信中写明您使用的工具名称和遇到的问题，我们通常会在 24–48 个工作小时内回复您。CompressMyPic 的图片工具全部免费，您的图片仅在浏览器本地处理。',
       '/privacy': 'CompressMyPic 是一款免费在线图片压缩器。图片使用 HTML5 Canvas 在您的浏览器本地处理——图片绝不会上传到我们的服务器，我们也不会收集、存储或分享您的图片。',
       '/terms': 'CompressMyPic（免费在线图片压缩器）使用条款。请阅读免费工具的使用规则：合理使用、您的内容与责任等。',
       [ZH_ALL_TOOLS_PATH]: 'CompressMyPic 免费图片工具共 47 款：在线压缩、转换、裁剪、调整大小与编辑图片，直接在浏览器中使用，无需注册，支持 JPG、PNG、WebP 与 HEIC，图片不会上传。',
@@ -1601,9 +1601,9 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
       '/': arLocale?.ui.homeMeta.seoDescription ?? '',
       '/about': 'CompressMyPic هو ضاغط صور مجاني وخاص. اضغط صور JPG وPNG وWebP مباشرة في متصفحك — بسرعة وأمان ودون رفع الملفات إلى أي مكان.',
       '/contact': 'هل لديك أسئلة أو ملاحظات أو تحتاج إلى مساعدة؟ تواصل مع فريقنا عبر النموذج أدناه أو راسلنا مباشرة عبر البريد الإلكتروني.',
-      '/privacy': 'CompressMyPic هو ضاغط صور مجاني على الإنترنت. تتم معالجة الصور محليًا في متصفحك باستخدام HTML5 Canvas — ولا يتم رفعها إلى خوادمنا أبدًا، ولا نجمع صورك أو نخزنها أو نشاركها.',
+      '/privacy': 'CompressMyPic هو ضاغط صور مجاني على الإنترنت. تتم معالجة الصور محليًا في متصفحك باستخدام HTML5 Canvas — ولا يتم رفعها إلى خوادمنا أبدًا، ولا نجمع صورك.',
       '/terms': 'شروط استخدام CompressMyPic — ضاغط الصور المجاني على الإنترنت. اقرأ قواعد استخدام أدواتنا المجانية: الاستخدام العادل والمحتوى الخاص بك والمسؤولية.',
-      '/disclaimer': 'إخلاء مسؤولية CompressMyPic: أدواتنا المجانية مقدمة كما هي دون أي ضمانات. اقرأ المزيد عن حدود المسؤولية ودقة الأدلة.',
+      '/disclaimer': 'إخلاء مسؤولية CompressMyPic: أدواتنا المجانية مقدمة كما هي دون أي ضمانات. اقرأ المزيد عن حدود المسؤولية ودقة الأدوات والمحتوى.',
       '/cookie-policy': 'سياسة ملفات تعريف الارتباط في CompressMyPic: نحن لا نضع ملفات تعريف ارتباط بأنفسنا. تعرف على ملفات تعريف الارتباط التي يستخدمها Google Analytics وكيفية إدارتها.',
       [AR_ALL_TOOLS_PATH]: 'جميع أدوات CompressMyPic المجانية الـ 47 لضغط الصور وتحويلها وقصها وتحريرها عبر الإنترنت — مباشرة في متصفحك دون تسجيل.',
     };
@@ -1620,19 +1620,19 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
     };
 
     const staticDescriptionsHi: Record<string, string> = {
-      '/disclaimer': 'CompressMyPic अस्वीकरण: हमारे मुफ़्त इमेज टूल्स जैसे हैं वैसे दिए जाते हैं, बिना किसी वारंटी के। दायित्व की सीमाएँ और गाइड्स की सटीकता के बारे में पढ़ें।',
+      '/disclaimer': 'CompressMyPic अस्वीकरण: हमारे मुफ़्त इमेज टूल्स जैसे हैं वैसे दिए जाते हैं, बिना वारंटी के। दायित्व की सीमाएँ और टूल्स व कंटेंट की सटीकता के बारे में पढ़ें।',
       '/cookie-policy': 'CompressMyPic कुकी नीति: हम खुद कोई कुकी सेट नहीं करते। जानें Google Analytics कौन सी कुकीज़ इस्तेमाल करता है और उन्हें कैसे कंट्रोल करें।',
       '/': hiLocale?.ui.homeMeta.seoDescription ?? '',
       '/about': 'CompressMyPic एक मुफ़्त, प्राइवेट इमेज कंप्रेसर है। JPG, PNG और WebP इमेज सीधे अपने ब्राउज़र में कंप्रेस करें — तेज़, सुरक्षित, बिना फ़ाइल कहीं अपलोड किए।',
       '/contact': 'कोई सवाल, फ़ीडबैक या मदद चाहिए? नीचे दिए फ़ॉर्म से हमारी टीम से संपर्क करें, या सीधे ईमेल करें।',
-      '/privacy': 'CompressMyPic एक मुफ़्त ऑनलाइन इमेज कंप्रेसर है। इमेज HTML5 Canvas से आपके ब्राउज़र में लोकल प्रोसेस होती हैं — वे कभी हमारे सर्वर पर अपलोड नहीं होतीं, और हम आपकी इमेज इकट्ठा, स्टोर या शेयर नहीं करते।',
+      '/privacy': 'CompressMyPic एक मुफ़्त ऑनलाइन इमेज कंप्रेसर है। इमेज ब्राउज़र में प्रोसेस होती हैं — वे कभी हमारे सर्वर पर अपलोड नहीं होतीं, और हम आपकी इमेज शेयर नहीं करते।',
       '/terms': 'CompressMyPic (मुफ़्त ऑनलाइन इमेज कंप्रेसर) की सेवा शर्तें। मुफ़्त टूल्स के इस्तेमाल के नियम पढ़ें: उचित उपयोग, आपकी सामग्री और ज़िम्मेदारी।',
-      [HI_ALL_TOOLS_PATH]: 'CompressMyPic के 47 मुफ़्त इमेज टूल्स: अपने ब्राउज़र में ही इमेज कंप्रेस, कन्वर्ट, रीसाइज़, क्रॉप और एडिट करें। बिना साइनअप, JPG, PNG, WebP और HEIC सपोर्ट के साथ।',
+      [HI_ALL_TOOLS_PATH]: 'CompressMyPic के 47 मुफ़्त इमेज टूल्स: ब्राउज़र में इमेज कंप्रेस, कन्वर्ट, रीसाइज़, क्रॉप और एडिट करें। बिना साइनअप, JPG, PNG, WebP और HEIC सपोर्ट।',
     };
 
     const staticTitlesTr: Record<string, string> = {
       '/': trLocale?.ui.homeMeta.seoTitle ?? '',
-      '/about': 'Hakkımızda – CompressMyPic, ücretsiz çevrimiçi görsel sıkıştırıcı',
+      '/about': 'Hakkımızda – CompressMyPic',
       '/contact': 'İletişim – CompressMyPic',
       '/privacy': 'Gizlilik Politikası – CompressMyPic',
       '/terms': 'Hizmet Şartları – CompressMyPic',
@@ -1642,30 +1642,30 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
     };
 
     const staticDescriptionsTr: Record<string, string> = {
-      '/disclaimer': 'CompressMyPic sorumluluk reddi: Ücretsiz görsel araçlarımız olduğu gibi sunulur, herhangi bir garanti verilmez. Sorumluluk sınırları ve kılavuzların doğruluğu hakkında bilgi edinin.',
+      '/disclaimer': 'CompressMyPic sorumluluk reddi: ücretsiz araçlarımız olduğu gibi sunulur, garanti verilmez. Sorumluluk sınırları ve araç-içerik doğruluğu hakkında bilgi edinin.',
       '/cookie-policy': 'CompressMyPic çerez politikası: Kendimiz çerez ayarlamıyoruz. Google Analytics’in hangi çerezleri kullandığını ve bunları nasıl kontrol edeceğinizi öğrenin.',
       '/': trLocale?.ui.homeMeta.seoDescription ?? '',
-      '/about': 'CompressMyPic ücretsiz ve gizlilik odaklı bir görsel sıkıştırıcıdır. JPG, PNG ve WebP görsellerinizi doğrudan tarayıcınızda sıkıştırın — hızlı, güvenli ve dosyalarınızı yüklemeden.',
+      '/about': 'CompressMyPic ücretsiz ve gizlilik odaklı bir görsel sıkıştırıcıdır. JPG, PNG ve WebP görsellerini tarayıcınızda sıkıştırın — hızlı, güvenli, yüklemesiz.',
       '/contact': 'Sorunuz, geri bildiriminiz veya yardıma mı ihtiyacınız var? Aşağıdaki formdan ekibimize ulaşın ya da doğrudan e-posta gönderin.',
-      '/privacy': 'CompressMyPic ücretsiz bir çevrimiçi görsel sıkıştırıcıdır. Görseller HTML5 Canvas ile tarayıcınızda yerel olarak işlenir — asla sunucularımıza yüklenmez ve görsellerinizi toplamıyor, saklamıyor ya da paylaşmıyoruz.',
+      '/privacy': 'CompressMyPic ücretsiz bir çevrimiçi görsel sıkıştırıcıdır. Görseller tarayıcınızda işlenir — asla sunucularımıza yüklenmez, görsellerinizi paylaşmıyoruz.',
       '/terms': 'CompressMyPic (ücretsiz çevrimiçi görsel sıkıştırıcı) hizmet şartları. Ücretsiz araçların kullanım kurallarını okuyun: adil kullanım, içeriğiniz ve sorumluluk.',
-      [TR_ALL_TOOLS_PATH]: 'CompressMyPic’in 47 ücretsiz görsel aracı: Görselleri tarayıcınızda sıkıştırın, dönüştürün, yeniden boyutlandırın, kırpın ve düzenleyin. Kayıt gerekmez, JPG, PNG, WebP ve HEIC desteğiyle.',
+      [TR_ALL_TOOLS_PATH]: 'CompressMyPic’in 47 ücretsiz görsel aracı: tarayıcınızda sıkıştırın, dönüştürün, boyutlandırın, kırpın, düzenleyin. JPG, PNG, WebP ve HEIC desteğiyle.',
     };
 
     const staticDescriptionsVi: Record<string, string> = {
-      '/disclaimer': 'Tuyên bố miễn trừ trách nhiệm của CompressMyPic: các công cụ ảnh miễn phí của chúng tôi được cung cấp “nguyên trạng”, không có bảo hành. Đọc về giới hạn trách nhiệm và độ chính xác của hướng dẫn.',
+      '/disclaimer': 'Miễn trừ trách nhiệm của CompressMyPic: công cụ ảnh miễn phí “nguyên trạng”, không bảo hành. Đọc giới hạn trách nhiệm và độ chính xác của công cụ và nội dung.',
       '/cookie-policy': 'Chính sách cookie của CompressMyPic: chúng tôi không tự đặt cookie. Tìm hiểu Google Analytics sử dụng cookie nào và cách kiểm soát chúng.',
       '/': viLocale?.ui.homeMeta.seoDescription ?? '',
-      '/about': 'CompressMyPic là công cụ nén ảnh miễn phí và riêng tư. Nén ảnh JPG, PNG và WebP ngay trong trình duyệt của bạn — nhanh, an toàn, ảnh không bao giờ rời khỏi máy của bạn.',
+      '/about': 'CompressMyPic là công cụ nén ảnh miễn phí và riêng tư. Nén ảnh JPG, PNG và WebP ngay trong trình duyệt — nhanh, an toàn, ảnh không rời khỏi máy của bạn.',
       '/contact': 'Có câu hỏi, góp ý hoặc cần giúp đỡ? Liên hệ với đội ngũ của chúng tôi qua biểu mẫu bên dưới, hoặc gửi email trực tiếp.',
-      '/privacy': 'CompressMyPic là công cụ nén ảnh trực tuyến miễn phí. Ảnh được xử lý cục bộ trong trình duyệt của bạn bằng HTML5 Canvas — chúng không bao giờ được tải lên máy chủ của chúng tôi, và chúng tôi không thu thập, lưu trữ hay chia sẻ ảnh của bạn.',
-      '/terms': 'Điều khoản dịch vụ của CompressMyPic (công cụ nén ảnh trực tuyến miễn phí). Đọc quy tắc sử dụng các công cụ miễn phí: sử dụng hợp lý, nội dung của bạn và trách nhiệm.',
-      [VI_ALL_TOOLS_PATH]: '47 công cụ ảnh miễn phí của CompressMyPic: nén, chuyển đổi, thay đổi kích thước, cắt và chỉnh sửa ảnh ngay trong trình duyệt. Không cần đăng ký, hỗ trợ JPG, PNG, WebP và HEIC.',
+      '/privacy': 'CompressMyPic là công cụ nén ảnh miễn phí. Ảnh được xử lý cục bộ trong trình duyệt — không bao giờ tải lên máy chủ, chúng tôi không chia sẻ ảnh của bạn.',
+      '/terms': 'Điều khoản dịch vụ của CompressMyPic: quy tắc sử dụng các công cụ miễn phí — sử dụng hợp lý, nội dung của bạn và trách nhiệm.',
+      [VI_ALL_TOOLS_PATH]: '47 công cụ ảnh miễn phí của CompressMyPic: nén, chuyển đổi, cắt và chỉnh sửa ảnh trong trình duyệt. Không cần đăng ký, hỗ trợ JPG, PNG, WebP, HEIC.',
     };
 
     const staticTitlesBn: Record<string, string> = {
       '/': bnLocale?.ui.homeMeta.seoTitle ?? '',
-      '/about': 'আমাদের সম্পর্কে – CompressMyPic, বিনামূল্যে অনলাইন ইমেজ কমপ্রেসর',
+      '/about': 'আমাদের সম্পর্কে – CompressMyPic',
       '/contact': 'যোগাযোগ করুন – CompressMyPic',
       '/privacy': 'গোপনীয়তা নীতি – CompressMyPic',
       '/terms': 'পরিষেবার শর্তাবলি – CompressMyPic',
@@ -1675,23 +1675,23 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
     };
 
     const staticDescriptionsBn: Record<string, string> = {
-      '/disclaimer': 'CompressMyPic দাবিত্যাগ: আমাদের বিনামূল্যে ইমেজ টুলস যেমন আছে তেমনই দেওয়া হয়, কোনো ওয়ারেন্টি ছাড়া। দায়ের সীমা ও গাইডগুলোর নির্ভুলতা সম্পর্কে পড়ুন।',
+      '/disclaimer': 'CompressMyPic দাবিত্যাগ: আমাদের বিনামূল্যে ইমেজ টুলস যেমন আছে তেমনই দেওয়া হয়, কোনো ওয়ারেন্টি ছাড়া। দায়ের সীমা ও টুলস ও কনটেন্টের নির্ভুলতা সম্পর্কে পড়ুন।',
       '/cookie-policy': 'CompressMyPic কুকি নীতি: আমরা নিজেরা কোনো কুকি সেট করি না। Google Analytics কোন কুকিগুলো ব্যবহার করে এবং সেগুলো কীভাবে নিয়ন্ত্রণ করবেন, জানুন।',
       '/': bnLocale?.ui.homeMeta.seoDescription ?? '',
       '/about': 'CompressMyPic একটি বিনামূল্যে, প্রাইভেট ইমেজ কমপ্রেসর। JPG, PNG ও WebP ইমেজ সরাসরি আপনার ব্রাউজারে কমপ্রেস করুন — দ্রুত, নিরাপদ, ফাইল কোথাও আপলোড না করেই।',
       '/contact': 'কোনো প্রশ্ন, মতামত বা সাহায্য দরকার? নিচের ফর্ম থেকে আমাদের দলের সঙ্গে যোগাযোগ করুন, অথবা সরাসরি ইমেল করুন।',
-      '/privacy': 'CompressMyPic একটি বিনামূল্যে অনলাইন ইমেজ কমপ্রেসর। ইমেজ HTML5 Canvas দিয়ে আপনার ব্রাউজারেই লোকালভাবে প্রসেস হয় — সেগুলো কখনো আমাদের সার্ভারে আপলোড হয় না, এবং আমরা আপনার ইমেজ সংগ্রহ, সংরক্ষণ বা শেয়ার করি না।',
+      '/privacy': 'CompressMyPic একটি বিনামূল্যে অনলাইন ইমেজ কমপ্রেসর। ইমেজ আপনার ব্রাউজারেই প্রসেস হয় — কখনো আমাদের সার্ভারে আপলোড হয় না, আমরা আপনার ইমেজ শেয়ার করি না।',
       '/terms': 'CompressMyPic (বিনামূল্যে অনলাইন ইমেজ কমপ্রেসর)-এর পরিষেবার শর্তাবলি। বিনামূল্যে টুলস ব্যবহারের নিয়ম পড়ুন: যথাযথ ব্যবহার, আপনার কনটেন্ট ও দায়িত্ব।',
       [BN_ALL_TOOLS_PATH]: 'CompressMyPic-এর 47টি বিনামূল্যে ইমেজ টুলস: আপনার ব্রাউজারেই ইমেজ কমপ্রেস, কনভার্ট, রিসাইজ, ক্রপ ও এডিট করুন। সাইনআপ ছাড়াই, JPG, PNG, WebP ও HEIC সাপোর্টসহ।',
     };
 
     const staticDescriptionsUr: Record<string, string> = {
       '/': urLocale?.ui.homeMeta.seoDescription ?? '',
-      '/about': 'CompressMyPic کے بارے میں – JPG، PNG اور WebP کے لیے ایک مفت آن لائن تصویر کمپریسر۔ بغیر سائن اپ، بغیر واٹر مارک اور بغیر سرور پر اپ لوڈ کے، آن لائن مفت تصویریں کمپریس کریں۔',
+      '/about': 'CompressMyPic کے بارے میں – JPG، PNG اور WebP کے لیے مفت آن لائن تصویر کمپریسر۔ بغیر سائن اپ، بغیر واٹر مارک اور بغیر سرور پر اپ لوڈ کے تصویریں کمپریس کریں۔',
       '/contact': 'مدد، فیڈ بیک یا بگ رپورٹس کے لیے CompressMyPic سے رابطہ کریں — ہم ای میل سے جواب دیتے ہیں۔ براہِ کرم ٹول کا نام اور مسئلہ بتائیں۔',
-      '/privacy': 'CompressMyPic کی رازداری کی پالیسی: آپ کی تصویریں آپ کے براؤزر میں کمپریس ہوتی ہیں اور کبھی اپ لوڈ نہیں ہوتیں۔ جانیں کہ اس سائٹ پر کوکیز، اشتہارات اور اینالیٹکس کیسے کام کرتے ہیں۔',
+      '/privacy': 'CompressMyPic کی رازداری کی پالیسی: آپ کی تصویریں آپ کے براؤزر میں کمپریس ہوتی ہیں اور کبھی اپ لوڈ نہیں ہوتیں۔ جانیں کہ کوکیز اور اینالیٹکس کیسے کام کرتے ہیں۔',
       '/terms': 'CompressMyPic کی شرائطِ خدمت: ہمارے مفت امیج ٹولز کے لیے منصفانہ استعمال، آپ کا مواد، ذمہ داری اور سروس میں تبدیلیاں۔ سادہ قواعد، کوئی قانونی پیچیدگی نہیں۔',
-      '/disclaimer': 'CompressMyPic کی دستبرداری: ہمارے مفت امیج ٹولز جیسے ہیں ویسے فراہم کیے جاتے ہیں، بغیر کسی وارنٹی کے۔ ذمہ داری کی حدود اور ہماری گائیڈز کی درستگی کے بارے میں پڑھیں۔',
+      '/disclaimer': 'CompressMyPic کی دستبرداری: ہمارے مفت ٹولز جیسے ہیں ویسے فراہم کیے جاتے ہیں، بغیر وارنٹی کے۔ ذمہ داری کی حدود اور ٹولز اور مواد کی درستگی کے بارے میں پڑھیں۔',
       '/cookie-policy': 'CompressMyPic کی کوکی پالیسی: ہم خود کوئی کوکیز نہیں لگاتے۔ جانیں کہ Google Analytics کون سی کوکیز استعمال کرتا ہے اور انہیں کیسے کنٹرول کریں۔',
       [UR_ALL_TOOLS_PATH]: 'CompressMyPic کے تمام 47 مفت امیج ٹولز ایک جگہ — اپنے براؤزر میں تصویریں کمپریس، کنورٹ، ری سائز، کراپ اور ایڈٹ کریں۔ بغیر سائن اپ، بغیر واٹر مارک۔',
     };

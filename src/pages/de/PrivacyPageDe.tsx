@@ -9,7 +9,7 @@ export const PrivacyPageDe: React.FC<PrivacyPageDeProps> = ({ onNavigate }) => {
   useEffect(() => {
     document.title = 'Datenschutzerklärung – CompressMyPic';
     const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) metaDescription.setAttribute('content', 'Datenschutzerklärung von CompressMyPic: Bilder werden lokal in Ihrem Browser verarbeitet und niemals hochgeladen. Keine Konten, keine Bilderspeicherung – nur die wesentlichen Hinweise zu Werbung und Kontakt.');
+    if (metaDescription) metaDescription.setAttribute('content', 'Datenschutzerklärung von CompressMyPic: Bilder werden lokal in Ihrem Browser verarbeitet und niemals hochgeladen. Keine Konten, keine Bilderspeicherung.');
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

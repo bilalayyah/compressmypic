@@ -38,6 +38,7 @@ export interface HeaderStrings {
   // Optional: locales that predate the UF-style mobile drawer omit these;
   // DEFAULT_HEADER_STRINGS fills them in (see the spread at `strings` below).
   categories?: string; appearance?: string; allTools?: string;
+  searchTools?: string;
   contact: string; compressImages: string;
   themeLight: string; themeDark: string; themeSystem: string;
   themeLightShort: string; themeDarkShort: string; themeSystemShort: string;
@@ -59,6 +60,7 @@ const DEFAULT_HEADER_STRINGS: HeaderStrings = {
   categories: 'Categories',
   appearance: 'Appearance',
   allTools: 'All Tools',
+  searchTools: 'Search tools',
   contact: 'Contact',
   compressImages: 'Compress Images',
   themeLight: 'Light Mode',
@@ -408,8 +410,8 @@ export const Header: React.FC<HeaderProps> = ({
                   setSearchOpen(true);
                 }}
                 onFocus={() => setSearchOpen(true)}
-                placeholder="Search tools..."
-                aria-label="Search tools"
+                placeholder={`${strings.searchTools}...`}
+                aria-label={strings.searchTools}
                 className="w-full text-xs text-[var(--ink)] bg-transparent! border-0! focus-visible:outline-2 focus-visible:outline-solid focus-visible:outline-[#dc2626] p-0! placeholder:text-[var(--ink-3)]"
               />
               <button
@@ -589,7 +591,7 @@ export const Header: React.FC<HeaderProps> = ({
             className="hidden lg:inline-flex items-center gap-1.5 px-4 h-11 text-[0.82rem] font-semibold btn-purple-pill shadow-xs whitespace-nowrap shrink-0 cursor-pointer"
           >
             <LayoutGrid className="w-3.5 h-3.5" />
-            <span>All Tools</span>
+            <span>{strings.allTools}</span>
           </button>
 
           {/* Mobile Search Button (UtilityFlow-style): toggles the expandable
@@ -603,7 +605,7 @@ export const Header: React.FC<HeaderProps> = ({
               setLangMenuOpen(false);
             }}
             className="lg:hidden h-10 w-10 max-[359px]:h-9 max-[359px]:w-9 sm:h-11 sm:w-11 grid place-items-center rounded-lg border border-[var(--line)] bg-[var(--surface)] text-[var(--ink)] hover:bg-[var(--surface-2)] cursor-pointer shrink-0"
-            aria-label="Search tools"
+            aria-label={strings.searchTools}
             aria-expanded={mobileSearchOpen}
           >
             <Search className="w-5 h-5 text-[var(--ink-3)]" />
@@ -643,8 +645,8 @@ export const Header: React.FC<HeaderProps> = ({
                 setSearchOpen(true);
               }}
               onFocus={() => setSearchOpen(true)}
-              placeholder="Search tools..."
-              aria-label="Search tools"
+              placeholder={`${strings.searchTools}...`}
+              aria-label={strings.searchTools}
               className="w-full text-sm text-[var(--ink)] bg-transparent! border-0! p-0! placeholder:text-[var(--ink-3)]"
             />
             <button

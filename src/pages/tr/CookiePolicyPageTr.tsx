@@ -7,7 +7,7 @@ interface CookiePolicyPageTrProps {
 
 export const CookiePolicyPageTr: React.FC<CookiePolicyPageTrProps> = ({ onNavigate }) => {
   useEffect(() => {
-    document.title = 'Çerez Politikası | CompressMyPic – Çerezler nasıl kullanılır?';
+    document.title = 'Çerez Politikası | CompressMyPic';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

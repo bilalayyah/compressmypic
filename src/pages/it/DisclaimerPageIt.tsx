@@ -7,7 +7,7 @@ interface DisclaimerPageItProps {
 
 export const DisclaimerPageIt: React.FC<DisclaimerPageItProps> = ({ onNavigate }) => {
   useEffect(() => {
-    document.title = 'Disclaimer | CompressMyPic – Strumenti per immagini gratuiti';
+    document.title = 'Esonero di responsabilità | CompressMyPic';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 
@@ -31,7 +31,7 @@ export const DisclaimerPageIt: React.FC<DisclaimerPageItProps> = ({ onNavigate }
           <div className="flex items-center gap-2.5 mb-2">
             <ShieldAlert className="w-6 h-6 text-[#16a34a] dark:text-[#4ade80]" />
             <h1 className="text-3xl sm:text-4xl font-sans font-extrabold text-[var(--ink-navy)] tracking-tight">
-              Disclaimer
+              Esonero di responsabilità
             </h1>
           </div>
           <p className="text-xs text-[var(--ink-3)] font-medium">

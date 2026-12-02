@@ -9,7 +9,7 @@ export const PrivacyPageIt: React.FC<PrivacyPageItProps> = ({ onNavigate }) => {
   useEffect(() => {
     document.title = 'Informativa sulla privacy - CompressMyPic';
     const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) metaDescription.setAttribute('content', 'Informativa sulla privacy di CompressMyPic: le immagini vengono elaborate solo nel tuo browser, non raccogliamo dati personali e non carichiamo mai le tue immagini su un server.');
+    if (metaDescription) metaDescription.setAttribute('content', 'Informativa sulla privacy di CompressMyPic: le immagini vengono elaborate solo nel tuo browser e non carichiamo mai le tue immagini su un server.');
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

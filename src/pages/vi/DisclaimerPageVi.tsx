@@ -7,7 +7,7 @@ interface DisclaimerPageViProps {
 
 export const DisclaimerPageVi: React.FC<DisclaimerPageViProps> = ({ onNavigate }) => {
   useEffect(() => {
-    document.title = 'Tuyên bố Miễn trừ Trách nhiệm | CompressMyPic – Công cụ ảnh miễn phí';
+    document.title = 'Tuyên bố miễn trừ trách nhiệm | CompressMyPic';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

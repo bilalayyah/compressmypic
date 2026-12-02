@@ -7,7 +7,7 @@ interface CookiePolicyPageEsProps {
 
 export const CookiePolicyPageEs: React.FC<CookiePolicyPageEsProps> = ({ onNavigate }) => {
   useEffect(() => {
-    document.title = 'Política de cookies | CompressMyPic – Cómo se usan las cookies';
+    document.title = 'Política de cookies | CompressMyPic';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

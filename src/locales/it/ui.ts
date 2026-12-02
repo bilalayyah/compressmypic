@@ -430,8 +430,8 @@ export const IT = {
     altProcessed: 'Versione elaborata di {name}', // 'Processed version of {name}'
   },
   homeMeta: {
-    seoTitle: 'Compressore di immagini gratuito – Comprimi immagini online, senza registrazione',
-    seoDescription: 'Comprimi immagini online gratis e riduci le dimensioni di JPG, PNG e WebP senza perdere qualità. Senza registrazione né filigrana: le tue foto non lasciano mai il browser.',
+    seoTitle: 'Compressore di immagini gratuito | CompressMyPic',
+    seoDescription: 'Comprimi immagini online gratis e riduci JPG, PNG e WebP senza perdere qualità. Senza registrazione né filigrana: le tue foto non lasciano mai il browser.',
     h1: 'Compressore di immagini gratuito – Comprimi immagini online',
     subtitle: 'Riduci le dimensioni dei file JPG, PNG, WebP e HEIC direttamente nel browser.',
   },
