@@ -3,10 +3,13 @@
   <head>
     <!-- M6 (re-audit 2026-11-15): the GA4 gtag snippet is NO LONGER a
          static tag here — src/utils/thirdParty.ts injects it dynamically
-         before the app mounts, skipping /admin/comments/. (AdSense was
-         removed 2026-11-19 by user order; re-added 2026-11-30 for the
-         second AdSense account ca-pub-8467221788457598.) -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8467221788457598" crossorigin="anonymous"></script>
+         before the app mounts, skipping /admin/comments/. (AdSense is
+         loaded the same way since 2026-12-02 — the deferred loader in
+         thirdParty.ts injects adsbygoogle.js for the second AdSense
+         account ca-pub-8467221788457598; there is deliberately NO static
+         adsbygoogle tag here, because the prerender strips third-party
+         script tags from snapshots and a static tag would never reach a
+         served page.) -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script>

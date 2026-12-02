@@ -16,6 +16,7 @@ const ComparisonModal = React.lazy(() =>
 import { EducationalContent, HOW_IT_WORKS_STEPS } from './components/EducationalContent';
 import { FaqSection, FAQ_DATA } from './components/FaqSection';
 import { Footer } from './components/Footer';
+import { AdSlot } from './components/AdSlot';
 // Route pages are lazy-loaded (code-split): each tool / legal /
 // localized page ships as its own chunk, fetched only when its route opens.
 // The home compressor UI stays in the initial bundle. Shared components
@@ -1292,10 +1293,8 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
   // Keep <html lang> in sync with the active language.
   useEffect(() => {
     document.documentElement.lang = lang;
-    // Arabic is the only RTL language: mirror the layout.
-    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
-    // Urdu is the only RTL language: mirror the layout.
-    document.documentElement.dir = lang === 'ur' ? 'rtl' : 'ltr';
+    // Arabic and Urdu are RTL languages: mirror the layout.
+    document.documentElement.dir = ['ar', 'ur'].includes(lang) ? 'rtl' : 'ltr';
   }, [lang]);
 
   // Stored language preference (mount only): if the user landed on '/' with no
@@ -1352,7 +1351,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
       '/contact': 'Contact CompressMyPic for help, feedback or bug reports about our free image tools. We reply by email — please tell us the tool name and what went wrong.',
       '/privacy': 'Privacy Policy for CompressMyPic: your images are compressed in your browser and never uploaded. Read how cookies, ads and analytics work on this site.',
       '/terms': 'Terms of Service for CompressMyPic: fair use, your content, liability and service changes for our free online image tools. Plain rules, no legal jargon.',
-      '/disclaimer': 'Disclaimer for CompressMyPic: our free image tools are provided as-is, without warranty. Read the limits of liability and accuracy of our guides.',
+      '/disclaimer': 'Disclaimer for CompressMyPic: our free image tools are provided as-is, without warranty. Read the limits of liability and accuracy of our tools and content.',
       '/cookie-policy': 'Cookie Policy for CompressMyPic: we set no cookies ourselves. Learn which cookies Google Analytics uses, and how to control them.',
       '/all-tools': 'All 47 free CompressMyPic image tools in one place — compress, convert, resize, crop and edit images in your browser. No signup, no watermark.',
       '/admin/comments': 'Private admin page for moderating CompressMyPic comments. This page is not for public use — please use the contact page for help, feedback or bug reports.',
@@ -2658,6 +2657,11 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
             </a>
           </p>
 
+          {/* AdSense slot: home mid-content banner (between the tool and
+              the educational content). Renders nothing until a real ad-unit
+              ID is configured in src/config/ads.ts. */}
+          <AdSlot slotId="mid-content-banner" format="horizontal" />
+
           {/* Educational Content Section — Tier F: below the fold, so the
               browser may skip rendering it until it nears the viewport.
               The content stays in the DOM (SEO-safe); the intrinsic-size
@@ -2685,6 +2689,10 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
           faqs={strings ? [...strings.faqSection.faqs] : undefined}
         />
       </div>
+
+          {/* AdSense slot: home footer-bottom banner. Renders nothing until
+              a real ad-unit ID is configured in src/config/ads.ts. */}
+          <AdSlot slotId="footer-bottom-banner" format="horizontal" />
 
           </main>
     </>

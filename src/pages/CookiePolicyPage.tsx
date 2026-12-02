@@ -63,7 +63,7 @@ export const CookiePolicyPage: React.FC<CookiePolicyPageProps> = ({ onNavigate }
               3. Advertising cookies
             </h2>
             <p>
-              CompressMyPic currently shows no ads and does not set advertising cookies.
+              CompressMyPic may show advertisements served by Google AdSense, and Google may set advertising cookies for them. CompressMyPic itself does not set advertising cookies.
             </p>
           </section>
 
@@ -81,7 +81,7 @@ export const CookiePolicyPage: React.FC<CookiePolicyPageProps> = ({ onNavigate }
               5. Consent (EEA, UK, and Switzerland)
             </h2>
             <p>
-              Because this site currently shows no advertisements, no advertising consent message is shown and no advertising consent is requested. Usage statistics are collected with Google Analytics; you can block analytics cookies through your browser settings (see section 8).
+              Because advertisements may be shown, Google may show an advertising consent message where required and ask for your consent to personalized ads. Usage statistics are collected with Google Analytics; you can block analytics cookies through your browser settings (see section 8).
             </p>
           </section>
 

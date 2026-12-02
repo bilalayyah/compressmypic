@@ -1,15 +1,16 @@
 // Dynamic loader for third-party scripts (re-audit 2026-11-15, M6;
 // deferred 2026-11-16, Week-2 speed work — audit C1/H1).
 //
-// AdSense REMOVED 2026-11-19 (user order 2026-11-18: remove AdSense from
-// all 3 sites for now, focus on SEO/speed/indexing/ranking). This loader
-// used to inject adsbygoogle.js too; that injection, src/config/ads.ts and
-// the AdSlot component are gone. Reversible from git history (the AdSense
-// code was never deleted from git, only from the working tree). public/ads.txt
-// is deliberately KEPT so re-adding AdSense later is a code-only change.
-// The AdSense account/dashboard is untouched — this is site code only.
+// AdSense RE-ADDED 2026-12-02 (audit fix P1-1; second account
+// ca-pub-8467221788457598, application under review since 2026-12-02).
+// The loader below injects adsbygoogle.js too, on the same deferred
+// schedule as gtag.js. The AdSlot component is back in
+// src/components/AdSlot.tsx and the slot map in src/config/ads.ts (all
+// entries null until real ad units are created in the AdSense account).
+// public/ads.txt already carries the second account's line. The AdSense
+// account/dashboard is untouched — this is site code only.
 //
-// What remains: GA4 gtag.js only. The gtag snippet used to live as a static
+// What remains deferred: GA4 gtag.js AND adsbygoogle.js. The gtag snippet used to live as a static
 // <script> tag in index.html, so it loaded on EVERY page — including
 // /admin/comments/ (a noindex admin page where analytics code has no
 // business) and the 404 page. Now it is injected here, before the app
@@ -58,7 +59,9 @@
 // analytics requests are aborted (scripts/prerender.cjs), so no
 // analytics fire while snapshotting.
 import { MEASUREMENT_ID } from './analytics';
+import { ADSENSE_CLIENT_ID } from '../config/ads';
 
+const ADSENSE_SCRIPT_SRC = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT_ID}`;
 const GTAG_SCRIPT_SRC = `https://www.googletagmanager.com/gtag/js?id=${MEASUREMENT_ID}`;
 
 // Hard fallback: even if the user never interacts (e.g. a bot/crawler
@@ -91,8 +94,9 @@ function injectGtagConfig(): void {
   document.head.appendChild(el);
 }
 
-/** Inject the external gtag.js script. Idempotent. */
+/** Inject the external scripts (AdSense + gtag.js). Idempotent. */
 function injectExternalScripts(): void {
+  injectScript(ADSENSE_SCRIPT_SRC, { crossorigin: 'anonymous' });
   injectScript(GTAG_SCRIPT_SRC);
 }
 
@@ -141,7 +145,7 @@ function scheduleExternalScripts(): void {
   window.setTimeout(fire, DEFER_FALLBACK_MS);
 }
 
-/** Load GA4 unless this is the admin page. Safe to call repeatedly. */
+/** Load AdSense + GA4 unless this is the admin page. Safe to call repeatedly. */
 export function loadThirdPartyScripts(): void {
   const path = window.location.pathname.replace(/\/+$/, '') || '/';
   if (path === '/admin/comments') return; // M6: no ad/analytics code on the admin page
