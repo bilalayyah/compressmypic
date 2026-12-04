@@ -199,7 +199,7 @@ export const AboutPageVi: React.FC<AboutPageViProps> = ({ onNavigate }) => {
               <span>Sứ mệnh của chúng tôi</span>
             </h2>
             <p>
-              Chúng tôi tin rằng những công cụ tốt nhất là những công cụ đơn giản nhất, nhanh nhất và minh bạch nhất. Sứ mệnh của chúng tôi là mang đến cho mọi người một công cụ nén ảnh nhanh, đáng tin cậy và hoàn toàn miễn phí — không đánh đổi ẩn, không quảng cáo theo dõi bạn, không tải lên máy chủ và không thỏa hiệp về quyền riêng tư. Dù bạn nén một ảnh JPG hay cả một loạt ảnh WebP, công cụ chỉ cần hoạt động tốt.
+              Chúng tôi tin rằng những công cụ tốt nhất là những công cụ đơn giản nhất, nhanh nhất và minh bạch nhất. Sứ mệnh của chúng tôi là mang đến cho mọi người một công cụ nén ảnh nhanh, đáng tin cậy và hoàn toàn miễn phí — không đánh đổi ẩn, không tải lên máy chủ và không thỏa hiệp về quyền riêng tư. Ảnh của bạn không bao giờ bị tải lên hay theo dõi. Trang web có thể hiển thị quảng cáo do Google AdSense cung cấp để giữ các công cụ miễn phí — hãy xem Chính sách quyền riêng tư của chúng tôi để biết quảng cáo hoạt động như thế nào. Dù bạn nén một ảnh JPG hay cả một loạt ảnh WebP, công cụ chỉ cần hoạt động tốt.
             </p>
             <p>
               Bạn có câu hỏi, ý tưởng, hay phát hiện điều gì chúng tôi có thể cải thiện? Chúng tôi rất muốn lắng nghe bạn. Bạn có thể liên hệ trực tiếp với chúng tôi qua trang web.

@@ -199,7 +199,7 @@ export const AboutPageId: React.FC<AboutPageIdProps> = ({ onNavigate }) => {
               <span>Misi Kami</span>
             </h2>
             <p>
-              Kami percaya alat terbaik adalah alat yang paling sederhana, tercepat, dan paling transparan. Misi kami adalah menyediakan kompresor gambar yang cepat, andal, dan sepenuhnya gratis bagi semua orang — tanpa pengorbanan tersembunyi, tanpa iklan yang melacak Anda, tanpa unggahan ke server, dan tanpa kompromi terhadap privasi Anda. Baik Anda mengompres satu JPG maupun sekumpulan gambar WebP, alat ini seharusnya langsung berfungsi.
+              Kami percaya alat terbaik adalah alat yang paling sederhana, tercepat, dan paling transparan. Misi kami adalah menyediakan kompresor gambar yang cepat, andal, dan sepenuhnya gratis bagi semua orang — tanpa pengorbanan tersembunyi, tanpa unggahan ke server, dan tanpa kompromi terhadap privasi Anda. Gambar Anda tidak pernah diunggah atau dilacak. Situs ini mungkin menampilkan iklan yang disajikan oleh Google AdSense agar alat tetap gratis — lihat Kebijakan Privasi kami untuk mengetahui cara kerja periklanan. Baik Anda mengompres satu JPG maupun sekumpulan gambar WebP, alat ini seharusnya langsung berfungsi.
             </p>
             <p>
               Punya pertanyaan, ide, atau menemukan sesuatu yang dapat kami perbaiki? Kami sangat senang mendengarnya. Anda dapat menghubungi kami langsung melalui situs ini.

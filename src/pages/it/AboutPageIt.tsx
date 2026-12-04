@@ -199,7 +199,7 @@ export const AboutPageIt: React.FC<AboutPageItProps> = ({ onNavigate }) => {
               <span>La nostra missione</span>
             </h2>
             <p>
-              Crediamo che gli strumenti migliori siano quelli più semplici, più veloci e più trasparenti. La nostra missione è offrire a tutti un compressore di immagini veloce, affidabile e completamente gratuito, senza compromessi nascosti, senza annunci che ti tracciano, senza caricamenti su server e senza rinunce alla tua privacy. Che tu comprima un singolo JPG o un intero lotto di immagini WebP, lo strumento deve semplicemente funzionare.
+              Crediamo che gli strumenti migliori siano quelli più semplici, più veloci e più trasparenti. La nostra missione è offrire a tutti un compressore di immagini veloce, affidabile e completamente gratuito, senza compromessi nascosti, senza caricamenti su server e senza rinunce alla tua privacy. Le tue immagini non vengono mai caricate né tracciate. Il sito potrebbe mostrare annunci forniti da Google AdSense per mantenere gli strumenti gratuiti — consulta la nostra Informativa sulla privacy per sapere come funziona la pubblicità. Che tu comprima un singolo JPG o un intero lotto di immagini WebP, lo strumento deve semplicemente funzionare.
             </p>
             <p>
               Hai una domanda, un’idea o hai trovato qualcosa che possiamo migliorare? Ci farebbe piacere sentirti. Puoi scriverci direttamente dal sito.

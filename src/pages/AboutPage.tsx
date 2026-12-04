@@ -199,7 +199,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
               <span>Our Mission</span>
             </h2>
             <p>
-              We believe the best tools are the simplest, fastest, and most transparent ones. Our mission is to provide a fast, reliable, and completely free image compressor to everyone — with no hidden trade-offs, no ads that track you, no server uploads, and no compromises on your privacy. Whether you compress a single JPG or a whole batch of WebP images, the tool should just work.
+              We believe the best tools are the simplest, fastest, and most transparent ones. Our mission is to provide a fast, reliable, and completely free image compressor to everyone — with no hidden trade-offs, no server uploads, and no compromises on your privacy. Your images are never uploaded or tracked. The site may show ads served by Google AdSense to keep the tools free — see our Privacy Policy for how advertising works. Whether you compress a single JPG or a whole batch of WebP images, the tool should just work.
             </p>
             <p>
               Have a question, an idea, or found something we can improve? We would love to hear from you. You can reach us directly through the site.
