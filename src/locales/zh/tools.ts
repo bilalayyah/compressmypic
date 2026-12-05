@@ -6023,6 +6023,11 @@ export const TOOLS_REGISTRY_ZH: ToolDefinition[] = [
         description:
           '直接保存单个 .jpg 照片，或点击全部下载（ZIP），一键下载 compressmypic_heic_to_jpg.zip。',
       },
+      {
+        title: '可选：让 iPhone 不再把新照片存为 HEIC',
+        description:
+          '在 iPhone 上打开“设置”，进入“相机”，轻点“格式”，选择“兼容性最好”，今后拍摄的照片就会直接保存为 JPG。已有的 HEIC 照片随时都可以在这里转换。',
+      },
     ],
     features: [
       {
