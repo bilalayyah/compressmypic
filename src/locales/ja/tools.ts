@@ -6023,6 +6023,11 @@ export const TOOLS_REGISTRY_JA: ToolDefinition[] = [
         description:
           '個別の.jpg写真を直接保存するか、「すべてダウンロード（ZIP）」をクリックしてcompressmypic_heic_to_jpg.zipをワンクリックでダウンロードします。',
       },
+      {
+        title: '任意：iPhoneが新しい写真をHEICで保存しないようにする',
+        description:
+          'iPhoneで「設定」を開き、「カメラ」→「フォーマット」と進んで「互換性優先」を選択すると、今後撮影する写真はJPGで保存されます。すでにあるHEIC写真も、こちらでいつでも変換できます。',
+      },
     ],
     features: [
       {

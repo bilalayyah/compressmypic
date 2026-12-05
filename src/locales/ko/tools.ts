@@ -6090,6 +6090,11 @@ export const TOOLS_REGISTRY_KO: ToolDefinition[] = [
         description:
           '개별 .jpg 사진을 바로 저장하거나 모두 다운로드(ZIP)를 클릭해 한 번의 클릭으로 compressmypic_heic_to_jpg.zip을 다운로드하세요.',
       },
+      {
+        title: '선택 사항: 아이폰이 새 사진을 HEIC로 저장하지 않게 설정하세요',
+        description:
+          '아이폰에서 설정을 열고 카메라로 이동한 뒤 포맷을 탭하고 가장 호환적인 형식을 선택하면 앞으로 찍는 사진이 JPG로 저장됩니다. 기존 HEIC 사진도 여기에서 언제든 변환할 수 있습니다.',
+      },
     ],
     features: [
       {
