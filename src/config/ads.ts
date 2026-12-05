@@ -1,10 +1,9 @@
 /**
  * AdSense configuration for CompressMyPic.
  *
- * Publisher: ca-pub-8467221788457598 — SECOND AdSense account (the first
- * account, ca-pub-5754238751997058, was never approved; ads.txt carries
- * the second account's line). The user applied for AdSense with the second
- * account on 2026-12-02; the application is under review.
+ * Publisher: ca-pub-7342625654735559 — THIRD AdSense account (swapped in
+ * on 2026-12-05; the previous account was never approved). ads.txt carries
+ * this account's line.
  *
  * The adsbygoogle.js script is loaded by the deferred loader in
  * src/utils/thirdParty.ts (interaction / idle / 12s fallback, skipped on
@@ -32,17 +31,17 @@
  *     needed here until real IDs exist.
  */
 
-export const ADSENSE_CLIENT_ID = 'ca-pub-8467221788457598';
+export const ADSENSE_CLIENT_ID = 'ca-pub-7342625654735559';
 
 /** Publisher ID without the `ca-` prefix, used by the Funding Choices tag. */
-export const ADSENSE_PUBLISHER_ID = 'pub-8467221788457598';
+export const ADSENSE_PUBLISHER_ID = 'pub-7342625654735559';
 
 /**
  * Maps a call-site `slotId` to a real numeric AdSense ad-unit ID.
  * `null` = no real ad unit exists yet for this slot → AdSlot renders nothing.
  *
- * TODAY (2026-12-02) every value is `null`: no ad units exist yet in the
- * second AdSense account (application under review), so no ad renders — but
+ * TODAY (2026-12-05) every value is `null`: no ad units exist yet in the
+ * third AdSense account (application under review), so no ad renders — but
  * the adsbygoogle.js script DOES load (deferred), which is what the
  * AdSense review crawl checks for, and which enables Auto Ads once the
  * account is approved and auto ads are switched on there.
