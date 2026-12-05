@@ -199,7 +199,7 @@ export const AboutPageTr: React.FC<AboutPageTrProps> = ({ onNavigate }) => {
               <span>Misyonumuz</span>
             </h2>
             <p>
-              En iyi araçların en basit, en hızlı ve en şeffaf araçlar olduğuna inanıyoruz. Misyonumuz, herkese hızlı, güvenilir ve tamamen ücretsiz bir görsel sıkıştırıcı sunmaktır: gizli tuzaklar yok, sizi izleyen reklamlar yok, sunucuya yükleme yok ve gizliliğinizden ödün vermek yok. İster tek bir JPG ister bir grup WebP görseli sıkıştırıyor olun, araç yalnızca çalışmalıdır.
+              En iyi araçların en basit, en hızlı ve en şeffaf araçlar olduğuna inanıyoruz. Misyonumuz, herkese hızlı, güvenilir ve tamamen ücretsiz bir görsel sıkıştırıcı sunmaktır: gizli tuzaklar yok, sunucuya yükleme yok ve gizliliğinizden ödün vermek yok. Görselleriniz asla yüklenmez veya izlenmez. Araçların ücretsiz kalması için sitede Google AdSense reklamları gösterilebilir — reklamların nasıl çalıştığını öğrenmek için Gizlilik Politikamıza bakın. İster tek bir JPG ister bir grup WebP görseli sıkıştırıyor olun, araç yalnızca çalışmalıdır.
             </p>
             <p>
               Sorunuz, fikriniz var mı ya da iyileştirebileceğimiz bir şey mi buldunuz? Sizden haber almak isteriz. Site üzerinden bize doğrudan yazabilirsiniz.

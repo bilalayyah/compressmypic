@@ -199,7 +199,7 @@ export const AboutPagePt: React.FC<AboutPagePtProps> = ({ onNavigate }) => {
               <span>Nossa missão</span>
             </h2>
             <p>
-              Acreditamos que as melhores ferramentas são as mais simples, as mais rápidas e as mais transparentes. Nossa missão é oferecer a todo mundo um compressor de imagens rápido, confiável e totalmente grátis, sem armadilhas ocultas, sem anúncios que rastreiam você, sem envios para servidores e sem abrir mão da sua privacidade. Seja você comprimindo um único JPG ou um lote inteiro de imagens WebP, a ferramenta simplesmente deve funcionar.
+              Acreditamos que as melhores ferramentas são as mais simples, as mais rápidas e as mais transparentes. Nossa missão é oferecer a todo mundo um compressor de imagens rápido, confiável e totalmente grátis, sem armadilhas ocultas, sem envios para servidores e sem abrir mão da sua privacidade. Suas imagens nunca são enviadas nem rastreadas. O site pode exibir anúncios veiculados pelo Google AdSense para manter as ferramentas gratuitas — consulte nossa Política de Privacidade para saber como funciona a publicidade. Seja você comprimindo um único JPG ou um lote inteiro de imagens WebP, a ferramenta simplesmente deve funcionar.
             </p>
             <p>
               Tem uma pergunta, uma ideia ou encontrou algo que podemos melhorar? Adoraríamos ouvir você. Você pode nos escrever diretamente pelo site.
