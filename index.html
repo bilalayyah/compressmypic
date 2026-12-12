@@ -6,7 +6,7 @@
          before the app mounts, skipping /admin/comments/. (AdSense is
          loaded the same way since 2026-12-02 — the deferred loader in
          thirdParty.ts injects adsbygoogle.js for the third AdSense
-         account ca-pub-7342625654735559; there is deliberately NO static
+         account ca-pub-7944130509535284; there is deliberately NO static
          adsbygoogle tag here, because the prerender strips third-party
          script tags from snapshots and a static tag would never reach a
          served page.) -->
@@ -17,7 +17,7 @@
          code in the served HTML and fails ("Couldn't verify your site"). This
          meta tag is AdSense's own alternative verification method; it does not
          load any script and does not affect performance. Keep it in <head>. -->
-    <meta name="google-adsense-account" content="ca-pub-7342625654735559" />
+    <meta name="google-adsense-account" content="ca-pub-7944130509535284" />
     <script>
       (function () {
         try {
