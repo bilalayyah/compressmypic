@@ -2,7 +2,7 @@
 // deferred 2026-11-16, Week-2 speed work — audit C1/H1).
 //
 // AdSense RE-ADDED 2026-12-02 (audit fix P1-1); account swapped to
-// ca-pub-7342625654735559 on 2026-12-05.
+// ca-pub-7944130509535284 on 2026-12-05.
 // The loader below injects adsbygoogle.js too, on the same deferred
 // schedule as gtag.js. The AdSlot component is back in
 // src/components/AdSlot.tsx and the slot map in src/config/ads.ts (all

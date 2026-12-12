@@ -1,7 +1,7 @@
 /**
  * AdSense configuration for CompressMyPic.
  *
- * Publisher: ca-pub-7342625654735559 — THIRD AdSense account (swapped in
+ * Publisher: ca-pub-7944130509535284 — THIRD AdSense account (swapped in
  * on 2026-12-05; the previous account was never approved). ads.txt carries
  * this account's line.
  *
@@ -31,10 +31,10 @@
  *     needed here until real IDs exist.
  */
 
-export const ADSENSE_CLIENT_ID = 'ca-pub-7342625654735559';
+export const ADSENSE_CLIENT_ID = 'ca-pub-7944130509535284';
 
 /** Publisher ID without the `ca-` prefix, used by the Funding Choices tag. */
-export const ADSENSE_PUBLISHER_ID = 'pub-7342625654735559';
+export const ADSENSE_PUBLISHER_ID = 'pub-7944130509535284';
 
 /**
  * Maps a call-site `slotId` to a real numeric AdSense ad-unit ID.
